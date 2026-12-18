@@ -71,7 +71,7 @@ jobs:
       - name: Publish
         uses: softprops/action-gh-release@v2
         with:
-          prerelease: ${{ contains(github.ref_name, '-rc') }}
+          prerelease: true # promote to a full release by hand on GitHub once tested
           body: "Keyboard ${{ github.ref_name }}"
           files: |
             keyboard-*.apk
