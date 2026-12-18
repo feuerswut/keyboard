@@ -3,3 +3,4 @@
 # Make it from your private key with:
 #   openssl pkey -in sticker-signing.pem -pubout -outform DER | base64 -w0
 # Packs signed by none of these keys still import, but with a warning.
+MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEyqdRFVoAY40HjUloqudJ4fpHljUUffGcg8KPGaCZ7Zp76nM7aK+dc6nEyXF4IAwztH/0lOza4aUeNY37ULucWA== feuerswut.de
