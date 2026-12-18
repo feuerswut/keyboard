@@ -20,6 +20,7 @@ package rkr.simplekeyboard.inputmethod.latin.utils;
 
 import java.util.HashSet;
 
+import rkr.simplekeyboard.inputmethod.extras.ExtrasSettingsFragment;
 import rkr.simplekeyboard.inputmethod.latin.settings.AppearanceSettingsFragment;
 import rkr.simplekeyboard.inputmethod.latin.settings.KeyPressSettingsFragment;
 import rkr.simplekeyboard.inputmethod.latin.settings.LanguagesSettingsFragment;
@@ -38,6 +39,7 @@ public class FragmentUtils {
         sLatinImeFragments.add(SettingsFragment.class.getName());
         sLatinImeFragments.add(LanguagesSettingsFragment.class.getName());
         sLatinImeFragments.add(SingleLanguageSettingsFragment.class.getName());
+        sLatinImeFragments.add(ExtrasSettingsFragment.class.getName());
     }
 
     public static boolean isValidFragment(String fragmentName) {

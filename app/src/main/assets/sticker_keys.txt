@@ -1,0 +1,5 @@
+# Public keys trusted for sticker packs, one per line: <base64 key> <label shown to the user>
+# Key type: EC P-256 public key, X.509 SubjectPublicKeyInfo, DER, base64 on one line.
+# Make it from your private key with:
+#   openssl pkey -in sticker-signing.pem -pubout -outform DER | base64 -w0
+# Packs signed by none of these keys still import, but with a warning.

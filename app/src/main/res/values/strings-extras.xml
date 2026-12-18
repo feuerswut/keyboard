@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- English here, German in values-de; other languages fall back to English. -->
+<resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
+    <string name="settings_screen_extras">Emoji, clipboard &amp; stickers</string>
+    <string name="pref_extras_toolbar">Toolbar above the keyboard</string>
+    <string name="pref_extras_toolbar_summary">Emoji, emoji search (English and German), clipboard and stickers. Hidden in password fields.</string>
+    <string name="pref_clipboard_history">Clipboard history</string>
+    <string name="pref_clipboard_history_summary">Remembers the last 20 copied texts in memory only. Nothing is saved; the list is gone when the keyboard restarts.</string>
+    <string name="pref_stickers">Stickers</string>
+    <string name="pref_stickers_summary">Send stickers from imported packs to apps that accept images. The keyboard has no internet access; packs are imported as zip files.</string>
+    <string name="pref_sticker_import">Import sticker pack</string>
+    <string name="pref_sticker_import_summary">A zip of png, webp or gif images (also WhatsApp .wastickers). You can also open a zip with this app from a file manager.</string>
+    <string name="sticker_remove">Remove sticker packs</string>
+    <string name="sticker_remove_selected">Remove</string>
+    <string name="sticker_none">No sticker packs yet. Import one in the keyboard settings.</string>
+    <string name="sticker_import">Import</string>
+    <string name="sticker_imported">Sticker pack imported</string>
+    <string name="sticker_import_failed">Could not import sticker pack</string>
+    <string name="sticker_signed_by">Signed by %s.</string>
+    <string name="sticker_unsigned_warning">Warning: not signed by a trusted key. Anyone could have made or changed this pack. Only import it if you trust where it came from.</string>
+    <string name="sticker_not_supported">This app does not accept stickers here</string>
+    <plurals name="sticker_count">
+        <item quantity="one">%d sticker</item>
+        <item quantity="other">%d stickers</item>
+    </plurals>
+    <string name="emoji_search_hint">Search emoji</string>
+    <string name="clipboard_clear">Clear</string>
+    <string name="clipboard_empty">Copied text appears here while clipboard history is on.</string>
+</resources>

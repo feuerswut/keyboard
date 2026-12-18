@@ -46,6 +46,7 @@ public final class KeyboardSwitcher implements KeyboardState.SwitchActions {
     private static final String TAG = KeyboardSwitcher.class.getSimpleName();
 
     private MainKeyboardView mKeyboardView;
+    private View mKeyboardFrame; // keyboard view plus the extras toolbar above it
     private LatinIME mLatinIME;
     private RichInputMethodManager mRichImm;
 
@@ -251,7 +252,7 @@ public final class KeyboardSwitcher implements KeyboardState.SwitchActions {
             final KeyboardSwitchState toggleState) {
         final int visibility =  isImeSuppressedByHardwareKeyboard(settingsValues, toggleState)
                 ? View.GONE : View.VISIBLE;
-        mKeyboardView.setVisibility(visibility);
+        mKeyboardFrame.setVisibility(visibility);
     }
 
     public enum KeyboardSwitchState {
@@ -349,7 +350,7 @@ public final class KeyboardSwitcher implements KeyboardState.SwitchActions {
     }
 
     public View getVisibleKeyboardView() {
-        return mKeyboardView;
+        return mKeyboardFrame;
     }
 
     public MainKeyboardView getMainKeyboardView() {
@@ -374,6 +375,7 @@ public final class KeyboardSwitcher implements KeyboardState.SwitchActions {
                 R.layout.input_view, null);
 
         mKeyboardView = currentInputView.findViewById(R.id.keyboard_view);
+        mKeyboardFrame = currentInputView.findViewById(R.id.keyboard_frame);
         mKeyboardView.setKeyboardActionListener(mLatinIME);
         return currentInputView;
     }

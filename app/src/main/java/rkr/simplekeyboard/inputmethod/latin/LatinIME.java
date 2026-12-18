@@ -56,6 +56,7 @@ import rkr.simplekeyboard.inputmethod.compat.EditorInfoCompatUtils;
 import rkr.simplekeyboard.inputmethod.compat.PreferenceManagerCompat;
 import rkr.simplekeyboard.inputmethod.event.Event;
 import rkr.simplekeyboard.inputmethod.event.InputTransaction;
+import rkr.simplekeyboard.inputmethod.extras.Extras;
 import rkr.simplekeyboard.inputmethod.keyboard.Keyboard;
 import rkr.simplekeyboard.inputmethod.keyboard.KeyboardActionListener;
 import rkr.simplekeyboard.inputmethod.keyboard.KeyboardId;
@@ -94,6 +95,7 @@ public class LatinIME extends InputMethodService implements KeyboardActionListen
 
     private RichInputMethodManager mRichImm;
     final KeyboardSwitcher mKeyboardSwitcher;
+    private Extras mExtras;
 
     private AlertDialog mOptionsDialog;
 
@@ -263,6 +265,7 @@ public class LatinIME extends InputMethodService implements KeyboardActionListen
         // TODO: Resolve mutual dependencies of {@link #loadSettings()} and
         // {@link #resetDictionaryFacilitatorIfNecessary()}.
         loadSettings();
+        mExtras = new Extras(this);
 
         // Register to receive ringer mode change.
         final IntentFilter filter = new IntentFilter();
@@ -282,6 +285,7 @@ public class LatinIME extends InputMethodService implements KeyboardActionListen
     @Override
     public void onDestroy() {
         mSettings.onDestroy();
+        mExtras.onDestroy();
         unregisterReceiver(mRingerModeChangeReceiver);
         super.onDestroy();
     }
@@ -327,6 +331,7 @@ public class LatinIME extends InputMethodService implements KeyboardActionListen
     public void setInputView(final View view) {
         super.setInputView(view);
         mInputView = view;
+        mExtras.attach(view);
         updateSoftInputWindowLayoutParameters();
         view.requestApplyInsets();
     }
@@ -350,6 +355,7 @@ public class LatinIME extends InputMethodService implements KeyboardActionListen
     public void onFinishInputView(final boolean finishingInput) {
         mInputLogic.clearCaches();
         mRichImm.resetSubtypeCycleOrder();
+        mExtras.onFinishInputView();
         mHandler.onFinishInputView(finishingInput);
     }
 
@@ -422,6 +428,7 @@ public class LatinIME extends InputMethodService implements KeyboardActionListen
         // The EditorInfo might have a flag that affects fullscreen mode.
         // Note: This call should be done by InputMethodService?
         updateFullscreenMode();
+        mExtras.onStartInputView(editorInfo);
 
         // ALERT: settings have not been reloaded and there is a chance they may be stale.
         // In the practice, if it is, we should have gotten onConfigurationChanged so it should
@@ -729,6 +736,9 @@ public class LatinIME extends InputMethodService implements KeyboardActionListen
     @Override
     public void onCodeInput(final int codePoint, final int x, final int y,
             final boolean isKeyRepeat) {
+        if (mExtras.onCodeInput(codePoint)) {
+            return; // typed into the emoji search
+        }
         final Event event = createSoftwareKeypressEvent(getCodePointForKeyboard(codePoint), isKeyRepeat);
         onEvent(event);
     }
@@ -761,6 +771,13 @@ public class LatinIME extends InputMethodService implements KeyboardActionListen
     // Called from PointerTracker through the KeyboardActionListener interface
     @Override
     public void onTextInput(final String rawText) {
+        if (!mExtras.onTextInput(rawText)) {
+            commitExtraText(rawText);
+        }
+    }
+
+    /** Types text into the editor; used by the keyboard and by the emoji/clipboard panels. */
+    public void commitExtraText(final String rawText) {
         // TODO: have the keyboard pass the correct key code when we need it.
         final Event event = Event.createSoftwareTextEvent(rawText, Constants.CODE_OUTPUT_TEXT);
         final InputTransaction completeInputTransaction =

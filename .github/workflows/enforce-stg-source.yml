@@ -1,0 +1,22 @@
+name: enforce-stg-source
+
+on:
+  pull_request:
+    types: [opened, synchronize, reopened, edited, ready_for_review]
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  check-source:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Only stg may open pull requests into main
+        env:
+          HEAD_REF: ${{ github.event.pull_request.head.ref }}
+        run: |
+          if [ "$HEAD_REF" != "stg" ]; then
+            echo "::error::Only the 'stg' branch may open pull requests into 'main'. Got: $HEAD_REF"
+            exit 1
+          fi

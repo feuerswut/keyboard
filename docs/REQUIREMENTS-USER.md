@@ -1,0 +1,5 @@
+# User requirements (verbatim, do not edit)
+
+> https://github.com/rkkr/simple-keyboard clone this repo, add the features that gboard has as an offline version of the app, including emoji search and make 2 app versions: one with only emoji and search data for emoji in german and english, and an online version which you can use to add telegram stickers via an api on my web server, the app itself still shouldnt have internet access but my raspi should be able to build a package of data signed and importable to the app. so actually only one version but the stickes as a default off feature. (and a way to add them as a zip from common platforms) an api on my webpage (that is not in the repo) this repo will be publicly accessible on my github. i have existing app signing keys and processes that you can use via github. the signing of the sticker packs will be optional, but unsigned ones will show a warning. minimal permissions. simple, understandible and short code that can be audited, minimal app edits.
+
+> and just rename the repo keyboard

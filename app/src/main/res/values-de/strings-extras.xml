@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_screen_extras">Emoji, Zwischenablage &amp; Sticker</string>
+    <string name="pref_extras_toolbar">Leiste über der Tastatur</string>
+    <string name="pref_extras_toolbar_summary">Emoji, Emoji-Suche (Deutsch und Englisch), Zwischenablage und Sticker. In Passwortfeldern ausgeblendet.</string>
+    <string name="pref_clipboard_history">Zwischenablage-Verlauf</string>
+    <string name="pref_clipboard_history_summary">Merkt sich die letzten 20 kopierten Texte nur im Arbeitsspeicher. Nichts wird gespeichert; nach einem Neustart der Tastatur ist die Liste leer.</string>
+    <string name="pref_stickers">Sticker</string>
+    <string name="pref_stickers_summary">Sticker aus importierten Paketen an Apps senden, die Bilder annehmen. Die Tastatur hat keinen Internetzugriff; Pakete werden als ZIP-Datei importiert.</string>
+    <string name="pref_sticker_import">Sticker-Paket importieren</string>
+    <string name="pref_sticker_import_summary">Ein ZIP mit png-, webp- oder gif-Bildern (auch WhatsApp .wastickers). Ein ZIP lässt sich auch aus einem Dateimanager mit dieser App öffnen.</string>
+    <string name="sticker_remove">Sticker-Pakete entfernen</string>
+    <string name="sticker_remove_selected">Entfernen</string>
+    <string name="sticker_none">Noch keine Sticker-Pakete. Importiere eines in den Tastatur-Einstellungen.</string>
+    <string name="sticker_import">Importieren</string>
+    <string name="sticker_imported">Sticker-Paket importiert</string>
+    <string name="sticker_import_failed">Sticker-Paket konnte nicht importiert werden</string>
+    <string name="sticker_signed_by">Signiert von %s.</string>
+    <string name="sticker_unsigned_warning">Warnung: nicht mit einem vertrauenswürdigen Schlüssel signiert. Jeder könnte dieses Paket erstellt oder verändert haben. Nur importieren, wenn du der Quelle vertraust.</string>
+    <string name="sticker_not_supported">Diese App nimmt hier keine Sticker an</string>
+    <plurals name="sticker_count">
+        <item quantity="one">%d Sticker</item>
+        <item quantity="other">%d Sticker</item>
+    </plurals>
+    <string name="emoji_search_hint">Emoji suchen</string>
+    <string name="clipboard_clear">Leeren</string>
+    <string name="clipboard_empty">Kopierter Text erscheint hier, solange der Zwischenablage-Verlauf an ist.</string>
+</resources>

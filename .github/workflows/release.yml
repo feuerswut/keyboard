@@ -1,0 +1,77 @@
+# Builds and signs the release APK on a version tag (v6.10-k1, ...). Same signing as Valtuve.
+# Secrets (repository settings, never commit or print them):
+#   ANDROID_KEYSTORE_B64    the release keystore, base64 encoded
+#   ANDROID_KEYSTORE_PASS   keystore password
+#   ANDROID_KEY_ALIAS       key alias
+#   ANDROID_KEY_PASS        key password
+#   ANDROID_LINEAGE_B64     optional: APK Signature Scheme v3 rotation lineage, base64 encoded
+# The sticker signing key is NOT used here: it stays on the machine that builds sticker packs.
+name: release
+
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: write
+
+jobs:
+  android:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "21"
+
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: "9.6.0"
+
+      - name: Unsigned release APK
+        run: gradle --console=plain assembleRelease
+
+      - name: Sign
+        env:
+          KS_B64: ${{ secrets.ANDROID_KEYSTORE_B64 }}
+          KS_PASS: ${{ secrets.ANDROID_KEYSTORE_PASS }}
+          KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
+          KEY_PASS: ${{ secrets.ANDROID_KEY_PASS }}
+          LINEAGE_B64: ${{ secrets.ANDROID_LINEAGE_B64 }}
+        run: |
+          set -eu
+          umask 077
+          # Secrets set from Windows files can carry a trailing CR/LF: strip it (values are never printed).
+          KS_PASS=$(printf %s "$KS_PASS" | tr -d '\r\n'); export KS_PASS
+          KEY_PASS=$(printf %s "$KEY_PASS" | tr -d '\r\n'); export KEY_PASS
+          KEY_ALIAS=$(printf %s "$KEY_ALIAS" | tr -d '\r\n')
+          echo "$KS_B64" | tr -d '\r\n ' | base64 -d > "$RUNNER_TEMP/release.keystore"
+          apk=$(ls app/build/outputs/apk/release/*.apk | head -n 1)
+          tools=$(ls -d "$ANDROID_HOME"/build-tools/* | sort -V | tail -n 1)
+          extra=""
+          if [ -n "$LINEAGE_B64" ]; then
+            echo "$LINEAGE_B64" | base64 -d > "$RUNNER_TEMP/lineage"
+            extra="--lineage $RUNNER_TEMP/lineage"
+          fi
+          "$tools/zipalign" -f -p 4 "$apk" "$RUNNER_TEMP/aligned.apk"
+          "$tools/apksigner" sign $extra \
+            --ks "$RUNNER_TEMP/release.keystore" --ks-key-alias "$KEY_ALIAS" \
+            --ks-pass env:KS_PASS --key-pass env:KEY_PASS \
+            --v1-signing-enabled false --v2-signing-enabled true --v3-signing-enabled true \
+            --out "keyboard-${GITHUB_REF_NAME}.apk" "$RUNNER_TEMP/aligned.apk"
+          "$tools/apksigner" verify --print-certs "keyboard-${GITHUB_REF_NAME}.apk"
+          rm -f "$RUNNER_TEMP/release.keystore" "$RUNNER_TEMP/lineage"
+          sha256sum "keyboard-${GITHUB_REF_NAME}.apk" > "keyboard-${GITHUB_REF_NAME}.apk.sha256"
+
+      - name: Publish
+        uses: softprops/action-gh-release@v2
+        with:
+          prerelease: ${{ contains(github.ref_name, '-rc') }}
+          body: "Keyboard ${{ github.ref_name }}"
+          files: |
+            keyboard-*.apk
+            keyboard-*.apk.sha256

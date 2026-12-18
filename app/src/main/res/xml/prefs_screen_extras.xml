@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:title="@string/settings_screen_extras">
+    <SwitchPreference
+        android:key="pref_extras_toolbar"
+        android:title="@string/pref_extras_toolbar"
+        android:summary="@string/pref_extras_toolbar_summary"
+        android:defaultValue="true" />
+    <SwitchPreference
+        android:key="pref_clipboard_history"
+        android:title="@string/pref_clipboard_history"
+        android:summary="@string/pref_clipboard_history_summary"
+        android:defaultValue="false" />
+    <PreferenceCategory
+        android:key="pref_stickers_group"
+        android:title="@string/pref_stickers">
+        <SwitchPreference
+            android:key="pref_stickers"
+            android:title="@string/pref_stickers"
+            android:summary="@string/pref_stickers_summary"
+            android:defaultValue="false" />
+        <Preference
+            android:key="pref_sticker_import"
+            android:dependency="pref_stickers"
+            android:title="@string/pref_sticker_import"
+            android:summary="@string/pref_sticker_import_summary" />
+        <Preference
+            android:key="pref_sticker_remove"
+            android:dependency="pref_stickers"
+            android:title="@string/sticker_remove" />
+    </PreferenceCategory>
+</PreferenceScreen>
