@@ -6,9 +6,15 @@ Gboard-style features while staying offline and small. Everything new lives in
 a handful of hook points (see `docs/ARCHITECTURE.md`).
 
 Added (all offline, still only the Vibrate permission, no internet access):
-- Toolbar above the keys (can be turned off; hidden in password fields)
-- Emoji panel with categories and recently used
+- Gboard-style toolbar above the keys (can be turned off; hidden in password fields)
+- Emoji panel with categories, recently used and skin tones (long-press)
 - Emoji search in English and German (Unicode CLDR keywords, `util/gen_emoji_data.py`)
+- Emoji suggestions while typing ("pizza" shows 🍕)
+- Text editing panel: arrows, select, start/end, select all, copy, cut, paste
+- Computer keys, off by default: Esc, Tab, Ctrl, Alt, arrows, Home/End, PgUp/PgDn, Del, F1-F12
+- One-handed mode (left/right), quick settings panel in the keyboard
+- Voice button that hands over to a voice keyboard you installed (no built-in speech)
+- Incognito: private fields (e.g. private browser tabs) leave no recents or clipboard history
 - Clipboard history, off by default, kept in memory only
 - Stickers, off by default: import zip packs (own format, WhatsApp `.wastickers`, any zip of
   png/webp/gif). Packs can be signed; unsigned packs import with a warning.

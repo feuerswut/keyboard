@@ -172,59 +172,59 @@
 💭	thought balloon|balloon|bubble|cartoon|cloud|comic|daydream|decisions|dream|idea|invent|invention|realize|think|thoughts|wonder|gedankenblase|nachdenken
 💤	zzz|comic|good|goodnight|night|sleep|sleeping|sleepy|tired|schlafen|buchstaben|gähn|langweilig|müde|nickerchen|öde|schlaf|schnarchen
 =People & Body
-👋	waving hand|bye|cya|g2g|greetings|gtg|hand|hello|hey|hi|later|outtie|ttfn|ttyl|wave|yo|you|winkende hand|auf wiedersehen|bis später|ciao|guten tag|hallo|tschüs|tschüss|winken
-🤚	raised back of hand|back|backhand|hand|raised|erhobene hand von hinten|erhoben|erhobener handrücken
-🖐️	hand with fingers splayed|finger|fingers|hand|raised|splayed|stop|hand mit gespreizten fingern|5|fünf|gespreizt
-✋	raised hand|5|five|hand|high|raised|stop|erhobene hand|erhoben|halt|handfläche|high five|schlag ein|stopp|warte
-🖖	vulcan salute|finger|hand|hands|salute|vulcan|vulkanischer gruß|gruß|grüßen|hände|spreizen
-🫱	rightwards hand|hand|handshake|hold|reach|right|rightward|rightwards|shake|nach rechts weisende hand|ausgestreckt|ausstrecken|hände|händeschütteln|rechts|reichen|schütteln|weisen
-🫲	leftwards hand|hand|handshake|hold|left|leftward|leftwards|reach|shake|nach links weisende hand|ausgestreckt|ausstrecken|hände|händeschütteln|links|reichen|schütteln|weisen
-🫳	palm down hand|dismiss|down|drop|dropped|hand|palm|pick|shoo|up|hand mit handfläche nach unten|abweisen|fallen lassen|fallenlassen|handfläche|handgeste|hau ab|unten|verscheuchen|wegscheuchen|wegschicken
-🫴	palm up hand|beckon|catch|come|hand|hold|know|lift|me|offer|palm|tell|hand mit handfläche nach oben|anbieten|angebot|darbieten|einladen|entgegenstrecken|handfläche|handgeste|kommen|locken|oben|reichen
-🫷	leftwards pushing hand|block|five|halt|hand|high|hold|leftward|leftwards|pause|push|pushing|refuse|slap|stop|wait|nach links schiebende hand|drücken|high 5|high five|links|moment|nein|schieben|schluss|stopp|warte mal|warten
-🫸	rightwards pushing hand|block|five|halt|hand|high|hold|pause|push|pushing|refuse|rightward|rightwards|slap|stop|wait|nach rechts schiebende hand|drücken|high 5|high five|moment|nein|rechts|schieben|schluss|stopp|warte mal|warten
-👌	ok hand|awesome|bet|dope|fleek|fosho|got|gotcha|hand|legit|ok|okay|pinch|rad|sure|sweet|three|ok-zeichen|exzellent|finger|genial|in ordnung|natürlich|perfekt|super
-🤌	pinched fingers|fingers|gesture|hand|hold|huh|interrogation|patience|pinched|relax|sarcastic|ugh|what|zip|zusammengedrückte finger|bündelhand|finger|fingerspitzen|gehts noch|geste|handgeste|italienisch|was|zusammengedrückt|zusammengelegt
-🤏	pinching hand|amount|bit|fingers|hand|little|pinching|small|sort|wenig-geste|betrag|finger|gering|geste|klein|menge|unbedeutend|wenig|winzig
-✌️	victory hand|hand|peace|v|victory|victory-geste|sieg
-🤞	crossed fingers|cross|crossed|finger|fingers|hand|luck|hand mit gekreuzten fingern|gekreuzt
-🫰	hand with index finger and thumb crossed|<3|crossed|expensive|finger|hand|heart|index|love|money|snap|thumb|hand mit gekreuztem zeigefinger und daumen|daumen|fingerherz|gekreuzt|geld|handgeste|kosten|teuer|zeigefinger
-🤟	love-you gesture|fingers|gesture|hand|ily|love|love-you|three|you|ich-liebe-dich-geste|drei|finger|geste|hdl|liebe
-🤘	sign of the horns|finger|hand|horns|rock-on|sign|teufelsgruß|corna|heavy|hörner|mano cornuta|metal|metalhand|pommesgabel|rock|teufel|yeah
-🤙	call me hand|call|hand|hang|loose|me|shaka|ruf-mich-an-handzeichen|anruf|anrufen|ruf
-👈	backhand index pointing left|backhand|finger|hand|index|left|point|pointing|nach links weisender zeigefinger|handrückseite|links|weisen|zeigefinger|zeigen
-👉	backhand index pointing right|backhand|finger|hand|index|point|pointing|right|nach rechts weisender zeigefinger|handrückseite|rechts|weisen|zeigefinger|zeigen
-👆	backhand index pointing up|backhand|finger|hand|index|point|pointing|up|nach oben weisender zeigefinger von hinten|aufwärts|handrücken|handrückseite|hier|hinauf|melden|oben|rauf|weisen|zeigefinger|zeigen
-🖕	middle finger|finger|hand|middle|mittelfinger
-👇	backhand index pointing down|backhand|down|finger|hand|index|point|pointing|nach unten weisender zeigefinger|abwärts|handrücken|handrückseite|hinab|hinunter|runter|unten|weisen|zeigefinger|zeigen
-☝️	index pointing up|finger|hand|index|point|pointing|this|up|nach oben weisender zeigefinger von vorne|handvorderseite|hier|melden|oben|weisen|zeigefinger|zeigen
-🫵	index pointing at the viewer|at|finger|hand|index|pointing|poke|viewer|you|auf betrachter zeigender zeigefinger|deuten|du|fingerzeig|handgeste|sie|stupsen|zeigefinger|zeigen
-👍	thumbs up|+1|good|hand|like|thumb|up|yes|daumen hoch|daumen|einverstanden|finger|gut|in ordnung|jawohl|klar|klasse|nach oben|ok|super|top
-👎	thumbs down|-1|bad|dislike|down|good|hand|no|nope|thumb|thumbs|daumen runter|daumen|nach unten|schlecht
-🫹	leftwards thumb sign|grip|left|neutral|point|that|this|daumen nach links|geschlossene finger|zeigen
-🫺	rightwards thumb sign|grip|neutral|point|right|that|this|daumen nach rechts|geschlossene finger|zeigen
-✊	raised fist|clenched|fist|hand|punch|raised|solidarity|erhobene faust|erhoben|faust|kampf|solidarität
-👊	oncoming fist|absolutely|agree|boom|bro|bruh|bump|clenched|correct|fist|hand|knuckle|oncoming|pound|punch|rock|ttyl|geballte faust|absolut|faust|geballt|korrekt|zustimmen
-🤛	left-facing fist|fist|left-facing|leftwards|faust nach links|faust|hand|nach links
-🤜	right-facing fist|fist|right-facing|rightwards|faust nach rechts|faust|hand|nach rechts
-👏	clapping hands|applause|approval|awesome|clap|congrats|congratulations|excited|good|great|hand|homie|job|nice|prayed|well|yay|klatschende hände|applaudieren|applaus|beifall|gratulation|großartig|gut|hände|klatschen|klatschend|toll
-🙌	raising hands|celebration|gesture|hand|hands|hooray|praise|raised|raising|zwei erhobene handflächen|erhoben|feiern|geste|hände|handflächen|hurra|zwei
-🫶	heart hands|<3|hands|heart|love|you|hände, die herz bilden|finger|geste|hände|händeherz|handgeste|handherz|hdl|herz|liebe
-👐	open hands|hand|hands|hug|jazz|open|swerve|offene hände|hände|offen|umarmen|umarmung
-🤲	palms up together|cupped|dua|hands|palms|pray|prayer|together|up|wish|handflächen nach oben|beten|gebet|hand|hände|nach oben|zusammen
-🤝	handshake|agreement|deal|hand|meeting|shake|handschlag|hände|händeschütteln|vereinbarung
-🙏	folded hands|appreciate|ask|beg|blessed|bow|cmon|five|folded|gesture|hand|high|please|pray|thanks|thx|zusammengelegte handflächen|beten|betend|bitten|danke|danken|gebet|gefaltet|grüßen|handflächen|zusammengelegt
-✍️	writing hand|hand|write|writing|schreibende hand|schreiben|schreibend|stift
-💅	nail polish|bored|care|cosmetics|done|makeup|manicure|nail|polish|whatever|nagellack|kosmetik|maniküre|nagel|nagelpflege
-🤳	selfie|camera|phone|smartphone
-💪	flexed biceps|arm|beast|bench|biceps|bodybuilder|bro|curls|flex|gains|gym|jacked|muscle|press|ripped|strong|weightlift|angespannter bizeps|bizeps|fitnessstudio|gewichtheben|muckies|muskeln|stark|training
+👋	waving hand|bye|cya|g2g|greetings|gtg|hand|hello|hey|hi|later|outtie|ttfn|ttyl|wave|yo|you|winkende hand|auf wiedersehen|bis später|ciao|guten tag|hallo|tschüs|tschüss|winken	👋🏻 👋🏼 👋🏽 👋🏾 👋🏿
+🤚	raised back of hand|back|backhand|hand|raised|erhobene hand von hinten|erhoben|erhobener handrücken	🤚🏻 🤚🏼 🤚🏽 🤚🏾 🤚🏿
+🖐️	hand with fingers splayed|finger|fingers|hand|raised|splayed|stop|hand mit gespreizten fingern|5|fünf|gespreizt	🖐🏻 🖐🏼 🖐🏽 🖐🏾 🖐🏿
+✋	raised hand|5|five|hand|high|raised|stop|erhobene hand|erhoben|halt|handfläche|high five|schlag ein|stopp|warte	✋🏻 ✋🏼 ✋🏽 ✋🏾 ✋🏿
+🖖	vulcan salute|finger|hand|hands|salute|vulcan|vulkanischer gruß|gruß|grüßen|hände|spreizen	🖖🏻 🖖🏼 🖖🏽 🖖🏾 🖖🏿
+🫱	rightwards hand|hand|handshake|hold|reach|right|rightward|rightwards|shake|nach rechts weisende hand|ausgestreckt|ausstrecken|hände|händeschütteln|rechts|reichen|schütteln|weisen	🫱🏻 🫱🏼 🫱🏽 🫱🏾 🫱🏿
+🫲	leftwards hand|hand|handshake|hold|left|leftward|leftwards|reach|shake|nach links weisende hand|ausgestreckt|ausstrecken|hände|händeschütteln|links|reichen|schütteln|weisen	🫲🏻 🫲🏼 🫲🏽 🫲🏾 🫲🏿
+🫳	palm down hand|dismiss|down|drop|dropped|hand|palm|pick|shoo|up|hand mit handfläche nach unten|abweisen|fallen lassen|fallenlassen|handfläche|handgeste|hau ab|unten|verscheuchen|wegscheuchen|wegschicken	🫳🏻 🫳🏼 🫳🏽 🫳🏾 🫳🏿
+🫴	palm up hand|beckon|catch|come|hand|hold|know|lift|me|offer|palm|tell|hand mit handfläche nach oben|anbieten|angebot|darbieten|einladen|entgegenstrecken|handfläche|handgeste|kommen|locken|oben|reichen	🫴🏻 🫴🏼 🫴🏽 🫴🏾 🫴🏿
+🫷	leftwards pushing hand|block|five|halt|hand|high|hold|leftward|leftwards|pause|push|pushing|refuse|slap|stop|wait|nach links schiebende hand|drücken|high 5|high five|links|moment|nein|schieben|schluss|stopp|warte mal|warten	🫷🏻 🫷🏼 🫷🏽 🫷🏾 🫷🏿
+🫸	rightwards pushing hand|block|five|halt|hand|high|hold|pause|push|pushing|refuse|rightward|rightwards|slap|stop|wait|nach rechts schiebende hand|drücken|high 5|high five|moment|nein|rechts|schieben|schluss|stopp|warte mal|warten	🫸🏻 🫸🏼 🫸🏽 🫸🏾 🫸🏿
+👌	ok hand|awesome|bet|dope|fleek|fosho|got|gotcha|hand|legit|ok|okay|pinch|rad|sure|sweet|three|ok-zeichen|exzellent|finger|genial|in ordnung|natürlich|perfekt|super	👌🏻 👌🏼 👌🏽 👌🏾 👌🏿
+🤌	pinched fingers|fingers|gesture|hand|hold|huh|interrogation|patience|pinched|relax|sarcastic|ugh|what|zip|zusammengedrückte finger|bündelhand|finger|fingerspitzen|gehts noch|geste|handgeste|italienisch|was|zusammengedrückt|zusammengelegt	🤌🏻 🤌🏼 🤌🏽 🤌🏾 🤌🏿
+🤏	pinching hand|amount|bit|fingers|hand|little|pinching|small|sort|wenig-geste|betrag|finger|gering|geste|klein|menge|unbedeutend|wenig|winzig	🤏🏻 🤏🏼 🤏🏽 🤏🏾 🤏🏿
+✌️	victory hand|hand|peace|v|victory|victory-geste|sieg	✌🏻 ✌🏼 ✌🏽 ✌🏾 ✌🏿
+🤞	crossed fingers|cross|crossed|finger|fingers|hand|luck|hand mit gekreuzten fingern|gekreuzt	🤞🏻 🤞🏼 🤞🏽 🤞🏾 🤞🏿
+🫰	hand with index finger and thumb crossed|<3|crossed|expensive|finger|hand|heart|index|love|money|snap|thumb|hand mit gekreuztem zeigefinger und daumen|daumen|fingerherz|gekreuzt|geld|handgeste|kosten|teuer|zeigefinger	🫰🏻 🫰🏼 🫰🏽 🫰🏾 🫰🏿
+🤟	love-you gesture|fingers|gesture|hand|ily|love|love-you|three|you|ich-liebe-dich-geste|drei|finger|geste|hdl|liebe	🤟🏻 🤟🏼 🤟🏽 🤟🏾 🤟🏿
+🤘	sign of the horns|finger|hand|horns|rock-on|sign|teufelsgruß|corna|heavy|hörner|mano cornuta|metal|metalhand|pommesgabel|rock|teufel|yeah	🤘🏻 🤘🏼 🤘🏽 🤘🏾 🤘🏿
+🤙	call me hand|call|hand|hang|loose|me|shaka|ruf-mich-an-handzeichen|anruf|anrufen|ruf	🤙🏻 🤙🏼 🤙🏽 🤙🏾 🤙🏿
+👈	backhand index pointing left|backhand|finger|hand|index|left|point|pointing|nach links weisender zeigefinger|handrückseite|links|weisen|zeigefinger|zeigen	👈🏻 👈🏼 👈🏽 👈🏾 👈🏿
+👉	backhand index pointing right|backhand|finger|hand|index|point|pointing|right|nach rechts weisender zeigefinger|handrückseite|rechts|weisen|zeigefinger|zeigen	👉🏻 👉🏼 👉🏽 👉🏾 👉🏿
+👆	backhand index pointing up|backhand|finger|hand|index|point|pointing|up|nach oben weisender zeigefinger von hinten|aufwärts|handrücken|handrückseite|hier|hinauf|melden|oben|rauf|weisen|zeigefinger|zeigen	👆🏻 👆🏼 👆🏽 👆🏾 👆🏿
+🖕	middle finger|finger|hand|middle|mittelfinger	🖕🏻 🖕🏼 🖕🏽 🖕🏾 🖕🏿
+👇	backhand index pointing down|backhand|down|finger|hand|index|point|pointing|nach unten weisender zeigefinger|abwärts|handrücken|handrückseite|hinab|hinunter|runter|unten|weisen|zeigefinger|zeigen	👇🏻 👇🏼 👇🏽 👇🏾 👇🏿
+☝️	index pointing up|finger|hand|index|point|pointing|this|up|nach oben weisender zeigefinger von vorne|handvorderseite|hier|melden|oben|weisen|zeigefinger|zeigen	☝🏻 ☝🏼 ☝🏽 ☝🏾 ☝🏿
+🫵	index pointing at the viewer|at|finger|hand|index|pointing|poke|viewer|you|auf betrachter zeigender zeigefinger|deuten|du|fingerzeig|handgeste|sie|stupsen|zeigefinger|zeigen	🫵🏻 🫵🏼 🫵🏽 🫵🏾 🫵🏿
+👍	thumbs up|+1|good|hand|like|thumb|up|yes|daumen hoch|daumen|einverstanden|finger|gut|in ordnung|jawohl|klar|klasse|nach oben|ok|super|top	👍🏻 👍🏼 👍🏽 👍🏾 👍🏿
+👎	thumbs down|-1|bad|dislike|down|good|hand|no|nope|thumb|thumbs|daumen runter|daumen|nach unten|schlecht	👎🏻 👎🏼 👎🏽 👎🏾 👎🏿
+🫹	leftwards thumb sign|grip|left|neutral|point|that|this|daumen nach links|geschlossene finger|zeigen	🫹🏻 🫹🏼 🫹🏽 🫹🏾 🫹🏿
+🫺	rightwards thumb sign|grip|neutral|point|right|that|this|daumen nach rechts|geschlossene finger|zeigen	🫺🏻 🫺🏼 🫺🏽 🫺🏾 🫺🏿
+✊	raised fist|clenched|fist|hand|punch|raised|solidarity|erhobene faust|erhoben|faust|kampf|solidarität	✊🏻 ✊🏼 ✊🏽 ✊🏾 ✊🏿
+👊	oncoming fist|absolutely|agree|boom|bro|bruh|bump|clenched|correct|fist|hand|knuckle|oncoming|pound|punch|rock|ttyl|geballte faust|absolut|faust|geballt|korrekt|zustimmen	👊🏻 👊🏼 👊🏽 👊🏾 👊🏿
+🤛	left-facing fist|fist|left-facing|leftwards|faust nach links|faust|hand|nach links	🤛🏻 🤛🏼 🤛🏽 🤛🏾 🤛🏿
+🤜	right-facing fist|fist|right-facing|rightwards|faust nach rechts|faust|hand|nach rechts	🤜🏻 🤜🏼 🤜🏽 🤜🏾 🤜🏿
+👏	clapping hands|applause|approval|awesome|clap|congrats|congratulations|excited|good|great|hand|homie|job|nice|prayed|well|yay|klatschende hände|applaudieren|applaus|beifall|gratulation|großartig|gut|hände|klatschen|klatschend|toll	👏🏻 👏🏼 👏🏽 👏🏾 👏🏿
+🙌	raising hands|celebration|gesture|hand|hands|hooray|praise|raised|raising|zwei erhobene handflächen|erhoben|feiern|geste|hände|handflächen|hurra|zwei	🙌🏻 🙌🏼 🙌🏽 🙌🏾 🙌🏿
+🫶	heart hands|<3|hands|heart|love|you|hände, die herz bilden|finger|geste|hände|händeherz|handgeste|handherz|hdl|herz|liebe	🫶🏻 🫶🏼 🫶🏽 🫶🏾 🫶🏿
+👐	open hands|hand|hands|hug|jazz|open|swerve|offene hände|hände|offen|umarmen|umarmung	👐🏻 👐🏼 👐🏽 👐🏾 👐🏿
+🤲	palms up together|cupped|dua|hands|palms|pray|prayer|together|up|wish|handflächen nach oben|beten|gebet|hand|hände|nach oben|zusammen	🤲🏻 🤲🏼 🤲🏽 🤲🏾 🤲🏿
+🤝	handshake|agreement|deal|hand|meeting|shake|handschlag|hände|händeschütteln|vereinbarung	🤝🏻 🤝🏼 🤝🏽 🤝🏾 🤝🏿
+🙏	folded hands|appreciate|ask|beg|blessed|bow|cmon|five|folded|gesture|hand|high|please|pray|thanks|thx|zusammengelegte handflächen|beten|betend|bitten|danke|danken|gebet|gefaltet|grüßen|handflächen|zusammengelegt	🙏🏻 🙏🏼 🙏🏽 🙏🏾 🙏🏿
+✍️	writing hand|hand|write|writing|schreibende hand|schreiben|schreibend|stift	✍🏻 ✍🏼 ✍🏽 ✍🏾 ✍🏿
+💅	nail polish|bored|care|cosmetics|done|makeup|manicure|nail|polish|whatever|nagellack|kosmetik|maniküre|nagel|nagelpflege	💅🏻 💅🏼 💅🏽 💅🏾 💅🏿
+🤳	selfie|camera|phone|smartphone	🤳🏻 🤳🏼 🤳🏽 🤳🏾 🤳🏿
+💪	flexed biceps|arm|beast|bench|biceps|bodybuilder|bro|curls|flex|gains|gym|jacked|muscle|press|ripped|strong|weightlift|angespannter bizeps|bizeps|fitnessstudio|gewichtheben|muckies|muskeln|stark|training	💪🏻 💪🏼 💪🏽 💪🏾 💪🏿
 🦾	mechanical arm|accessibility|arm|mechanical|prosthetic|armprothese|barrierefreiheit|prothese
 🦿	mechanical leg|accessibility|leg|mechanical|prosthetic|beinprothese|barrierefreiheit|bein|prothese
-🦵	leg|bent|foot|kick|knee|limb|bein|extremität|fuß|gebeugtes knie|gliedmaße|knie|körperglied|körperteil|treten|tritt
-🦶	foot|ankle|feet|kick|stomp|fuß|füße|knöchel|körperteil|stampfen|treten|tritt
-👂	ear|body|ears|hear|hearing|listen|listening|sound|ohr|hören|körperteil
-🦻	ear with hearing aid|accessibility|aid|ear|hard|hearing|ohr mit hörgerät|barrierefreiheit|gehörlos|hilfsgerät|hörgerät|hörhilfe|ohr|schwerhörig|taub
-👃	nose|body|noses|nosey|odor|smell|smells|nase|körperteil|riechen
+🦵	leg|bent|foot|kick|knee|limb|bein|extremität|fuß|gebeugtes knie|gliedmaße|knie|körperglied|körperteil|treten|tritt	🦵🏻 🦵🏼 🦵🏽 🦵🏾 🦵🏿
+🦶	foot|ankle|feet|kick|stomp|fuß|füße|knöchel|körperteil|stampfen|treten|tritt	🦶🏻 🦶🏼 🦶🏽 🦶🏾 🦶🏿
+👂	ear|body|ears|hear|hearing|listen|listening|sound|ohr|hören|körperteil	👂🏻 👂🏼 👂🏽 👂🏾 👂🏿
+🦻	ear with hearing aid|accessibility|aid|ear|hard|hearing|ohr mit hörgerät|barrierefreiheit|gehörlos|hilfsgerät|hörgerät|hörhilfe|ohr|schwerhörig|taub	🦻🏻 🦻🏼 🦻🏽 🦻🏾 🦻🏿
+👃	nose|body|noses|nosey|odor|smell|smells|nase|körperteil|riechen	👃🏻 👃🏼 👃🏽 👃🏾 👃🏿
 🧠	brain|intelligent|smart|gehirn|hirn|intelligenz|klug|schlau
 🫀	anatomical heart|anatomical|beat|cardiology|heart|heartbeat|organ|pulse|real|red|herz (organ)|anatomie|herz|herzschlag|körper|körperteil|mensch|puls|schlagen
 🫁	lungs|breath|breathe|exhalation|inhalation|lung|organ|respiration|lunge|atem|atmen|ausatmen|einatmen|körper|körperteil|lungenflügel|mensch
@@ -235,171 +235,171 @@
 👅	tongue|body|lick|slurp|zunge|ätsch|hmm|körperteil|lecken|lecker|mmh
 👄	mouth|beauty|body|kiss|kissing|lips|lipstick|mund|körperteil|kuss|lippen|lippenstift
 🫦	biting lip|anxious|bite|biting|fear|flirt|flirting|kiss|lip|lipstick|nervous|sexy|uncomfortable|worried|worry|auf lippe beißen|angst|ängstlich|beißen|besorgt|flirten|flirtend|kuss|lippenstift|mund|nervös|unbehaglich|zähne
-👶	baby|babies|children|goo|infant|newborn|pregnant|young|gesicht|jung|kind|kleinkind|locke
-🧒	child|bright-eyed|grandchild|kid|young|younger|kind|enkelkind|jung|jünger|munter|strahlend
-👦	boy|bright-eyed|child|grandson|kid|son|young|younger|junge|enkelsohn|gesicht|jung|jünger|kind|munter|sohn|strahlend
-👧	girl|bright-eyed|child|daughter|granddaughter|kid|virgo|young|younger|zodiac|mädchen|enkeltochter|gesicht|jung|jünger|kind|munter|strahlend|tochter
-🧑	person|adult|erwachsen|erwachsene person|mensch
-👱	person: blond hair|blond|blond-haired|human|person|person: blondes haar|blondhaarig|gesicht|mensch
-👨	man|adult|bro|mann|erwachsen|gesicht
-🧔	person: beard|beard|bearded|person|whiskers|person: bart|bart|bärtig|schnurrbart
-🧔‍♂️	man: beard|beard|bearded|man|whiskers|mann: bart|bart|mann|mann mit bart
-🧔‍♀️	woman: beard|beard|bearded|whiskers|woman|frau: bart|bart|frau|frau mit bart
-👨‍🦰	man: red hair|adult|bro|man|red hair|mann: rotes haar|erwachsen|gesicht|mann|rotes haar
-👨‍🦱	man: curly hair|adult|bro|curly hair|man|mann: lockiges haar|erwachsen|gesicht|lockiges haar|mann
-👨‍🦳	man: white hair|adult|bro|man|white hair|mann: weißes haar|erwachsen|gesicht|mann|weißes haar
-👨‍🦲	man: bald|adult|bald|bro|man|mann: glatze|erwachsen|gesicht|glatze|mann
-👩	woman|adult|lady|frau|erwachsen|gesicht
-👩‍🦰	woman: red hair|adult|lady|red hair|woman|frau: rotes haar|erwachsen|frau|gesicht|rotes haar
-🧑‍🦰	person: red hair|adult|person|red hair|person: rotes haar|erwachsen|erwachsene person|mensch|rotes haar
-👩‍🦱	woman: curly hair|adult|curly hair|lady|woman|frau: lockiges haar|erwachsen|frau|gesicht|lockiges haar
-🧑‍🦱	person: curly hair|adult|curly hair|person|person: lockiges haar|erwachsen|erwachsene person|lockiges haar|mensch
-👩‍🦳	woman: white hair|adult|lady|white hair|woman|frau: weißes haar|erwachsen|frau|gesicht|weißes haar
-🧑‍🦳	person: white hair|adult|person|white hair|person: weißes haar|erwachsen|erwachsene person|mensch|weißes haar
-👩‍🦲	woman: bald|adult|bald|lady|woman|frau: glatze|erwachsen|frau|gesicht|glatze
-🧑‍🦲	person: bald|adult|bald|person|person: glatze|erwachsen|erwachsene person|glatze|mensch
-👱‍♀️	woman: blond hair|blond|blond-haired|blonde|hair|woman|frau: blond|blonde frau|frau|gesicht|haar
-👱‍♂️	man: blond hair|blond|blond-haired|hair|man|mann: blond|blonder mann|gesicht|haar|mann
-🧓	older person|adult|elderly|grandparent|old|person|wise|ältere person|alt|älter|erwachsen|großeltern|mensch|weise
-👴	old man|adult|bald|elderly|gramps|grandfather|grandpa|man|old|wise|älterer mann|alt|älter|erwachsen|großeltern|großvater|mann|mensch|opa|senior|weise
-👵	old woman|adult|elderly|grandma|grandmother|granny|lady|old|wise|woman|ältere frau|alt|älter|erwachsen|frau|großeltern|großmutter|mensch|oma|seniorin|weise
-🙍	person frowning|annoyed|disappointed|disgruntled|disturbed|frown|frowning|frustrated|gesture|irritated|person|upset|missmutige person|frustriert|gesicht|missmutig|runzeln|stirnrunzelnd|unzufrieden|verärgert
-🙍‍♂️	man frowning|annoyed|disappointed|disgruntled|disturbed|frown|frowning|frustrated|gesture|irritated|man|upset|missmutiger mann|frustriert|gesicht|mann|missmutig|runzeln|stirnrunzelnd|unzufrieden|verärgert
-🙍‍♀️	woman frowning|annoyed|disappointed|disgruntled|disturbed|frown|frowning|frustrated|gesture|irritated|upset|woman|missmutige frau|frau|frustriert|gesicht|missmutig|runzeln|stirnrunzelnd|unzufrieden|verärgert
-🙎	person pouting|disappointed|downtrodden|frown|grimace|person|pouting|scowl|sulk|upset|whine|schmollende person|eingeschnappt|enttäuscht|jammerd|jammern|schmollen|schmollend|verärgert
-🙎‍♂️	man pouting|disappointed|downtrodden|frown|grimace|man|pouting|scowl|sulk|upset|whine|schmollender mann|eingeschnappt|enttäuscht|jammerd|jammern|mann|schmollen|schmollend|verärgert
-🙎‍♀️	woman pouting|disappointed|downtrodden|frown|grimace|pouting|scowl|sulk|upset|whine|woman|schmollende frau|eingeschnappt|enttäuscht|frau|jammerd|jammern|schmollen|schmollend|verärgert
-🙅	person gesturing no|forbidden|gesture|hand|no|not|person|prohibit|person mit überkreuzten armen|arme|gesicht|nein|nicht|überkreuzt|verbieten|verboten
-🙅‍♂️	man gesturing no|forbidden|gesture|hand|man|no|not|prohibit|mann mit überkreuzten armen|arme|gesicht|mann|nein|nicht|überkreuzt|verbieten|verboten
-🙅‍♀️	woman gesturing no|forbidden|gesture|hand|no|not|prohibit|woman|frau mit überkreuzten armen|arme|frau|gesicht
-🙆	person gesturing ok|exercise|gesture|gesturing|hand|ok|omg|person|person mit händen auf dem kopf|geste|hände|oje|über kopf|übung
-🙆‍♂️	man gesturing ok|exercise|gesture|gesturing|hand|man|ok|omg|mann mit händen auf dem kopf|geste|hände|mann|oje|über kopf|übung
-🙆‍♀️	woman gesturing ok|exercise|gesture|gesturing|hand|ok|omg|woman|frau mit händen auf dem kopf|frau|geste|hände|oje|über kopf|übung
-💁	person tipping hand|fetch|flick|flip|gossip|hand|person|sarcasm|sarcastic|sassy|seriously|tipping|whatever|infoschalter-mitarbeiter(in)|abgekippt|beleidigen|gerüchte|geste|klatsch|klatschen|sarkasmus|sarkastisch|tratsch|tratschen
-💁‍♂️	man tipping hand|fetch|flick|flip|gossip|hand|man|sarcasm|sarcastic|sassy|seriously|tipping|whatever|infoschalter-mitarbeiter|abgekippt|beleidigen|gerüchte|geste|klatsch|klatschen|mann|sarkasmus|sarkastisch|tratsch|tratschen
-💁‍♀️	woman tipping hand|fetch|flick|flip|gossip|hand|sarcasm|sarcastic|sassy|seriously|tipping|whatever|woman|infoschalter-mitarbeiterin|auskunft|frau|informationen
-🙋	person raising hand|gesture|hand|here|know|me|person|pick|question|raise|raising|person mit erhobenem arm|aufzeigen|drankommen|drannehmen|frage|geste|heben|hier|ich|sich melden|wissen
-🙋‍♂️	man raising hand|gesture|hand|here|know|man|me|pick|question|raise|raising|mann mit erhobenem arm|aufzeigen|drankommen|drannehmen|frage|geste|heben|hier|ich|mann|sich melden|wissen
-🙋‍♀️	woman raising hand|gesture|hand|here|know|me|pick|question|raise|raising|woman|frau mit erhobenem arm|aufzeigen|drankommen|drannehmen|frage|frau|geste|heben|hier|ich|sich melden|wissen
-🧏	deaf person|accessibility|deaf|ear|gesture|hear|person|gehörlose person|barrierefreiheit|gehörlos|hören|ohr|schwerhörig|taub
-🧏‍♂️	deaf man|accessibility|deaf|ear|gesture|hear|man|gehörloser mann|gehörlos|mann|taub
-🧏‍♀️	deaf woman|accessibility|deaf|ear|gesture|hear|woman|gehörlose frau|frau|gehörlos|taub
-🙇	person bowing|apology|ask|beg|bow|bowing|favor|forgive|gesture|meditate|meditation|person|pity|regret|sorry|sich verbeugende person|bedauern|bitten|demut|entschuldigung|geste|kniefall|meditieren|unterwerfen|verbeugen|verzeihung
-🙇‍♂️	man bowing|apology|ask|beg|bow|bowing|favor|forgive|gesture|man|meditate|meditation|pity|regret|sorry|sich verbeugender mann|demut|mann|verbeugen
-🙇‍♀️	woman bowing|apology|ask|beg|bow|bowing|favor|forgive|gesture|meditate|meditation|pity|regret|sorry|woman|sich verbeugende frau|bedauern|bitten|demut|entschuldigung|frau|geste|kniefall|meditieren|unterwerfen|verbeugen|verzeihung
-🤦	person facepalming|again|bewilder|disbelief|exasperation|facepalm|no|not|oh|omg|person|shock|smh|sich an den kopf fassende person|fassen|frustriert|genervt|gesicht|kopf|oh nein|unfassbar|unglaublich|verzweifelt
-🤦‍♂️	man facepalming|again|bewilder|disbelief|exasperation|facepalm|man|no|not|oh|omg|shock|smh|sich an den kopf fassender mann|fassen|frustriert|genervt|gesicht|kopf|mann|oh nein|unfassbar|unglaublich|verzweifelt
-🤦‍♀️	woman facepalming|again|bewilder|disbelief|exasperation|facepalm|no|not|oh|omg|shock|smh|woman|sich an den kopf fassende frau|fassen|frau|frustriert|genervt|gesicht|kopf|oh nein|unfassbar|unglaublich|verzweifelt
-🤷	person shrugging|doubt|dunno|guess|idk|ignorance|indifference|knows|maybe|person|shrug|shrugging|whatever|who|schulterzuckende person|egal|gleichgültig|keine ahnung|schultern zucken|schulterzuckend|weiß nicht|zweifel
-🤷‍♂️	man shrugging|doubt|dunno|guess|idk|ignorance|indifference|knows|man|maybe|shrug|shrugging|whatever|who|schulterzuckender mann|egal|gleichgültig|keine ahnung|mann|schultern zucken|schulterzuckend|weiß nicht|zweifel
-🤷‍♀️	woman shrugging|doubt|dunno|guess|idk|ignorance|indifference|knows|maybe|shrug|shrugging|whatever|who|woman|schulterzuckende frau|egal|frau|gleichgültig|keine ahnung|schultern zucken|schulterzuckend|weiß nicht|zweifel
-🧑‍⚕️	health worker|doctor|health|healthcare|nurse|therapist|worker|arzt/ärztin|arztkittel|doktor(in)
-👨‍⚕️	man health worker|doctor|health|healthcare|man|nurse|therapist|worker|arzt|arztkittel|doktor|krankenpfleger|pfleger
-👩‍⚕️	woman health worker|doctor|health|healthcare|nurse|therapist|woman|worker|ärztin|arztkittel|doktor|krankenschwester|pflegerin
-🧑‍🎓	student|graduate|student(in)|absolvent(in)|doktorhut|uni
-👨‍🎓	man student|graduate|man|student|absolvent|diplom|doktorhut|uni
-👩‍🎓	woman student|graduate|student|woman|studentin|abschluss|absolventin|diplom|doktorhut|uni
-🧑‍🏫	teacher|instructor|lecturer|professor|lehrer(in)|dozent(in)|professor(in)
-👨‍🏫	man teacher|instructor|lecturer|man|professor|teacher|lehrer|dozent|mann|tafel
-👩‍🏫	woman teacher|instructor|lecturer|professor|teacher|woman|lehrerin|dozentin|frau|professorin
-🧑‍⚖️	judge|justice|law|scales|richter(in)|waage
-👨‍⚖️	man judge|judge|justice|law|man|scales|richter|gerechtigkeit|mann|recht
-👩‍⚖️	woman judge|judge|justice|law|scales|woman|richterin|frau|gerechtigkeit|recht
-🧑‍🌾	farmer|gardener|rancher|bauer/bäuerin|farmer(in)|gärtner(in)|landwirt(in)
-👨‍🌾	man farmer|farmer|gardener|man|rancher|bauer|ähre|gärtner|landwirt
-👩‍🌾	woman farmer|farmer|gardener|rancher|woman|bäuerin|ähre|farmerin|gärtnerin|landwirtin
-🧑‍🍳	cook|chef|koch/köchin|kochen
-👨‍🍳	man cook|chef|cook|man|koch|kochen|restaurant
-👩‍🍳	woman cook|chef|cook|woman|köchin|kochen
-🧑‍🔧	mechanic|electrician|plumber|tradesperson|mechaniker(in)|elektriker(in)|klempner(in)
-👨‍🔧	man mechanic|electrician|man|mechanic|plumber|tradesperson|mechaniker|elektriker|handwerker|klempner|mann
-👩‍🔧	woman mechanic|electrician|mechanic|plumber|tradesperson|woman|mechanikerin|elektrikerin|frau|handwerkerin|klempnerin
-🧑‍🏭	factory worker|assembly|factory|industrial|worker|fabrikarbeiter(in)|arbeiter(in)|fabrik|industriell|montage
-👨‍🏭	man factory worker|assembly|factory|industrial|man|worker|fabrikarbeiter|fabrik|helm
-👩‍🏭	woman factory worker|assembly|factory|industrial|woman|worker|fabrikarbeiterin|fabrik|frau|helm
-🧑‍💼	office worker|architect|business|manager|office|white-collar|worker|büroangestellte(r)|architekt(in)|manager(in)|schlips und kragen
-👨‍💼	man office worker|architect|business|man|manager|office|white-collar|worker|büroangestellter|angestellter|büro|mann
-👩‍💼	woman office worker|architect|business|manager|office|white-collar|woman|worker|büroangestellte|angestellte|büro|frau|managerin|mangerin
-🧑‍🔬	scientist|biologist|chemist|engineer|mathematician|physicist|wissenschaftler(in)|forscher(in)|labor
-👨‍🔬	man scientist|biologist|chemist|engineer|man|mathematician|physicist|scientist|wissenschaftler|chemie|forscher|labor
-👩‍🔬	woman scientist|biologist|chemist|engineer|mathematician|physicist|scientist|woman|wissenschaftlerin|forscherin|frau|labor
-🧑‍💻	technologist|coder|computer|developer|inventor|software|it-experte/it-expertin|bildschirm|entwickler(in)
-👨‍💻	man technologist|coder|computer|developer|inventor|man|software|technologist|it-experte|arbeit|bildschirm|büro|entwickler|mann|office
-👩‍💻	woman technologist|coder|computer|developer|inventor|software|technologist|woman|it-expertin|arbeit|bildschirm|büro|entwickler|entwicklerin|frau|laptop|office
-🧑‍🎤	singer|actor|entertainer|rock|rockstar|star|sänger(in)|entertainer(in)
-👨‍🎤	man singer|actor|entertainer|man|rock|rockstar|singer|star|sänger|mann|mikrofon|popstar|schauspieler
-👩‍🎤	woman singer|actor|entertainer|rock|rockstar|singer|star|woman|sängerin|frau|mikrofon|popstar|schauspielerin
-🧑‍🎨	artist|palette|künstler(in)|farbpalette|maler(in)
-👨‍🎨	man artist|artist|man|palette|künstler|farbpalette|maler|mann
-👩‍🎨	woman artist|artist|palette|woman|künstlerin|farbpalette|frau|malerin
-🧑‍✈️	pilot|plane|pilot(in)|flugzeug
-👨‍✈️	man pilot|man|pilot|plane|flugzeug|mann
-👩‍✈️	woman pilot|pilot|plane|woman|pilotin|flieger|flugzeug|frau
-🧑‍🚀	astronaut|rocket|space|astronaut(in)|raumfahrt|weltraum
-👨‍🚀	man astronaut|astronaut|man|rocket|space|mann|raumfahrt|weltraum
-👩‍🚀	woman astronaut|astronaut|rocket|space|woman|astronautin|frau|raumfahrt|weltraum
-🧑‍🚒	firefighter|fire|firetruck|feuerwehrmann/-frau|feuerwehrhelm
-👨‍🚒	man firefighter|fire|firefighter|firetruck|man|feuerwehrmann|feuerwehr|feuerwehrhelm|mann
-👩‍🚒	woman firefighter|fire|firefighter|firetruck|woman|feuerwehrfrau|feuerwehrhelm|frau
-👮	police officer|apprehend|arrest|citation|cop|law|officer|over|police|pulled|undercover|polizist(in)|beruf|festnehmen|gesetzeshüter|gesicht|person|polizei|polizist|polizistin|uniform|verhaften
-👮‍♂️	man police officer|apprehend|arrest|citation|cop|law|man|officer|over|police|pulled|undercover|polizist|mann|polizei
-👮‍♀️	woman police officer|apprehend|arrest|citation|cop|law|officer|over|police|pulled|undercover|woman|polizistin|beruf|festnehmen|frau|gesetzeshüterin|person|polizei|uniform|verhaften
-🕵️	detective|sleuth|spy|detektiv(in)|detektiv|lupe|sherlock|spion
-🕵️‍♂️	man detective|detective|man|sleuth|spy|detektiv|mann|spion
-🕵️‍♀️	woman detective|detective|sleuth|spy|woman|detektivin|frau|spionage|spionin
-💂	guard|buckingham|helmet|london|palace|wache|bärenfellmütze|buckingham palace|gesicht|wachfrau|wachmann|wachsoldat|wachsoldatin|wächter
-💂‍♂️	man guard|buckingham|guard|helmet|london|man|palace|wachsoldat|buckingham palace|wache
-💂‍♀️	woman guard|buckingham|guard|helmet|london|palace|woman|wachsoldatin|buckingham palace|helm|palast|wache|wächter
-🥷	ninja|assassin|fight|fighter|hidden|person|secret|skills|sly|soldier|stealth|war|ausdauer|geheimmission|kämpfer|killer|krieger|kunoichi|mörder|shinobi|soldat|vermummt
-👷	construction worker|build|construction|fix|hardhat|hat|man|person|rebuild|remodel|repair|work|worker|bauarbeiter(in)|arbeit|bau|bauarbeiter|bauarbeiterin|beruf|gesicht|helm|schutzhelm|umbauen
-👷‍♂️	man construction worker|build|construction|fix|hardhat|hat|man|rebuild|remodel|repair|work|worker|bauarbeiter|baustelle|helm
-👷‍♀️	woman construction worker|build|construction|fix|hardhat|hat|man|rebuild|remodel|repair|woman|work|worker|bauarbeiterin|bauarbeiter|baustelle|frau|helm|mann
-🫅	person with crown|crown|monarch|noble|person|regal|royal|royalty|person mit krone|adelig|könig|königin|königlich|königliche hoheit|krönung|monarchin|prinz|prinzessin
-🤴	prince|crown|fairy|fairytale|fantasy|king|royal|royalty|tale|prinz|krone
-👸	princess|crown|fairy|fairytale|fantasy|queen|royal|royalty|tale|prinzessin|gesicht|krone|märchen
-👳	person wearing turban|person|turban|wearing|person mit turban|bart|dreitagebart
-👳‍♂️	man wearing turban|man|turban|wearing|mann mit turban|gesicht|mann
-👳‍♀️	woman wearing turban|turban|wearing|woman|frau mit turban|frau|gesicht
-👲	person with skullcap|cap|chinese|gua|guapi|hat|mao|person|pi|skullcap|mann mit chinesischem hut|china|chinesisch|gesicht|hut|kappe|mütze
-🧕	woman with headscarf|bandana|head|headscarf|hijab|kerchief|mantilla|tichel|woman|frau mit kopftuch|frau|hidschab|kopftuch|person|tuch
-🤵	person in tuxedo|formal|person|tuxedo|wedding|person im smoking|anzug|bräutigam|formell|mann|smoking|vornehm
-🤵‍♂️	man in tuxedo|formal|groom|man|tuxedo|wedding|mann im smoking|mann|smoking
-🤵‍♀️	woman in tuxedo|formal|tuxedo|wedding|woman|frau im smoking|frau|smoking
-👰	person with veil|person|veil|wedding|person mit schleier|braut|braut mit schleier|gesicht|hochzeit|schleier
-👰‍♂️	man with veil|man|veil|wedding|mann mit schleier|mann|schleier
-👰‍♀️	woman with veil|bride|veil|wedding|woman|frau mit schleier|frau|schleier
-🤰	pregnant woman|pregnant|woman|schwangere frau|frau|schwanger
-🫃	pregnant man|belly|bloated|full|man|overeat|pregnant|schwangerer mann|aufgebläht|bauch|dick|person|schwanger|überfressen|zu viel gegessen
-🫄	pregnant person|belly|bloated|full|overeat|person|pregnant|stuffed|schwangere person|aufgebläht|bauch|dick|dicker bauch|schwanger|schwangerschaft|überfressen|zu viel gegessen
-🤱	breast-feeding|baby|breast|feeding|mom|mother|nursing|woman|stillen|brust|frau|person
-👩‍🍼	woman feeding baby|baby|feed|feeding|mom|mother|nanny|newborn|nursing|woman|frau, die baby die flasche gibt|eltern|flasche geben|flasche gebende frau|frau|füttern|mama|milch|mutter|neugeborenes|person|säugling
-👨‍🍼	man feeding baby|baby|dad|father|feed|feeding|man|nanny|newborn|nursing|mann, der baby die flasche gibt|flasche geben|flasche gebender mann|füttern|mann
-🧑‍🍼	person feeding baby|baby|feed|feeding|nanny|newborn|nursing|parent|person, die baby die flasche gibt|flasche geben|flasche gebende person|person
-👼	baby angel|angel|baby|church|face|fairy|fairytale|fantasy|tale|putte|engel|gesicht|kind|märchen
-🎅	santa claus|celebration|christmas|claus|fairy|fantasy|father|holiday|merry|santa|tale|xmas|weihnachtsmann|weihnachten
-🤶	mrs. claus|celebration|christmas|claus|fairy|fantasy|holiday|merry|mother|mrs|santa|tale|xmas|weihnachtsfrau|weihnachten
-🧑‍🎄	mx claus|celebration|christmas|claus|fairy|fantasy|holiday|merry|mx|santa|tale|xmas|weihnachtsperson|gesicht|gesicht mit hut|person|santa claus|weihnachten|weihnachtsfrau|weihnachtshut|weihnachtsmann|weihnachtsmütze
-🦸	superhero|good|hero|superpower|superheld(in)|held|person|superheld|superheldin|superkraft|superkräfte|superman|übermensch|umhang
-🦸‍♂️	man superhero|good|hero|man|superhero|superpower|superheld|held
-🦸‍♀️	woman superhero|good|hero|heroine|superhero|superpower|woman|heldin|superheldin
-🦹	supervillain|bad|criminal|evil|superpower|villain|bösewicht|böse|bösewichtin|krimineller|person|schurke|schurkin|superkräfte|superschurke|superschurkin|verbrecher
-🦹‍♂️	man supervillain|bad|criminal|evil|man|superpower|supervillain|villain|männlicher bösewicht|böse|bösewicht
-🦹‍♀️	woman supervillain|bad|criminal|evil|superpower|supervillain|villain|woman|weiblicher bösewicht|böse|bösewicht
-🧙	mage|fantasy|magic|play|sorcerer|sorceress|sorcery|spell|summon|witch|wizard|magier(in)|hexe|hexenmeister|magier|magiker|person|zauberer|zauberin|zaubern|zauberspruch|zauberstab
-🧙‍♂️	man mage|fantasy|mage|magic|man|play|sorcerer|sorceress|sorcery|spell|summon|witch|wizard|magier|hexenmeister|zauberer
-🧙‍♀️	woman mage|fantasy|mage|magic|play|sorcerer|sorceress|sorcery|spell|summon|witch|wizard|woman|magierin|hexe|zauberin
-🧚	fairy|fairytale|fantasy|myth|person|pixie|tale|wings|märchenfee|elf|elfe|fee|flügel|geflügelt|märchen|mystisch|wesen
-🧚‍♂️	man fairy|fairy|fairytale|fantasy|man|myth|oberon|person|pixie|puck|tale|wings|männliche fee|zauberer
-🧚‍♀️	woman fairy|fairy|fairytale|fantasy|myth|person|pixie|tale|titania|wings|woman|fee
-🧛	vampire|blood|dracula|fangs|halloween|scary|supernatural|teeth|undead|vampir|blutsauger|person|reißzähne|untot|untoter|zähne
-🧛‍♂️	man vampire|blood|fangs|halloween|man|scary|supernatural|teeth|undead|vampire|männlicher vampir|dracula|untoter
-🧛‍♀️	woman vampire|blood|fangs|halloween|scary|supernatural|teeth|undead|vampire|woman|weiblicher vampir|untoter
-🧜	merperson|creature|fairytale|folklore|ocean|sea|siren|trident|wassermensch|märchen|meerjungfrau|meermann|nixe|person|sirene|wasserfrau|wassermann
-🧜‍♂️	merman|creature|fairytale|folklore|neptune|ocean|poseidon|sea|siren|trident|triton|wassermann
-🧜‍♀️	mermaid|creature|fairytale|folklore|merwoman|ocean|sea|siren|trident|meerjungfrau|nixe|wasserfrau
-🧝	elf|elves|enchantment|fantasy|folklore|magic|magical|myth|elf(e)|elbe|elben|elbin|elfe|herr der ringe|magie|magisch|person
-🧝‍♂️	man elf|elf|elves|enchantment|fantasy|folklore|magic|magical|man|myth|alb|elbe|magisch
-🧝‍♀️	woman elf|elf|elves|enchantment|fantasy|folklore|magic|magical|myth|woman|elfe|elbin|magisch
+👶	baby|babies|children|goo|infant|newborn|pregnant|young|gesicht|jung|kind|kleinkind|locke	👶🏻 👶🏼 👶🏽 👶🏾 👶🏿
+🧒	child|bright-eyed|grandchild|kid|young|younger|kind|enkelkind|jung|jünger|munter|strahlend	🧒🏻 🧒🏼 🧒🏽 🧒🏾 🧒🏿
+👦	boy|bright-eyed|child|grandson|kid|son|young|younger|junge|enkelsohn|gesicht|jung|jünger|kind|munter|sohn|strahlend	👦🏻 👦🏼 👦🏽 👦🏾 👦🏿
+👧	girl|bright-eyed|child|daughter|granddaughter|kid|virgo|young|younger|zodiac|mädchen|enkeltochter|gesicht|jung|jünger|kind|munter|strahlend|tochter	👧🏻 👧🏼 👧🏽 👧🏾 👧🏿
+🧑	person|adult|erwachsen|erwachsene person|mensch	🧑🏻 🧑🏼 🧑🏽 🧑🏾 🧑🏿
+👱	person: blond hair|blond|blond-haired|human|person|person: blondes haar|blondhaarig|gesicht|mensch	👱🏻 👱🏼 👱🏽 👱🏾 👱🏿
+👨	man|adult|bro|mann|erwachsen|gesicht	👨🏻 👨🏼 👨🏽 👨🏾 👨🏿
+🧔	person: beard|beard|bearded|person|whiskers|person: bart|bart|bärtig|schnurrbart	🧔🏻 🧔🏼 🧔🏽 🧔🏾 🧔🏿
+🧔‍♂️	man: beard|beard|bearded|man|whiskers|mann: bart|bart|mann|mann mit bart	🧔🏻‍♂️ 🧔🏼‍♂️ 🧔🏽‍♂️ 🧔🏾‍♂️ 🧔🏿‍♂️
+🧔‍♀️	woman: beard|beard|bearded|whiskers|woman|frau: bart|bart|frau|frau mit bart	🧔🏻‍♀️ 🧔🏼‍♀️ 🧔🏽‍♀️ 🧔🏾‍♀️ 🧔🏿‍♀️
+👨‍🦰	man: red hair|adult|bro|man|red hair|mann: rotes haar|erwachsen|gesicht|mann|rotes haar	👨🏻‍🦰 👨🏼‍🦰 👨🏽‍🦰 👨🏾‍🦰 👨🏿‍🦰
+👨‍🦱	man: curly hair|adult|bro|curly hair|man|mann: lockiges haar|erwachsen|gesicht|lockiges haar|mann	👨🏻‍🦱 👨🏼‍🦱 👨🏽‍🦱 👨🏾‍🦱 👨🏿‍🦱
+👨‍🦳	man: white hair|adult|bro|man|white hair|mann: weißes haar|erwachsen|gesicht|mann|weißes haar	👨🏻‍🦳 👨🏼‍🦳 👨🏽‍🦳 👨🏾‍🦳 👨🏿‍🦳
+👨‍🦲	man: bald|adult|bald|bro|man|mann: glatze|erwachsen|gesicht|glatze|mann	👨🏻‍🦲 👨🏼‍🦲 👨🏽‍🦲 👨🏾‍🦲 👨🏿‍🦲
+👩	woman|adult|lady|frau|erwachsen|gesicht	👩🏻 👩🏼 👩🏽 👩🏾 👩🏿
+👩‍🦰	woman: red hair|adult|lady|red hair|woman|frau: rotes haar|erwachsen|frau|gesicht|rotes haar	👩🏻‍🦰 👩🏼‍🦰 👩🏽‍🦰 👩🏾‍🦰 👩🏿‍🦰
+🧑‍🦰	person: red hair|adult|person|red hair|person: rotes haar|erwachsen|erwachsene person|mensch|rotes haar	🧑🏻‍🦰 🧑🏼‍🦰 🧑🏽‍🦰 🧑🏾‍🦰 🧑🏿‍🦰
+👩‍🦱	woman: curly hair|adult|curly hair|lady|woman|frau: lockiges haar|erwachsen|frau|gesicht|lockiges haar	👩🏻‍🦱 👩🏼‍🦱 👩🏽‍🦱 👩🏾‍🦱 👩🏿‍🦱
+🧑‍🦱	person: curly hair|adult|curly hair|person|person: lockiges haar|erwachsen|erwachsene person|lockiges haar|mensch	🧑🏻‍🦱 🧑🏼‍🦱 🧑🏽‍🦱 🧑🏾‍🦱 🧑🏿‍🦱
+👩‍🦳	woman: white hair|adult|lady|white hair|woman|frau: weißes haar|erwachsen|frau|gesicht|weißes haar	👩🏻‍🦳 👩🏼‍🦳 👩🏽‍🦳 👩🏾‍🦳 👩🏿‍🦳
+🧑‍🦳	person: white hair|adult|person|white hair|person: weißes haar|erwachsen|erwachsene person|mensch|weißes haar	🧑🏻‍🦳 🧑🏼‍🦳 🧑🏽‍🦳 🧑🏾‍🦳 🧑🏿‍🦳
+👩‍🦲	woman: bald|adult|bald|lady|woman|frau: glatze|erwachsen|frau|gesicht|glatze	👩🏻‍🦲 👩🏼‍🦲 👩🏽‍🦲 👩🏾‍🦲 👩🏿‍🦲
+🧑‍🦲	person: bald|adult|bald|person|person: glatze|erwachsen|erwachsene person|glatze|mensch	🧑🏻‍🦲 🧑🏼‍🦲 🧑🏽‍🦲 🧑🏾‍🦲 🧑🏿‍🦲
+👱‍♀️	woman: blond hair|blond|blond-haired|blonde|hair|woman|frau: blond|blonde frau|frau|gesicht|haar	👱🏻‍♀️ 👱🏼‍♀️ 👱🏽‍♀️ 👱🏾‍♀️ 👱🏿‍♀️
+👱‍♂️	man: blond hair|blond|blond-haired|hair|man|mann: blond|blonder mann|gesicht|haar|mann	👱🏻‍♂️ 👱🏼‍♂️ 👱🏽‍♂️ 👱🏾‍♂️ 👱🏿‍♂️
+🧓	older person|adult|elderly|grandparent|old|person|wise|ältere person|alt|älter|erwachsen|großeltern|mensch|weise	🧓🏻 🧓🏼 🧓🏽 🧓🏾 🧓🏿
+👴	old man|adult|bald|elderly|gramps|grandfather|grandpa|man|old|wise|älterer mann|alt|älter|erwachsen|großeltern|großvater|mann|mensch|opa|senior|weise	👴🏻 👴🏼 👴🏽 👴🏾 👴🏿
+👵	old woman|adult|elderly|grandma|grandmother|granny|lady|old|wise|woman|ältere frau|alt|älter|erwachsen|frau|großeltern|großmutter|mensch|oma|seniorin|weise	👵🏻 👵🏼 👵🏽 👵🏾 👵🏿
+🙍	person frowning|annoyed|disappointed|disgruntled|disturbed|frown|frowning|frustrated|gesture|irritated|person|upset|missmutige person|frustriert|gesicht|missmutig|runzeln|stirnrunzelnd|unzufrieden|verärgert	🙍🏻 🙍🏼 🙍🏽 🙍🏾 🙍🏿
+🙍‍♂️	man frowning|annoyed|disappointed|disgruntled|disturbed|frown|frowning|frustrated|gesture|irritated|man|upset|missmutiger mann|frustriert|gesicht|mann|missmutig|runzeln|stirnrunzelnd|unzufrieden|verärgert	🙍🏻‍♂️ 🙍🏼‍♂️ 🙍🏽‍♂️ 🙍🏾‍♂️ 🙍🏿‍♂️
+🙍‍♀️	woman frowning|annoyed|disappointed|disgruntled|disturbed|frown|frowning|frustrated|gesture|irritated|upset|woman|missmutige frau|frau|frustriert|gesicht|missmutig|runzeln|stirnrunzelnd|unzufrieden|verärgert	🙍🏻‍♀️ 🙍🏼‍♀️ 🙍🏽‍♀️ 🙍🏾‍♀️ 🙍🏿‍♀️
+🙎	person pouting|disappointed|downtrodden|frown|grimace|person|pouting|scowl|sulk|upset|whine|schmollende person|eingeschnappt|enttäuscht|jammerd|jammern|schmollen|schmollend|verärgert	🙎🏻 🙎🏼 🙎🏽 🙎🏾 🙎🏿
+🙎‍♂️	man pouting|disappointed|downtrodden|frown|grimace|man|pouting|scowl|sulk|upset|whine|schmollender mann|eingeschnappt|enttäuscht|jammerd|jammern|mann|schmollen|schmollend|verärgert	🙎🏻‍♂️ 🙎🏼‍♂️ 🙎🏽‍♂️ 🙎🏾‍♂️ 🙎🏿‍♂️
+🙎‍♀️	woman pouting|disappointed|downtrodden|frown|grimace|pouting|scowl|sulk|upset|whine|woman|schmollende frau|eingeschnappt|enttäuscht|frau|jammerd|jammern|schmollen|schmollend|verärgert	🙎🏻‍♀️ 🙎🏼‍♀️ 🙎🏽‍♀️ 🙎🏾‍♀️ 🙎🏿‍♀️
+🙅	person gesturing no|forbidden|gesture|hand|no|not|person|prohibit|person mit überkreuzten armen|arme|gesicht|nein|nicht|überkreuzt|verbieten|verboten	🙅🏻 🙅🏼 🙅🏽 🙅🏾 🙅🏿
+🙅‍♂️	man gesturing no|forbidden|gesture|hand|man|no|not|prohibit|mann mit überkreuzten armen|arme|gesicht|mann|nein|nicht|überkreuzt|verbieten|verboten	🙅🏻‍♂️ 🙅🏼‍♂️ 🙅🏽‍♂️ 🙅🏾‍♂️ 🙅🏿‍♂️
+🙅‍♀️	woman gesturing no|forbidden|gesture|hand|no|not|prohibit|woman|frau mit überkreuzten armen|arme|frau|gesicht	🙅🏻‍♀️ 🙅🏼‍♀️ 🙅🏽‍♀️ 🙅🏾‍♀️ 🙅🏿‍♀️
+🙆	person gesturing ok|exercise|gesture|gesturing|hand|ok|omg|person|person mit händen auf dem kopf|geste|hände|oje|über kopf|übung	🙆🏻 🙆🏼 🙆🏽 🙆🏾 🙆🏿
+🙆‍♂️	man gesturing ok|exercise|gesture|gesturing|hand|man|ok|omg|mann mit händen auf dem kopf|geste|hände|mann|oje|über kopf|übung	🙆🏻‍♂️ 🙆🏼‍♂️ 🙆🏽‍♂️ 🙆🏾‍♂️ 🙆🏿‍♂️
+🙆‍♀️	woman gesturing ok|exercise|gesture|gesturing|hand|ok|omg|woman|frau mit händen auf dem kopf|frau|geste|hände|oje|über kopf|übung	🙆🏻‍♀️ 🙆🏼‍♀️ 🙆🏽‍♀️ 🙆🏾‍♀️ 🙆🏿‍♀️
+💁	person tipping hand|fetch|flick|flip|gossip|hand|person|sarcasm|sarcastic|sassy|seriously|tipping|whatever|infoschalter-mitarbeiter(in)|abgekippt|beleidigen|gerüchte|geste|klatsch|klatschen|sarkasmus|sarkastisch|tratsch|tratschen	💁🏻 💁🏼 💁🏽 💁🏾 💁🏿
+💁‍♂️	man tipping hand|fetch|flick|flip|gossip|hand|man|sarcasm|sarcastic|sassy|seriously|tipping|whatever|infoschalter-mitarbeiter|abgekippt|beleidigen|gerüchte|geste|klatsch|klatschen|mann|sarkasmus|sarkastisch|tratsch|tratschen	💁🏻‍♂️ 💁🏼‍♂️ 💁🏽‍♂️ 💁🏾‍♂️ 💁🏿‍♂️
+💁‍♀️	woman tipping hand|fetch|flick|flip|gossip|hand|sarcasm|sarcastic|sassy|seriously|tipping|whatever|woman|infoschalter-mitarbeiterin|auskunft|frau|informationen	💁🏻‍♀️ 💁🏼‍♀️ 💁🏽‍♀️ 💁🏾‍♀️ 💁🏿‍♀️
+🙋	person raising hand|gesture|hand|here|know|me|person|pick|question|raise|raising|person mit erhobenem arm|aufzeigen|drankommen|drannehmen|frage|geste|heben|hier|ich|sich melden|wissen	🙋🏻 🙋🏼 🙋🏽 🙋🏾 🙋🏿
+🙋‍♂️	man raising hand|gesture|hand|here|know|man|me|pick|question|raise|raising|mann mit erhobenem arm|aufzeigen|drankommen|drannehmen|frage|geste|heben|hier|ich|mann|sich melden|wissen	🙋🏻‍♂️ 🙋🏼‍♂️ 🙋🏽‍♂️ 🙋🏾‍♂️ 🙋🏿‍♂️
+🙋‍♀️	woman raising hand|gesture|hand|here|know|me|pick|question|raise|raising|woman|frau mit erhobenem arm|aufzeigen|drankommen|drannehmen|frage|frau|geste|heben|hier|ich|sich melden|wissen	🙋🏻‍♀️ 🙋🏼‍♀️ 🙋🏽‍♀️ 🙋🏾‍♀️ 🙋🏿‍♀️
+🧏	deaf person|accessibility|deaf|ear|gesture|hear|person|gehörlose person|barrierefreiheit|gehörlos|hören|ohr|schwerhörig|taub	🧏🏻 🧏🏼 🧏🏽 🧏🏾 🧏🏿
+🧏‍♂️	deaf man|accessibility|deaf|ear|gesture|hear|man|gehörloser mann|gehörlos|mann|taub	🧏🏻‍♂️ 🧏🏼‍♂️ 🧏🏽‍♂️ 🧏🏾‍♂️ 🧏🏿‍♂️
+🧏‍♀️	deaf woman|accessibility|deaf|ear|gesture|hear|woman|gehörlose frau|frau|gehörlos|taub	🧏🏻‍♀️ 🧏🏼‍♀️ 🧏🏽‍♀️ 🧏🏾‍♀️ 🧏🏿‍♀️
+🙇	person bowing|apology|ask|beg|bow|bowing|favor|forgive|gesture|meditate|meditation|person|pity|regret|sorry|sich verbeugende person|bedauern|bitten|demut|entschuldigung|geste|kniefall|meditieren|unterwerfen|verbeugen|verzeihung	🙇🏻 🙇🏼 🙇🏽 🙇🏾 🙇🏿
+🙇‍♂️	man bowing|apology|ask|beg|bow|bowing|favor|forgive|gesture|man|meditate|meditation|pity|regret|sorry|sich verbeugender mann|demut|mann|verbeugen	🙇🏻‍♂️ 🙇🏼‍♂️ 🙇🏽‍♂️ 🙇🏾‍♂️ 🙇🏿‍♂️
+🙇‍♀️	woman bowing|apology|ask|beg|bow|bowing|favor|forgive|gesture|meditate|meditation|pity|regret|sorry|woman|sich verbeugende frau|bedauern|bitten|demut|entschuldigung|frau|geste|kniefall|meditieren|unterwerfen|verbeugen|verzeihung	🙇🏻‍♀️ 🙇🏼‍♀️ 🙇🏽‍♀️ 🙇🏾‍♀️ 🙇🏿‍♀️
+🤦	person facepalming|again|bewilder|disbelief|exasperation|facepalm|no|not|oh|omg|person|shock|smh|sich an den kopf fassende person|fassen|frustriert|genervt|gesicht|kopf|oh nein|unfassbar|unglaublich|verzweifelt	🤦🏻 🤦🏼 🤦🏽 🤦🏾 🤦🏿
+🤦‍♂️	man facepalming|again|bewilder|disbelief|exasperation|facepalm|man|no|not|oh|omg|shock|smh|sich an den kopf fassender mann|fassen|frustriert|genervt|gesicht|kopf|mann|oh nein|unfassbar|unglaublich|verzweifelt	🤦🏻‍♂️ 🤦🏼‍♂️ 🤦🏽‍♂️ 🤦🏾‍♂️ 🤦🏿‍♂️
+🤦‍♀️	woman facepalming|again|bewilder|disbelief|exasperation|facepalm|no|not|oh|omg|shock|smh|woman|sich an den kopf fassende frau|fassen|frau|frustriert|genervt|gesicht|kopf|oh nein|unfassbar|unglaublich|verzweifelt	🤦🏻‍♀️ 🤦🏼‍♀️ 🤦🏽‍♀️ 🤦🏾‍♀️ 🤦🏿‍♀️
+🤷	person shrugging|doubt|dunno|guess|idk|ignorance|indifference|knows|maybe|person|shrug|shrugging|whatever|who|schulterzuckende person|egal|gleichgültig|keine ahnung|schultern zucken|schulterzuckend|weiß nicht|zweifel	🤷🏻 🤷🏼 🤷🏽 🤷🏾 🤷🏿
+🤷‍♂️	man shrugging|doubt|dunno|guess|idk|ignorance|indifference|knows|man|maybe|shrug|shrugging|whatever|who|schulterzuckender mann|egal|gleichgültig|keine ahnung|mann|schultern zucken|schulterzuckend|weiß nicht|zweifel	🤷🏻‍♂️ 🤷🏼‍♂️ 🤷🏽‍♂️ 🤷🏾‍♂️ 🤷🏿‍♂️
+🤷‍♀️	woman shrugging|doubt|dunno|guess|idk|ignorance|indifference|knows|maybe|shrug|shrugging|whatever|who|woman|schulterzuckende frau|egal|frau|gleichgültig|keine ahnung|schultern zucken|schulterzuckend|weiß nicht|zweifel	🤷🏻‍♀️ 🤷🏼‍♀️ 🤷🏽‍♀️ 🤷🏾‍♀️ 🤷🏿‍♀️
+🧑‍⚕️	health worker|doctor|health|healthcare|nurse|therapist|worker|arzt/ärztin|arztkittel|doktor(in)	🧑🏻‍⚕️ 🧑🏼‍⚕️ 🧑🏽‍⚕️ 🧑🏾‍⚕️ 🧑🏿‍⚕️
+👨‍⚕️	man health worker|doctor|health|healthcare|man|nurse|therapist|worker|arzt|arztkittel|doktor|krankenpfleger|pfleger	👨🏻‍⚕️ 👨🏼‍⚕️ 👨🏽‍⚕️ 👨🏾‍⚕️ 👨🏿‍⚕️
+👩‍⚕️	woman health worker|doctor|health|healthcare|nurse|therapist|woman|worker|ärztin|arztkittel|doktor|krankenschwester|pflegerin	👩🏻‍⚕️ 👩🏼‍⚕️ 👩🏽‍⚕️ 👩🏾‍⚕️ 👩🏿‍⚕️
+🧑‍🎓	student|graduate|student(in)|absolvent(in)|doktorhut|uni	🧑🏻‍🎓 🧑🏼‍🎓 🧑🏽‍🎓 🧑🏾‍🎓 🧑🏿‍🎓
+👨‍🎓	man student|graduate|man|student|absolvent|diplom|doktorhut|uni	👨🏻‍🎓 👨🏼‍🎓 👨🏽‍🎓 👨🏾‍🎓 👨🏿‍🎓
+👩‍🎓	woman student|graduate|student|woman|studentin|abschluss|absolventin|diplom|doktorhut|uni	👩🏻‍🎓 👩🏼‍🎓 👩🏽‍🎓 👩🏾‍🎓 👩🏿‍🎓
+🧑‍🏫	teacher|instructor|lecturer|professor|lehrer(in)|dozent(in)|professor(in)	🧑🏻‍🏫 🧑🏼‍🏫 🧑🏽‍🏫 🧑🏾‍🏫 🧑🏿‍🏫
+👨‍🏫	man teacher|instructor|lecturer|man|professor|teacher|lehrer|dozent|mann|tafel	👨🏻‍🏫 👨🏼‍🏫 👨🏽‍🏫 👨🏾‍🏫 👨🏿‍🏫
+👩‍🏫	woman teacher|instructor|lecturer|professor|teacher|woman|lehrerin|dozentin|frau|professorin	👩🏻‍🏫 👩🏼‍🏫 👩🏽‍🏫 👩🏾‍🏫 👩🏿‍🏫
+🧑‍⚖️	judge|justice|law|scales|richter(in)|waage	🧑🏻‍⚖️ 🧑🏼‍⚖️ 🧑🏽‍⚖️ 🧑🏾‍⚖️ 🧑🏿‍⚖️
+👨‍⚖️	man judge|judge|justice|law|man|scales|richter|gerechtigkeit|mann|recht	👨🏻‍⚖️ 👨🏼‍⚖️ 👨🏽‍⚖️ 👨🏾‍⚖️ 👨🏿‍⚖️
+👩‍⚖️	woman judge|judge|justice|law|scales|woman|richterin|frau|gerechtigkeit|recht	👩🏻‍⚖️ 👩🏼‍⚖️ 👩🏽‍⚖️ 👩🏾‍⚖️ 👩🏿‍⚖️
+🧑‍🌾	farmer|gardener|rancher|bauer/bäuerin|farmer(in)|gärtner(in)|landwirt(in)	🧑🏻‍🌾 🧑🏼‍🌾 🧑🏽‍🌾 🧑🏾‍🌾 🧑🏿‍🌾
+👨‍🌾	man farmer|farmer|gardener|man|rancher|bauer|ähre|gärtner|landwirt	👨🏻‍🌾 👨🏼‍🌾 👨🏽‍🌾 👨🏾‍🌾 👨🏿‍🌾
+👩‍🌾	woman farmer|farmer|gardener|rancher|woman|bäuerin|ähre|farmerin|gärtnerin|landwirtin	👩🏻‍🌾 👩🏼‍🌾 👩🏽‍🌾 👩🏾‍🌾 👩🏿‍🌾
+🧑‍🍳	cook|chef|koch/köchin|kochen	🧑🏻‍🍳 🧑🏼‍🍳 🧑🏽‍🍳 🧑🏾‍🍳 🧑🏿‍🍳
+👨‍🍳	man cook|chef|cook|man|koch|kochen|restaurant	👨🏻‍🍳 👨🏼‍🍳 👨🏽‍🍳 👨🏾‍🍳 👨🏿‍🍳
+👩‍🍳	woman cook|chef|cook|woman|köchin|kochen	👩🏻‍🍳 👩🏼‍🍳 👩🏽‍🍳 👩🏾‍🍳 👩🏿‍🍳
+🧑‍🔧	mechanic|electrician|plumber|tradesperson|mechaniker(in)|elektriker(in)|klempner(in)	🧑🏻‍🔧 🧑🏼‍🔧 🧑🏽‍🔧 🧑🏾‍🔧 🧑🏿‍🔧
+👨‍🔧	man mechanic|electrician|man|mechanic|plumber|tradesperson|mechaniker|elektriker|handwerker|klempner|mann	👨🏻‍🔧 👨🏼‍🔧 👨🏽‍🔧 👨🏾‍🔧 👨🏿‍🔧
+👩‍🔧	woman mechanic|electrician|mechanic|plumber|tradesperson|woman|mechanikerin|elektrikerin|frau|handwerkerin|klempnerin	👩🏻‍🔧 👩🏼‍🔧 👩🏽‍🔧 👩🏾‍🔧 👩🏿‍🔧
+🧑‍🏭	factory worker|assembly|factory|industrial|worker|fabrikarbeiter(in)|arbeiter(in)|fabrik|industriell|montage	🧑🏻‍🏭 🧑🏼‍🏭 🧑🏽‍🏭 🧑🏾‍🏭 🧑🏿‍🏭
+👨‍🏭	man factory worker|assembly|factory|industrial|man|worker|fabrikarbeiter|fabrik|helm	👨🏻‍🏭 👨🏼‍🏭 👨🏽‍🏭 👨🏾‍🏭 👨🏿‍🏭
+👩‍🏭	woman factory worker|assembly|factory|industrial|woman|worker|fabrikarbeiterin|fabrik|frau|helm	👩🏻‍🏭 👩🏼‍🏭 👩🏽‍🏭 👩🏾‍🏭 👩🏿‍🏭
+🧑‍💼	office worker|architect|business|manager|office|white-collar|worker|büroangestellte(r)|architekt(in)|manager(in)|schlips und kragen	🧑🏻‍💼 🧑🏼‍💼 🧑🏽‍💼 🧑🏾‍💼 🧑🏿‍💼
+👨‍💼	man office worker|architect|business|man|manager|office|white-collar|worker|büroangestellter|angestellter|büro|mann	👨🏻‍💼 👨🏼‍💼 👨🏽‍💼 👨🏾‍💼 👨🏿‍💼
+👩‍💼	woman office worker|architect|business|manager|office|white-collar|woman|worker|büroangestellte|angestellte|büro|frau|managerin|mangerin	👩🏻‍💼 👩🏼‍💼 👩🏽‍💼 👩🏾‍💼 👩🏿‍💼
+🧑‍🔬	scientist|biologist|chemist|engineer|mathematician|physicist|wissenschaftler(in)|forscher(in)|labor	🧑🏻‍🔬 🧑🏼‍🔬 🧑🏽‍🔬 🧑🏾‍🔬 🧑🏿‍🔬
+👨‍🔬	man scientist|biologist|chemist|engineer|man|mathematician|physicist|scientist|wissenschaftler|chemie|forscher|labor	👨🏻‍🔬 👨🏼‍🔬 👨🏽‍🔬 👨🏾‍🔬 👨🏿‍🔬
+👩‍🔬	woman scientist|biologist|chemist|engineer|mathematician|physicist|scientist|woman|wissenschaftlerin|forscherin|frau|labor	👩🏻‍🔬 👩🏼‍🔬 👩🏽‍🔬 👩🏾‍🔬 👩🏿‍🔬
+🧑‍💻	technologist|coder|computer|developer|inventor|software|it-experte/it-expertin|bildschirm|entwickler(in)	🧑🏻‍💻 🧑🏼‍💻 🧑🏽‍💻 🧑🏾‍💻 🧑🏿‍💻
+👨‍💻	man technologist|coder|computer|developer|inventor|man|software|technologist|it-experte|arbeit|bildschirm|büro|entwickler|mann|office	👨🏻‍💻 👨🏼‍💻 👨🏽‍💻 👨🏾‍💻 👨🏿‍💻
+👩‍💻	woman technologist|coder|computer|developer|inventor|software|technologist|woman|it-expertin|arbeit|bildschirm|büro|entwickler|entwicklerin|frau|laptop|office	👩🏻‍💻 👩🏼‍💻 👩🏽‍💻 👩🏾‍💻 👩🏿‍💻
+🧑‍🎤	singer|actor|entertainer|rock|rockstar|star|sänger(in)|entertainer(in)	🧑🏻‍🎤 🧑🏼‍🎤 🧑🏽‍🎤 🧑🏾‍🎤 🧑🏿‍🎤
+👨‍🎤	man singer|actor|entertainer|man|rock|rockstar|singer|star|sänger|mann|mikrofon|popstar|schauspieler	👨🏻‍🎤 👨🏼‍🎤 👨🏽‍🎤 👨🏾‍🎤 👨🏿‍🎤
+👩‍🎤	woman singer|actor|entertainer|rock|rockstar|singer|star|woman|sängerin|frau|mikrofon|popstar|schauspielerin	👩🏻‍🎤 👩🏼‍🎤 👩🏽‍🎤 👩🏾‍🎤 👩🏿‍🎤
+🧑‍🎨	artist|palette|künstler(in)|farbpalette|maler(in)	🧑🏻‍🎨 🧑🏼‍🎨 🧑🏽‍🎨 🧑🏾‍🎨 🧑🏿‍🎨
+👨‍🎨	man artist|artist|man|palette|künstler|farbpalette|maler|mann	👨🏻‍🎨 👨🏼‍🎨 👨🏽‍🎨 👨🏾‍🎨 👨🏿‍🎨
+👩‍🎨	woman artist|artist|palette|woman|künstlerin|farbpalette|frau|malerin	👩🏻‍🎨 👩🏼‍🎨 👩🏽‍🎨 👩🏾‍🎨 👩🏿‍🎨
+🧑‍✈️	pilot|plane|pilot(in)|flugzeug	🧑🏻‍✈️ 🧑🏼‍✈️ 🧑🏽‍✈️ 🧑🏾‍✈️ 🧑🏿‍✈️
+👨‍✈️	man pilot|man|pilot|plane|flugzeug|mann	👨🏻‍✈️ 👨🏼‍✈️ 👨🏽‍✈️ 👨🏾‍✈️ 👨🏿‍✈️
+👩‍✈️	woman pilot|pilot|plane|woman|pilotin|flieger|flugzeug|frau	👩🏻‍✈️ 👩🏼‍✈️ 👩🏽‍✈️ 👩🏾‍✈️ 👩🏿‍✈️
+🧑‍🚀	astronaut|rocket|space|astronaut(in)|raumfahrt|weltraum	🧑🏻‍🚀 🧑🏼‍🚀 🧑🏽‍🚀 🧑🏾‍🚀 🧑🏿‍🚀
+👨‍🚀	man astronaut|astronaut|man|rocket|space|mann|raumfahrt|weltraum	👨🏻‍🚀 👨🏼‍🚀 👨🏽‍🚀 👨🏾‍🚀 👨🏿‍🚀
+👩‍🚀	woman astronaut|astronaut|rocket|space|woman|astronautin|frau|raumfahrt|weltraum	👩🏻‍🚀 👩🏼‍🚀 👩🏽‍🚀 👩🏾‍🚀 👩🏿‍🚀
+🧑‍🚒	firefighter|fire|firetruck|feuerwehrmann/-frau|feuerwehrhelm	🧑🏻‍🚒 🧑🏼‍🚒 🧑🏽‍🚒 🧑🏾‍🚒 🧑🏿‍🚒
+👨‍🚒	man firefighter|fire|firefighter|firetruck|man|feuerwehrmann|feuerwehr|feuerwehrhelm|mann	👨🏻‍🚒 👨🏼‍🚒 👨🏽‍🚒 👨🏾‍🚒 👨🏿‍🚒
+👩‍🚒	woman firefighter|fire|firefighter|firetruck|woman|feuerwehrfrau|feuerwehrhelm|frau	👩🏻‍🚒 👩🏼‍🚒 👩🏽‍🚒 👩🏾‍🚒 👩🏿‍🚒
+👮	police officer|apprehend|arrest|citation|cop|law|officer|over|police|pulled|undercover|polizist(in)|beruf|festnehmen|gesetzeshüter|gesicht|person|polizei|polizist|polizistin|uniform|verhaften	👮🏻 👮🏼 👮🏽 👮🏾 👮🏿
+👮‍♂️	man police officer|apprehend|arrest|citation|cop|law|man|officer|over|police|pulled|undercover|polizist|mann|polizei	👮🏻‍♂️ 👮🏼‍♂️ 👮🏽‍♂️ 👮🏾‍♂️ 👮🏿‍♂️
+👮‍♀️	woman police officer|apprehend|arrest|citation|cop|law|officer|over|police|pulled|undercover|woman|polizistin|beruf|festnehmen|frau|gesetzeshüterin|person|polizei|uniform|verhaften	👮🏻‍♀️ 👮🏼‍♀️ 👮🏽‍♀️ 👮🏾‍♀️ 👮🏿‍♀️
+🕵️	detective|sleuth|spy|detektiv(in)|detektiv|lupe|sherlock|spion	🕵🏻 🕵🏼 🕵🏽 🕵🏾 🕵🏿
+🕵️‍♂️	man detective|detective|man|sleuth|spy|detektiv|mann|spion	🕵🏻‍♂️ 🕵🏼‍♂️ 🕵🏽‍♂️ 🕵🏾‍♂️ 🕵🏿‍♂️
+🕵️‍♀️	woman detective|detective|sleuth|spy|woman|detektivin|frau|spionage|spionin	🕵🏻‍♀️ 🕵🏼‍♀️ 🕵🏽‍♀️ 🕵🏾‍♀️ 🕵🏿‍♀️
+💂	guard|buckingham|helmet|london|palace|wache|bärenfellmütze|buckingham palace|gesicht|wachfrau|wachmann|wachsoldat|wachsoldatin|wächter	💂🏻 💂🏼 💂🏽 💂🏾 💂🏿
+💂‍♂️	man guard|buckingham|guard|helmet|london|man|palace|wachsoldat|buckingham palace|wache	💂🏻‍♂️ 💂🏼‍♂️ 💂🏽‍♂️ 💂🏾‍♂️ 💂🏿‍♂️
+💂‍♀️	woman guard|buckingham|guard|helmet|london|palace|woman|wachsoldatin|buckingham palace|helm|palast|wache|wächter	💂🏻‍♀️ 💂🏼‍♀️ 💂🏽‍♀️ 💂🏾‍♀️ 💂🏿‍♀️
+🥷	ninja|assassin|fight|fighter|hidden|person|secret|skills|sly|soldier|stealth|war|ausdauer|geheimmission|kämpfer|killer|krieger|kunoichi|mörder|shinobi|soldat|vermummt	🥷🏻 🥷🏼 🥷🏽 🥷🏾 🥷🏿
+👷	construction worker|build|construction|fix|hardhat|hat|man|person|rebuild|remodel|repair|work|worker|bauarbeiter(in)|arbeit|bau|bauarbeiter|bauarbeiterin|beruf|gesicht|helm|schutzhelm|umbauen	👷🏻 👷🏼 👷🏽 👷🏾 👷🏿
+👷‍♂️	man construction worker|build|construction|fix|hardhat|hat|man|rebuild|remodel|repair|work|worker|bauarbeiter|baustelle|helm	👷🏻‍♂️ 👷🏼‍♂️ 👷🏽‍♂️ 👷🏾‍♂️ 👷🏿‍♂️
+👷‍♀️	woman construction worker|build|construction|fix|hardhat|hat|man|rebuild|remodel|repair|woman|work|worker|bauarbeiterin|bauarbeiter|baustelle|frau|helm|mann	👷🏻‍♀️ 👷🏼‍♀️ 👷🏽‍♀️ 👷🏾‍♀️ 👷🏿‍♀️
+🫅	person with crown|crown|monarch|noble|person|regal|royal|royalty|person mit krone|adelig|könig|königin|königlich|königliche hoheit|krönung|monarchin|prinz|prinzessin	🫅🏻 🫅🏼 🫅🏽 🫅🏾 🫅🏿
+🤴	prince|crown|fairy|fairytale|fantasy|king|royal|royalty|tale|prinz|krone	🤴🏻 🤴🏼 🤴🏽 🤴🏾 🤴🏿
+👸	princess|crown|fairy|fairytale|fantasy|queen|royal|royalty|tale|prinzessin|gesicht|krone|märchen	👸🏻 👸🏼 👸🏽 👸🏾 👸🏿
+👳	person wearing turban|person|turban|wearing|person mit turban|bart|dreitagebart	👳🏻 👳🏼 👳🏽 👳🏾 👳🏿
+👳‍♂️	man wearing turban|man|turban|wearing|mann mit turban|gesicht|mann	👳🏻‍♂️ 👳🏼‍♂️ 👳🏽‍♂️ 👳🏾‍♂️ 👳🏿‍♂️
+👳‍♀️	woman wearing turban|turban|wearing|woman|frau mit turban|frau|gesicht	👳🏻‍♀️ 👳🏼‍♀️ 👳🏽‍♀️ 👳🏾‍♀️ 👳🏿‍♀️
+👲	person with skullcap|cap|chinese|gua|guapi|hat|mao|person|pi|skullcap|mann mit chinesischem hut|china|chinesisch|gesicht|hut|kappe|mütze	👲🏻 👲🏼 👲🏽 👲🏾 👲🏿
+🧕	woman with headscarf|bandana|head|headscarf|hijab|kerchief|mantilla|tichel|woman|frau mit kopftuch|frau|hidschab|kopftuch|person|tuch	🧕🏻 🧕🏼 🧕🏽 🧕🏾 🧕🏿
+🤵	person in tuxedo|formal|person|tuxedo|wedding|person im smoking|anzug|bräutigam|formell|mann|smoking|vornehm	🤵🏻 🤵🏼 🤵🏽 🤵🏾 🤵🏿
+🤵‍♂️	man in tuxedo|formal|groom|man|tuxedo|wedding|mann im smoking|mann|smoking	🤵🏻‍♂️ 🤵🏼‍♂️ 🤵🏽‍♂️ 🤵🏾‍♂️ 🤵🏿‍♂️
+🤵‍♀️	woman in tuxedo|formal|tuxedo|wedding|woman|frau im smoking|frau|smoking	🤵🏻‍♀️ 🤵🏼‍♀️ 🤵🏽‍♀️ 🤵🏾‍♀️ 🤵🏿‍♀️
+👰	person with veil|person|veil|wedding|person mit schleier|braut|braut mit schleier|gesicht|hochzeit|schleier	👰🏻 👰🏼 👰🏽 👰🏾 👰🏿
+👰‍♂️	man with veil|man|veil|wedding|mann mit schleier|mann|schleier	👰🏻‍♂️ 👰🏼‍♂️ 👰🏽‍♂️ 👰🏾‍♂️ 👰🏿‍♂️
+👰‍♀️	woman with veil|bride|veil|wedding|woman|frau mit schleier|frau|schleier	👰🏻‍♀️ 👰🏼‍♀️ 👰🏽‍♀️ 👰🏾‍♀️ 👰🏿‍♀️
+🤰	pregnant woman|pregnant|woman|schwangere frau|frau|schwanger	🤰🏻 🤰🏼 🤰🏽 🤰🏾 🤰🏿
+🫃	pregnant man|belly|bloated|full|man|overeat|pregnant|schwangerer mann|aufgebläht|bauch|dick|person|schwanger|überfressen|zu viel gegessen	🫃🏻 🫃🏼 🫃🏽 🫃🏾 🫃🏿
+🫄	pregnant person|belly|bloated|full|overeat|person|pregnant|stuffed|schwangere person|aufgebläht|bauch|dick|dicker bauch|schwanger|schwangerschaft|überfressen|zu viel gegessen	🫄🏻 🫄🏼 🫄🏽 🫄🏾 🫄🏿
+🤱	breast-feeding|baby|breast|feeding|mom|mother|nursing|woman|stillen|brust|frau|person	🤱🏻 🤱🏼 🤱🏽 🤱🏾 🤱🏿
+👩‍🍼	woman feeding baby|baby|feed|feeding|mom|mother|nanny|newborn|nursing|woman|frau, die baby die flasche gibt|eltern|flasche geben|flasche gebende frau|frau|füttern|mama|milch|mutter|neugeborenes|person|säugling	👩🏻‍🍼 👩🏼‍🍼 👩🏽‍🍼 👩🏾‍🍼 👩🏿‍🍼
+👨‍🍼	man feeding baby|baby|dad|father|feed|feeding|man|nanny|newborn|nursing|mann, der baby die flasche gibt|flasche geben|flasche gebender mann|füttern|mann	👨🏻‍🍼 👨🏼‍🍼 👨🏽‍🍼 👨🏾‍🍼 👨🏿‍🍼
+🧑‍🍼	person feeding baby|baby|feed|feeding|nanny|newborn|nursing|parent|person, die baby die flasche gibt|flasche geben|flasche gebende person|person	🧑🏻‍🍼 🧑🏼‍🍼 🧑🏽‍🍼 🧑🏾‍🍼 🧑🏿‍🍼
+👼	baby angel|angel|baby|church|face|fairy|fairytale|fantasy|tale|putte|engel|gesicht|kind|märchen	👼🏻 👼🏼 👼🏽 👼🏾 👼🏿
+🎅	santa claus|celebration|christmas|claus|fairy|fantasy|father|holiday|merry|santa|tale|xmas|weihnachtsmann|weihnachten	🎅🏻 🎅🏼 🎅🏽 🎅🏾 🎅🏿
+🤶	mrs. claus|celebration|christmas|claus|fairy|fantasy|holiday|merry|mother|mrs|santa|tale|xmas|weihnachtsfrau|weihnachten	🤶🏻 🤶🏼 🤶🏽 🤶🏾 🤶🏿
+🧑‍🎄	mx claus|celebration|christmas|claus|fairy|fantasy|holiday|merry|mx|santa|tale|xmas|weihnachtsperson|gesicht|gesicht mit hut|person|santa claus|weihnachten|weihnachtsfrau|weihnachtshut|weihnachtsmann|weihnachtsmütze	🧑🏻‍🎄 🧑🏼‍🎄 🧑🏽‍🎄 🧑🏾‍🎄 🧑🏿‍🎄
+🦸	superhero|good|hero|superpower|superheld(in)|held|person|superheld|superheldin|superkraft|superkräfte|superman|übermensch|umhang	🦸🏻 🦸🏼 🦸🏽 🦸🏾 🦸🏿
+🦸‍♂️	man superhero|good|hero|man|superhero|superpower|superheld|held	🦸🏻‍♂️ 🦸🏼‍♂️ 🦸🏽‍♂️ 🦸🏾‍♂️ 🦸🏿‍♂️
+🦸‍♀️	woman superhero|good|hero|heroine|superhero|superpower|woman|heldin|superheldin	🦸🏻‍♀️ 🦸🏼‍♀️ 🦸🏽‍♀️ 🦸🏾‍♀️ 🦸🏿‍♀️
+🦹	supervillain|bad|criminal|evil|superpower|villain|bösewicht|böse|bösewichtin|krimineller|person|schurke|schurkin|superkräfte|superschurke|superschurkin|verbrecher	🦹🏻 🦹🏼 🦹🏽 🦹🏾 🦹🏿
+🦹‍♂️	man supervillain|bad|criminal|evil|man|superpower|supervillain|villain|männlicher bösewicht|böse|bösewicht	🦹🏻‍♂️ 🦹🏼‍♂️ 🦹🏽‍♂️ 🦹🏾‍♂️ 🦹🏿‍♂️
+🦹‍♀️	woman supervillain|bad|criminal|evil|superpower|supervillain|villain|woman|weiblicher bösewicht|böse|bösewicht	🦹🏻‍♀️ 🦹🏼‍♀️ 🦹🏽‍♀️ 🦹🏾‍♀️ 🦹🏿‍♀️
+🧙	mage|fantasy|magic|play|sorcerer|sorceress|sorcery|spell|summon|witch|wizard|magier(in)|hexe|hexenmeister|magier|magiker|person|zauberer|zauberin|zaubern|zauberspruch|zauberstab	🧙🏻 🧙🏼 🧙🏽 🧙🏾 🧙🏿
+🧙‍♂️	man mage|fantasy|mage|magic|man|play|sorcerer|sorceress|sorcery|spell|summon|witch|wizard|magier|hexenmeister|zauberer	🧙🏻‍♂️ 🧙🏼‍♂️ 🧙🏽‍♂️ 🧙🏾‍♂️ 🧙🏿‍♂️
+🧙‍♀️	woman mage|fantasy|mage|magic|play|sorcerer|sorceress|sorcery|spell|summon|witch|wizard|woman|magierin|hexe|zauberin	🧙🏻‍♀️ 🧙🏼‍♀️ 🧙🏽‍♀️ 🧙🏾‍♀️ 🧙🏿‍♀️
+🧚	fairy|fairytale|fantasy|myth|person|pixie|tale|wings|märchenfee|elf|elfe|fee|flügel|geflügelt|märchen|mystisch|wesen	🧚🏻 🧚🏼 🧚🏽 🧚🏾 🧚🏿
+🧚‍♂️	man fairy|fairy|fairytale|fantasy|man|myth|oberon|person|pixie|puck|tale|wings|männliche fee|zauberer	🧚🏻‍♂️ 🧚🏼‍♂️ 🧚🏽‍♂️ 🧚🏾‍♂️ 🧚🏿‍♂️
+🧚‍♀️	woman fairy|fairy|fairytale|fantasy|myth|person|pixie|tale|titania|wings|woman|fee	🧚🏻‍♀️ 🧚🏼‍♀️ 🧚🏽‍♀️ 🧚🏾‍♀️ 🧚🏿‍♀️
+🧛	vampire|blood|dracula|fangs|halloween|scary|supernatural|teeth|undead|vampir|blutsauger|person|reißzähne|untot|untoter|zähne	🧛🏻 🧛🏼 🧛🏽 🧛🏾 🧛🏿
+🧛‍♂️	man vampire|blood|fangs|halloween|man|scary|supernatural|teeth|undead|vampire|männlicher vampir|dracula|untoter	🧛🏻‍♂️ 🧛🏼‍♂️ 🧛🏽‍♂️ 🧛🏾‍♂️ 🧛🏿‍♂️
+🧛‍♀️	woman vampire|blood|fangs|halloween|scary|supernatural|teeth|undead|vampire|woman|weiblicher vampir|untoter	🧛🏻‍♀️ 🧛🏼‍♀️ 🧛🏽‍♀️ 🧛🏾‍♀️ 🧛🏿‍♀️
+🧜	merperson|creature|fairytale|folklore|ocean|sea|siren|trident|wassermensch|märchen|meerjungfrau|meermann|nixe|person|sirene|wasserfrau|wassermann	🧜🏻 🧜🏼 🧜🏽 🧜🏾 🧜🏿
+🧜‍♂️	merman|creature|fairytale|folklore|neptune|ocean|poseidon|sea|siren|trident|triton|wassermann	🧜🏻‍♂️ 🧜🏼‍♂️ 🧜🏽‍♂️ 🧜🏾‍♂️ 🧜🏿‍♂️
+🧜‍♀️	mermaid|creature|fairytale|folklore|merwoman|ocean|sea|siren|trident|meerjungfrau|nixe|wasserfrau	🧜🏻‍♀️ 🧜🏼‍♀️ 🧜🏽‍♀️ 🧜🏾‍♀️ 🧜🏿‍♀️
+🧝	elf|elves|enchantment|fantasy|folklore|magic|magical|myth|elf(e)|elbe|elben|elbin|elfe|herr der ringe|magie|magisch|person	🧝🏻 🧝🏼 🧝🏽 🧝🏾 🧝🏿
+🧝‍♂️	man elf|elf|elves|enchantment|fantasy|folklore|magic|magical|man|myth|alb|elbe|magisch	🧝🏻‍♂️ 🧝🏼‍♂️ 🧝🏽‍♂️ 🧝🏾‍♂️ 🧝🏿‍♂️
+🧝‍♀️	woman elf|elf|elves|enchantment|fantasy|folklore|magic|magical|myth|woman|elfe|elbin|magisch	🧝🏻‍♀️ 🧝🏼‍♀️ 🧝🏽‍♀️ 🧝🏾‍♀️ 🧝🏿‍♀️
 🧞	genie|djinn|fantasy|jinn|lamp|myth|rub|wishes|flaschengeist|aladdin|aladin|dschinn|lampe|person|wunderlampe|wünsche
 🧞‍♂️	man genie|djinn|fantasy|genie|jinn|lamp|man|myth|rub|wishes|männlicher flaschengeist|dschinn
 🧞‍♀️	woman genie|djinn|fantasy|genie|jinn|lamp|myth|rub|wishes|woman|weiblicher flaschengeist|dschinn
@@ -408,124 +408,124 @@
 🧟‍♀️	woman zombie|apocalypse|dead|halloween|horror|scary|undead|walking|woman|zombie|weiblicher zombie|untote|wandelnde tote
 🧌	troll|fairy|fantasy|monster|tale|trolling|gruslig|kobold|märchen|ork|ungeheuer
 🫈	hairy creature|bigfoot|cryptid|forest|giant|hairy|sasquatch|woodwose|yeti|haariges wesen|fabelwesen|gigant|haarig|kryptid|riese|wald|wilder mann
-💆	person getting massage|face|getting|headache|massage|person|relax|relaxing|salon|soothe|spa|tension|therapy|treatment|person, die eine kopfmassage bekommt|behandlung|die eine kopfmassage bekommt|entspannen|kopfmassage|kopfschmerzen|migräne|therapie
-💆‍♂️	man getting massage|face|getting|headache|man|massage|relax|relaxing|salon|soothe|spa|tension|therapy|treatment|mann, der eine kopfmassage bekommt|der eine kopfmassage bekommt|entspannen|kopfmassage|kopfschmerzen|mann
-💆‍♀️	woman getting massage|face|getting|headache|massage|relax|relaxing|salon|soothe|spa|tension|therapy|treatment|woman|frau, die eine kopfmassage bekommt|behandlung|entspannen|entspannend|frau|gesicht|kopf|kopfmassage|kopfschmerzen|kopfweh|lindern|relaxen|therapie|verspannung
-💇	person getting haircut|barber|beauty|chop|cosmetology|cut|groom|hair|haircut|parlor|person|shears|style|person beim haareschneiden|friseur|friseurin|friseuse|frisör|frisörin|frisur|haare|haarschnitt|schere
-💇‍♂️	man getting haircut|barber|beauty|chop|cosmetology|cut|groom|hair|haircut|man|parlor|person|shears|style|mann beim haareschneiden|friseur|frisur|haarschnitt|mann|salon|schere
-💇‍♀️	woman getting haircut|barber|beauty|chop|cosmetology|cut|groom|hair|haircut|parlor|person|shears|style|woman|frau beim haareschneiden|frau|friseur|haarschnitt|schere
-🚶	person walking|amble|gait|hike|man|pace|pedestrian|person|stride|stroll|walk|walking|fußgänger(in)|fußgänger|fußgängerin|gehen|gehend|schlendern|schlurfen|wandern
-🚶‍♂️	man walking|amble|gait|hike|man|pace|pedestrian|stride|stroll|walk|walking|fußgänger|gehen|mann|spaziergang
-🚶‍♀️	woman walking|amble|gait|hike|man|pace|pedestrian|stride|stroll|walk|walking|woman|fußgängerin|frau|gehen|schlendern|spazieren|spaziergang
-🚶‍➡️	person walking: facing right|amble|facing|gait|hike|man|pace|pedestrian|person|right|stride|stroll|walk|walking|fußgänger(in): nach rechts|fußgänger|fußgänger(in)|fußgängerin|gehen|gehend|nach|rechts|schlendern|schlurfen|wandern
-🚶‍♀️‍➡️	woman walking: facing right|amble|facing|gait|hike|man|pace|pedestrian|right|stride|stroll|walk|walking|woman|fußgängerin: nach rechts|frau|fußgängerin|gehen|nach|rechts|schlendern|spazieren|spaziergang
-🚶‍♂️‍➡️	man walking: facing right|amble|facing|gait|hike|man|pace|pedestrian|right|stride|stroll|walk|walking|fußgänger: nach rechts|fußgänger|gehen|mann|nach|rechts|spaziergang
-🧍	person standing|person|stand|standing|stehende person|mensch|stehen
-🧍‍♂️	man standing|man|stand|standing|stehender mann|mann|stehen
-🧍‍♀️	woman standing|stand|standing|woman|stehende frau|frau|stehen
-🧎	person kneeling|kneel|kneeling|knees|person|kniende person|fersensitz|knien|kniend|meditation|meditieren|mensch|seiza|zazen
-🧎‍♂️	man kneeling|kneel|kneeling|knees|man|kniender mann|kniend|mann
-🧎‍♀️	woman kneeling|kneel|kneeling|knees|woman|kniende frau|frau|kniend
-🧎‍➡️	person kneeling: facing right|facing|kneel|kneeling|knees|person|right|kniende person: nach rechts|fersensitz|knien|kniend|kniende person|meditation|meditieren|mensch|nach|rechts|seiza|zazen
-🧎‍♀️‍➡️	woman kneeling: facing right|facing|kneel|kneeling|knees|right|woman|kniende frau: nach rechts|frau|kniend|kniende frau|nach|rechts
-🧎‍♂️‍➡️	man kneeling: facing right|facing|kneel|kneeling|knees|man|right|kniender mann: nach rechts|kniend|kniender mann|mann|nach|rechts
-🧑‍🦯	person with white cane|accessibility|blind|cane|person|probing|white|person mit langstock|barrierefreiheit|person mit blindenstock
-🧑‍🦯‍➡️	person with white cane: facing right|accessibility|blind|cane|facing|person|probing|right|white|person mit langstock: nach rechts|barrierefreiheit|nach|person mit blindenstock|person mit langstock|rechts
-👨‍🦯	man with white cane|accessibility|blind|cane|man|probing|white|mann mit langstock|barrierefreiheit|behinderung|mann|mann mit blindenstock|mann mit gehstock|mensch|person|sehbehindert
-👨‍🦯‍➡️	man with white cane: facing right|accessibility|blind|cane|facing|man|probing|right|white|mann mit langstock: nach rechts|barrierefreiheit|behinderung|mann|mann mit blindenstock|mann mit gehstock|mann mit langstock|mensch|nach|person|rechts|sehbehindert
-👩‍🦯	woman with white cane|accessibility|blind|cane|probing|white|woman|frau mit langstock|barrierefreiheit|behinderung|frau|frau mit blindenstock|frau mit gehstock|mensch|person
-👩‍🦯‍➡️	woman with white cane: facing right|accessibility|blind|cane|facing|probing|right|white|woman|frau mit langstock: nach rechts|barrierefreiheit|behinderung|frau|frau mit blindenstock|frau mit gehstock|frau mit langstock|mensch|nach|person|rechts
-🧑‍🦼	person in motorized wheelchair|accessibility|motorized|person|wheelchair|person in elektrischem rollstuhl|barrierefreiheit|rollstuhl
-🧑‍🦼‍➡️	person in motorized wheelchair: facing right|accessibility|facing|motorized|person|right|wheelchair|person in elektrischem rollstuhl: nach rechts|barrierefreiheit|nach|person in elektrischem rollstuhl|rechts|rollstuhl
-👨‍🦼	man in motorized wheelchair|accessibility|man|motorized|wheelchair|mann in elektrischem rollstuhl|barrierefreiheit|behinderung|mann|mann in rollstuhl|mensch|person|rollstuhl
-👨‍🦼‍➡️	man in motorized wheelchair: facing right|accessibility|facing|man|motorized|right|wheelchair|mann in elektrischem rollstuhl: nach rechts|barrierefreiheit|behinderung|mann|mann in elektrischem rollstuhl|mann in rollstuhl|mensch|nach|person|rechts|rollstuhl
-👩‍🦼	woman in motorized wheelchair|accessibility|motorized|wheelchair|woman|frau in elektrischem rollstuhl|barrierefreiheit|behinderung|frau|frau in rollstuhl|mensch|person|rollstuhl
-👩‍🦼‍➡️	woman in motorized wheelchair: facing right|accessibility|facing|motorized|right|wheelchair|woman|frau in elektrischem rollstuhl: nach rechts|barrierefreiheit|behinderung|frau|frau in elektrischem rollstuhl|frau in rollstuhl|mensch|nach|person|rechts|rollstuhl
-🧑‍🦽	person in manual wheelchair|accessibility|manual|person|wheelchair|person in manuellem rollstuhl|barrierefreiheit|rollstuhl
-🧑‍🦽‍➡️	person in manual wheelchair: facing right|accessibility|facing|manual|person|right|wheelchair|person in manuellem rollstuhl: nach rechts|barrierefreiheit|nach|person in manuellem rollstuhl|rechts|rollstuhl
-👨‍🦽	man in manual wheelchair|accessibility|man|manual|wheelchair|mann in manuellem rollstuhl|barrierefreiheit|behinderung|mann|mann in rollstuhl|mensch|person|rollstuhl
-👨‍🦽‍➡️	man in manual wheelchair: facing right|accessibility|facing|man|manual|right|wheelchair|mann in manuellem rollstuhl: nach rechts|barrierefreiheit|behinderung|mann|mann in manuellem rollstuhl|mann in rollstuhl|mensch|nach|person|rechts|rollstuhl
-👩‍🦽	woman in manual wheelchair|accessibility|manual|wheelchair|woman|frau in manuellem rollstuhl|barrierefreiheit|behinderung|frau|frau in rollstuhl|mensch|person|rollstuhl
-👩‍🦽‍➡️	woman in manual wheelchair: facing right|accessibility|facing|manual|right|wheelchair|woman|frau in manuellem rollstuhl: nach rechts|barrierefreiheit|behinderung|frau|frau in manuellem rollstuhl|frau in rollstuhl|mensch|nach|person|rechts|rollstuhl
-🏃	person running|fast|hurry|marathon|move|person|quick|race|racing|run|rush|speed|laufende person|eilig|joggen|laufen|läufer|läuferin|rennen|schnell|sport
-🏃‍♂️	man running|fast|hurry|man|marathon|move|quick|race|racing|run|rush|speed|laufender mann|joggen|jogger|laufen
-🏃‍♀️	woman running|fast|hurry|marathon|move|quick|race|racing|run|rush|speed|woman|laufende frau|athlet|athletin|frau|joggen|joggerin|laufen|läufer|läuferin|rennen|renner|rennerin|rennt|schell
-🏃‍➡️	person running: facing right|facing|fast|hurry|marathon|move|person|quick|race|racing|right|run|rush|speed|laufende person: nach rechts|eilig|joggen|laufen|laufende person|läufer|läuferin|nach|rechts|rennen|schnell|sport
-🏃‍♀️‍➡️	woman running: facing right|facing|fast|hurry|marathon|move|quick|race|racing|right|run|rush|speed|woman|laufende frau: nach rechts|athlet|athletin|frau|joggen|joggerin|laufen|laufende frau|läufer|läuferin|nach|rechts|rennen|renner|rennerin|rennt|schell
-🏃‍♂️‍➡️	man running: facing right|facing|fast|hurry|man|marathon|move|quick|race|racing|right|run|rush|speed|laufender mann: nach rechts|joggen|jogger|laufen|laufender mann|nach|rechts
-🧑‍🩰	ballet dancer|ballet|dancer|balletttänzerin|ballett|tänzerin
-💃	woman dancing|dance|dancer|dancing|elegant|festive|flair|flamenco|groove|let’s|salsa|tango|woman|tanzende frau|festlich|frau|schwung|tanz|tanzen|tänzerin
-🕺	man dancing|dance|dancer|dancing|elegant|festive|flair|flamenco|groove|let’s|man|salsa|tango|tanzender mann|festlich|mann|schwung|tanz|tanzen|tänzer
-🕴️	person in suit levitating|business|levitating|person|suit|schwebender mann im anzug|anzug|geschäftlich|mann
-👯	people with bunny ears|bestie|bff|bunny|counterpart|dancer|double|ear|identical|pair|party|partying|people|soulmate|twin|twinsies|personen mit hasenohren|bunnys|doppelt|hasenohren|leute|person|seelenverwandt|tanzen|tänzerinnen|zwillinge
-👯‍♂️	men with bunny ears|bestie|bff|bunny|counterpart|dancer|double|ear|identical|men|pair|party|partying|people|soulmate|twin|twinsies|männer mit hasenohren|bunnys|hasenohren|männer|tanzen|zwillinge
-👯‍♀️	women with bunny ears|bestie|bff|bunny|counterpart|dancer|double|ear|identical|pair|party|partying|people|soulmate|twin|twinsies|women|frauen mit hasenohren|bunnys|frauen|hasenohren
-🧖	person in steamy room|day|luxurious|pamper|person|relax|room|sauna|spa|steam|steambath|unwind|person in dampfsauna|abschalten|dampfbad|dampfsauna|entspannen|frau|luxuriös|relaxen
-🧖‍♂️	man in steamy room|day|luxurious|man|pamper|relax|room|sauna|spa|steam|steambath|unwind|mann in dampfsauna|dampfsauna
-🧖‍♀️	woman in steamy room|day|luxurious|pamper|relax|room|sauna|spa|steam|steambath|unwind|woman|frau in dampfsauna|dampfsauna
-🧗	person climbing|climb|climber|climbing|mountain|person|rock|scale|up|bergsteiger(in)|bergsteiger|fels|kletterer|klettern|sport
-🧗‍♂️	man climbing|climb|climber|climbing|man|mountain|rock|scale|up|bergsteiger
-🧗‍♀️	woman climbing|climb|climber|climbing|mountain|rock|scale|up|woman|bergsteigerin|bergsteiger
+💆	person getting massage|face|getting|headache|massage|person|relax|relaxing|salon|soothe|spa|tension|therapy|treatment|person, die eine kopfmassage bekommt|behandlung|die eine kopfmassage bekommt|entspannen|kopfmassage|kopfschmerzen|migräne|therapie	💆🏻 💆🏼 💆🏽 💆🏾 💆🏿
+💆‍♂️	man getting massage|face|getting|headache|man|massage|relax|relaxing|salon|soothe|spa|tension|therapy|treatment|mann, der eine kopfmassage bekommt|der eine kopfmassage bekommt|entspannen|kopfmassage|kopfschmerzen|mann	💆🏻‍♂️ 💆🏼‍♂️ 💆🏽‍♂️ 💆🏾‍♂️ 💆🏿‍♂️
+💆‍♀️	woman getting massage|face|getting|headache|massage|relax|relaxing|salon|soothe|spa|tension|therapy|treatment|woman|frau, die eine kopfmassage bekommt|behandlung|entspannen|entspannend|frau|gesicht|kopf|kopfmassage|kopfschmerzen|kopfweh|lindern|relaxen|therapie|verspannung	💆🏻‍♀️ 💆🏼‍♀️ 💆🏽‍♀️ 💆🏾‍♀️ 💆🏿‍♀️
+💇	person getting haircut|barber|beauty|chop|cosmetology|cut|groom|hair|haircut|parlor|person|shears|style|person beim haareschneiden|friseur|friseurin|friseuse|frisör|frisörin|frisur|haare|haarschnitt|schere	💇🏻 💇🏼 💇🏽 💇🏾 💇🏿
+💇‍♂️	man getting haircut|barber|beauty|chop|cosmetology|cut|groom|hair|haircut|man|parlor|person|shears|style|mann beim haareschneiden|friseur|frisur|haarschnitt|mann|salon|schere	💇🏻‍♂️ 💇🏼‍♂️ 💇🏽‍♂️ 💇🏾‍♂️ 💇🏿‍♂️
+💇‍♀️	woman getting haircut|barber|beauty|chop|cosmetology|cut|groom|hair|haircut|parlor|person|shears|style|woman|frau beim haareschneiden|frau|friseur|haarschnitt|schere	💇🏻‍♀️ 💇🏼‍♀️ 💇🏽‍♀️ 💇🏾‍♀️ 💇🏿‍♀️
+🚶	person walking|amble|gait|hike|man|pace|pedestrian|person|stride|stroll|walk|walking|fußgänger(in)|fußgänger|fußgängerin|gehen|gehend|schlendern|schlurfen|wandern	🚶🏻 🚶🏼 🚶🏽 🚶🏾 🚶🏿
+🚶‍♂️	man walking|amble|gait|hike|man|pace|pedestrian|stride|stroll|walk|walking|fußgänger|gehen|mann|spaziergang	🚶🏻‍♂️ 🚶🏼‍♂️ 🚶🏽‍♂️ 🚶🏾‍♂️ 🚶🏿‍♂️
+🚶‍♀️	woman walking|amble|gait|hike|man|pace|pedestrian|stride|stroll|walk|walking|woman|fußgängerin|frau|gehen|schlendern|spazieren|spaziergang	🚶🏻‍♀️ 🚶🏼‍♀️ 🚶🏽‍♀️ 🚶🏾‍♀️ 🚶🏿‍♀️
+🚶‍➡️	person walking: facing right|amble|facing|gait|hike|man|pace|pedestrian|person|right|stride|stroll|walk|walking|fußgänger(in): nach rechts|fußgänger|fußgänger(in)|fußgängerin|gehen|gehend|nach|rechts|schlendern|schlurfen|wandern	🚶🏻‍➡️ 🚶🏼‍➡️ 🚶🏽‍➡️ 🚶🏾‍➡️ 🚶🏿‍➡️
+🚶‍♀️‍➡️	woman walking: facing right|amble|facing|gait|hike|man|pace|pedestrian|right|stride|stroll|walk|walking|woman|fußgängerin: nach rechts|frau|fußgängerin|gehen|nach|rechts|schlendern|spazieren|spaziergang	🚶🏻‍♀️‍➡️ 🚶🏼‍♀️‍➡️ 🚶🏽‍♀️‍➡️ 🚶🏾‍♀️‍➡️ 🚶🏿‍♀️‍➡️
+🚶‍♂️‍➡️	man walking: facing right|amble|facing|gait|hike|man|pace|pedestrian|right|stride|stroll|walk|walking|fußgänger: nach rechts|fußgänger|gehen|mann|nach|rechts|spaziergang	🚶🏻‍♂️‍➡️ 🚶🏼‍♂️‍➡️ 🚶🏽‍♂️‍➡️ 🚶🏾‍♂️‍➡️ 🚶🏿‍♂️‍➡️
+🧍	person standing|person|stand|standing|stehende person|mensch|stehen	🧍🏻 🧍🏼 🧍🏽 🧍🏾 🧍🏿
+🧍‍♂️	man standing|man|stand|standing|stehender mann|mann|stehen	🧍🏻‍♂️ 🧍🏼‍♂️ 🧍🏽‍♂️ 🧍🏾‍♂️ 🧍🏿‍♂️
+🧍‍♀️	woman standing|stand|standing|woman|stehende frau|frau|stehen	🧍🏻‍♀️ 🧍🏼‍♀️ 🧍🏽‍♀️ 🧍🏾‍♀️ 🧍🏿‍♀️
+🧎	person kneeling|kneel|kneeling|knees|person|kniende person|fersensitz|knien|kniend|meditation|meditieren|mensch|seiza|zazen	🧎🏻 🧎🏼 🧎🏽 🧎🏾 🧎🏿
+🧎‍♂️	man kneeling|kneel|kneeling|knees|man|kniender mann|kniend|mann	🧎🏻‍♂️ 🧎🏼‍♂️ 🧎🏽‍♂️ 🧎🏾‍♂️ 🧎🏿‍♂️
+🧎‍♀️	woman kneeling|kneel|kneeling|knees|woman|kniende frau|frau|kniend	🧎🏻‍♀️ 🧎🏼‍♀️ 🧎🏽‍♀️ 🧎🏾‍♀️ 🧎🏿‍♀️
+🧎‍➡️	person kneeling: facing right|facing|kneel|kneeling|knees|person|right|kniende person: nach rechts|fersensitz|knien|kniend|kniende person|meditation|meditieren|mensch|nach|rechts|seiza|zazen	🧎🏻‍➡️ 🧎🏼‍➡️ 🧎🏽‍➡️ 🧎🏾‍➡️ 🧎🏿‍➡️
+🧎‍♀️‍➡️	woman kneeling: facing right|facing|kneel|kneeling|knees|right|woman|kniende frau: nach rechts|frau|kniend|kniende frau|nach|rechts	🧎🏻‍♀️‍➡️ 🧎🏼‍♀️‍➡️ 🧎🏽‍♀️‍➡️ 🧎🏾‍♀️‍➡️ 🧎🏿‍♀️‍➡️
+🧎‍♂️‍➡️	man kneeling: facing right|facing|kneel|kneeling|knees|man|right|kniender mann: nach rechts|kniend|kniender mann|mann|nach|rechts	🧎🏻‍♂️‍➡️ 🧎🏼‍♂️‍➡️ 🧎🏽‍♂️‍➡️ 🧎🏾‍♂️‍➡️ 🧎🏿‍♂️‍➡️
+🧑‍🦯	person with white cane|accessibility|blind|cane|person|probing|white|person mit langstock|barrierefreiheit|person mit blindenstock	🧑🏻‍🦯 🧑🏼‍🦯 🧑🏽‍🦯 🧑🏾‍🦯 🧑🏿‍🦯
+🧑‍🦯‍➡️	person with white cane: facing right|accessibility|blind|cane|facing|person|probing|right|white|person mit langstock: nach rechts|barrierefreiheit|nach|person mit blindenstock|person mit langstock|rechts	🧑🏻‍🦯‍➡️ 🧑🏼‍🦯‍➡️ 🧑🏽‍🦯‍➡️ 🧑🏾‍🦯‍➡️ 🧑🏿‍🦯‍➡️
+👨‍🦯	man with white cane|accessibility|blind|cane|man|probing|white|mann mit langstock|barrierefreiheit|behinderung|mann|mann mit blindenstock|mann mit gehstock|mensch|person|sehbehindert	👨🏻‍🦯 👨🏼‍🦯 👨🏽‍🦯 👨🏾‍🦯 👨🏿‍🦯
+👨‍🦯‍➡️	man with white cane: facing right|accessibility|blind|cane|facing|man|probing|right|white|mann mit langstock: nach rechts|barrierefreiheit|behinderung|mann|mann mit blindenstock|mann mit gehstock|mann mit langstock|mensch|nach|person|rechts|sehbehindert	👨🏻‍🦯‍➡️ 👨🏼‍🦯‍➡️ 👨🏽‍🦯‍➡️ 👨🏾‍🦯‍➡️ 👨🏿‍🦯‍➡️
+👩‍🦯	woman with white cane|accessibility|blind|cane|probing|white|woman|frau mit langstock|barrierefreiheit|behinderung|frau|frau mit blindenstock|frau mit gehstock|mensch|person	👩🏻‍🦯 👩🏼‍🦯 👩🏽‍🦯 👩🏾‍🦯 👩🏿‍🦯
+👩‍🦯‍➡️	woman with white cane: facing right|accessibility|blind|cane|facing|probing|right|white|woman|frau mit langstock: nach rechts|barrierefreiheit|behinderung|frau|frau mit blindenstock|frau mit gehstock|frau mit langstock|mensch|nach|person|rechts	👩🏻‍🦯‍➡️ 👩🏼‍🦯‍➡️ 👩🏽‍🦯‍➡️ 👩🏾‍🦯‍➡️ 👩🏿‍🦯‍➡️
+🧑‍🦼	person in motorized wheelchair|accessibility|motorized|person|wheelchair|person in elektrischem rollstuhl|barrierefreiheit|rollstuhl	🧑🏻‍🦼 🧑🏼‍🦼 🧑🏽‍🦼 🧑🏾‍🦼 🧑🏿‍🦼
+🧑‍🦼‍➡️	person in motorized wheelchair: facing right|accessibility|facing|motorized|person|right|wheelchair|person in elektrischem rollstuhl: nach rechts|barrierefreiheit|nach|person in elektrischem rollstuhl|rechts|rollstuhl	🧑🏻‍🦼‍➡️ 🧑🏼‍🦼‍➡️ 🧑🏽‍🦼‍➡️ 🧑🏾‍🦼‍➡️ 🧑🏿‍🦼‍➡️
+👨‍🦼	man in motorized wheelchair|accessibility|man|motorized|wheelchair|mann in elektrischem rollstuhl|barrierefreiheit|behinderung|mann|mann in rollstuhl|mensch|person|rollstuhl	👨🏻‍🦼 👨🏼‍🦼 👨🏽‍🦼 👨🏾‍🦼 👨🏿‍🦼
+👨‍🦼‍➡️	man in motorized wheelchair: facing right|accessibility|facing|man|motorized|right|wheelchair|mann in elektrischem rollstuhl: nach rechts|barrierefreiheit|behinderung|mann|mann in elektrischem rollstuhl|mann in rollstuhl|mensch|nach|person|rechts|rollstuhl	👨🏻‍🦼‍➡️ 👨🏼‍🦼‍➡️ 👨🏽‍🦼‍➡️ 👨🏾‍🦼‍➡️ 👨🏿‍🦼‍➡️
+👩‍🦼	woman in motorized wheelchair|accessibility|motorized|wheelchair|woman|frau in elektrischem rollstuhl|barrierefreiheit|behinderung|frau|frau in rollstuhl|mensch|person|rollstuhl	👩🏻‍🦼 👩🏼‍🦼 👩🏽‍🦼 👩🏾‍🦼 👩🏿‍🦼
+👩‍🦼‍➡️	woman in motorized wheelchair: facing right|accessibility|facing|motorized|right|wheelchair|woman|frau in elektrischem rollstuhl: nach rechts|barrierefreiheit|behinderung|frau|frau in elektrischem rollstuhl|frau in rollstuhl|mensch|nach|person|rechts|rollstuhl	👩🏻‍🦼‍➡️ 👩🏼‍🦼‍➡️ 👩🏽‍🦼‍➡️ 👩🏾‍🦼‍➡️ 👩🏿‍🦼‍➡️
+🧑‍🦽	person in manual wheelchair|accessibility|manual|person|wheelchair|person in manuellem rollstuhl|barrierefreiheit|rollstuhl	🧑🏻‍🦽 🧑🏼‍🦽 🧑🏽‍🦽 🧑🏾‍🦽 🧑🏿‍🦽
+🧑‍🦽‍➡️	person in manual wheelchair: facing right|accessibility|facing|manual|person|right|wheelchair|person in manuellem rollstuhl: nach rechts|barrierefreiheit|nach|person in manuellem rollstuhl|rechts|rollstuhl	🧑🏻‍🦽‍➡️ 🧑🏼‍🦽‍➡️ 🧑🏽‍🦽‍➡️ 🧑🏾‍🦽‍➡️ 🧑🏿‍🦽‍➡️
+👨‍🦽	man in manual wheelchair|accessibility|man|manual|wheelchair|mann in manuellem rollstuhl|barrierefreiheit|behinderung|mann|mann in rollstuhl|mensch|person|rollstuhl	👨🏻‍🦽 👨🏼‍🦽 👨🏽‍🦽 👨🏾‍🦽 👨🏿‍🦽
+👨‍🦽‍➡️	man in manual wheelchair: facing right|accessibility|facing|man|manual|right|wheelchair|mann in manuellem rollstuhl: nach rechts|barrierefreiheit|behinderung|mann|mann in manuellem rollstuhl|mann in rollstuhl|mensch|nach|person|rechts|rollstuhl	👨🏻‍🦽‍➡️ 👨🏼‍🦽‍➡️ 👨🏽‍🦽‍➡️ 👨🏾‍🦽‍➡️ 👨🏿‍🦽‍➡️
+👩‍🦽	woman in manual wheelchair|accessibility|manual|wheelchair|woman|frau in manuellem rollstuhl|barrierefreiheit|behinderung|frau|frau in rollstuhl|mensch|person|rollstuhl	👩🏻‍🦽 👩🏼‍🦽 👩🏽‍🦽 👩🏾‍🦽 👩🏿‍🦽
+👩‍🦽‍➡️	woman in manual wheelchair: facing right|accessibility|facing|manual|right|wheelchair|woman|frau in manuellem rollstuhl: nach rechts|barrierefreiheit|behinderung|frau|frau in manuellem rollstuhl|frau in rollstuhl|mensch|nach|person|rechts|rollstuhl	👩🏻‍🦽‍➡️ 👩🏼‍🦽‍➡️ 👩🏽‍🦽‍➡️ 👩🏾‍🦽‍➡️ 👩🏿‍🦽‍➡️
+🏃	person running|fast|hurry|marathon|move|person|quick|race|racing|run|rush|speed|laufende person|eilig|joggen|laufen|läufer|läuferin|rennen|schnell|sport	🏃🏻 🏃🏼 🏃🏽 🏃🏾 🏃🏿
+🏃‍♂️	man running|fast|hurry|man|marathon|move|quick|race|racing|run|rush|speed|laufender mann|joggen|jogger|laufen	🏃🏻‍♂️ 🏃🏼‍♂️ 🏃🏽‍♂️ 🏃🏾‍♂️ 🏃🏿‍♂️
+🏃‍♀️	woman running|fast|hurry|marathon|move|quick|race|racing|run|rush|speed|woman|laufende frau|athlet|athletin|frau|joggen|joggerin|laufen|läufer|läuferin|rennen|renner|rennerin|rennt|schell	🏃🏻‍♀️ 🏃🏼‍♀️ 🏃🏽‍♀️ 🏃🏾‍♀️ 🏃🏿‍♀️
+🏃‍➡️	person running: facing right|facing|fast|hurry|marathon|move|person|quick|race|racing|right|run|rush|speed|laufende person: nach rechts|eilig|joggen|laufen|laufende person|läufer|läuferin|nach|rechts|rennen|schnell|sport	🏃🏻‍➡️ 🏃🏼‍➡️ 🏃🏽‍➡️ 🏃🏾‍➡️ 🏃🏿‍➡️
+🏃‍♀️‍➡️	woman running: facing right|facing|fast|hurry|marathon|move|quick|race|racing|right|run|rush|speed|woman|laufende frau: nach rechts|athlet|athletin|frau|joggen|joggerin|laufen|laufende frau|läufer|läuferin|nach|rechts|rennen|renner|rennerin|rennt|schell	🏃🏻‍♀️‍➡️ 🏃🏼‍♀️‍➡️ 🏃🏽‍♀️‍➡️ 🏃🏾‍♀️‍➡️ 🏃🏿‍♀️‍➡️
+🏃‍♂️‍➡️	man running: facing right|facing|fast|hurry|man|marathon|move|quick|race|racing|right|run|rush|speed|laufender mann: nach rechts|joggen|jogger|laufen|laufender mann|nach|rechts	🏃🏻‍♂️‍➡️ 🏃🏼‍♂️‍➡️ 🏃🏽‍♂️‍➡️ 🏃🏾‍♂️‍➡️ 🏃🏿‍♂️‍➡️
+🧑‍🩰	ballet dancer|ballet|dancer|balletttänzerin|ballett|tänzerin	🧑🏻‍🩰 🧑🏼‍🩰 🧑🏽‍🩰 🧑🏾‍🩰 🧑🏿‍🩰
+💃	woman dancing|dance|dancer|dancing|elegant|festive|flair|flamenco|groove|let’s|salsa|tango|woman|tanzende frau|festlich|frau|schwung|tanz|tanzen|tänzerin	💃🏻 💃🏼 💃🏽 💃🏾 💃🏿
+🕺	man dancing|dance|dancer|dancing|elegant|festive|flair|flamenco|groove|let’s|man|salsa|tango|tanzender mann|festlich|mann|schwung|tanz|tanzen|tänzer	🕺🏻 🕺🏼 🕺🏽 🕺🏾 🕺🏿
+🕴️	person in suit levitating|business|levitating|person|suit|schwebender mann im anzug|anzug|geschäftlich|mann	🕴🏻 🕴🏼 🕴🏽 🕴🏾 🕴🏿
+👯	people with bunny ears|bestie|bff|bunny|counterpart|dancer|double|ear|identical|pair|party|partying|people|soulmate|twin|twinsies|personen mit hasenohren|bunnys|doppelt|hasenohren|leute|person|seelenverwandt|tanzen|tänzerinnen|zwillinge	👯🏻 👯🏼 👯🏽 👯🏾 👯🏿
+👯‍♂️	men with bunny ears|bestie|bff|bunny|counterpart|dancer|double|ear|identical|men|pair|party|partying|people|soulmate|twin|twinsies|männer mit hasenohren|bunnys|hasenohren|männer|tanzen|zwillinge	👯🏻‍♂️ 👯🏼‍♂️ 👯🏽‍♂️ 👯🏾‍♂️ 👯🏿‍♂️
+👯‍♀️	women with bunny ears|bestie|bff|bunny|counterpart|dancer|double|ear|identical|pair|party|partying|people|soulmate|twin|twinsies|women|frauen mit hasenohren|bunnys|frauen|hasenohren	👯🏻‍♀️ 👯🏼‍♀️ 👯🏽‍♀️ 👯🏾‍♀️ 👯🏿‍♀️
+🧖	person in steamy room|day|luxurious|pamper|person|relax|room|sauna|spa|steam|steambath|unwind|person in dampfsauna|abschalten|dampfbad|dampfsauna|entspannen|frau|luxuriös|relaxen	🧖🏻 🧖🏼 🧖🏽 🧖🏾 🧖🏿
+🧖‍♂️	man in steamy room|day|luxurious|man|pamper|relax|room|sauna|spa|steam|steambath|unwind|mann in dampfsauna|dampfsauna	🧖🏻‍♂️ 🧖🏼‍♂️ 🧖🏽‍♂️ 🧖🏾‍♂️ 🧖🏿‍♂️
+🧖‍♀️	woman in steamy room|day|luxurious|pamper|relax|room|sauna|spa|steam|steambath|unwind|woman|frau in dampfsauna|dampfsauna	🧖🏻‍♀️ 🧖🏼‍♀️ 🧖🏽‍♀️ 🧖🏾‍♀️ 🧖🏿‍♀️
+🧗	person climbing|climb|climber|climbing|mountain|person|rock|scale|up|bergsteiger(in)|bergsteiger|fels|kletterer|klettern|sport	🧗🏻 🧗🏼 🧗🏽 🧗🏾 🧗🏿
+🧗‍♂️	man climbing|climb|climber|climbing|man|mountain|rock|scale|up|bergsteiger	🧗🏻‍♂️ 🧗🏼‍♂️ 🧗🏽‍♂️ 🧗🏾‍♂️ 🧗🏿‍♂️
+🧗‍♀️	woman climbing|climb|climber|climbing|mountain|rock|scale|up|woman|bergsteigerin|bergsteiger	🧗🏻‍♀️ 🧗🏼‍♀️ 🧗🏽‍♀️ 🧗🏾‍♀️ 🧗🏿‍♀️
 🤺	person fencing|fencer|fencing|person|sword|fechter(in)|fechten|fechter|schwert|sport
-🏇	horse racing|horse|jockey|racehorse|racing|riding|sport|pferderennen|jockey auf pferd|schnell|um die wette|wetten
+🏇	horse racing|horse|jockey|racehorse|racing|riding|sport|pferderennen|jockey auf pferd|schnell|um die wette|wetten	🏇🏻 🏇🏼 🏇🏽 🏇🏾 🏇🏿
 ⛷️	skier|ski|snow|skifahrer(in)|schnee|skifahrer|skifahrerin|sport
-🏂	snowboarder|ski|snow|snowboard|sport|snowboarder(in)|snowboarden|snowboarderin
-🏌️	person golfing|ball|birdie|caddy|driving|golf|golfing|green|person|pga|putt|range|tee|golfer(in)|abschlagplatz|golfer|golferin|golfspieler|golfspielerin|sport|sportler|sportlerin
-🏌️‍♂️	man golfing|ball|birdie|caddy|driving|golf|golfing|green|man|pga|putt|range|tee|golfer|golfen|golfspieler|mann
-🏌️‍♀️	woman golfing|ball|birdie|caddy|driving|golf|golfing|green|pga|putt|range|tee|woman|golferin|frau|golfen|golfspielerin
-🏄	person surfing|beach|ocean|person|sport|surf|surfer|surfing|swell|waves|surfer(in)|surfboard|surfbrett|surfen|surferin|wassersport|wellenreiten|wellenreiter|wellenreiterin
-🏄‍♂️	man surfing|beach|man|ocean|sport|surf|surfer|surfing|swell|waves|mann|wellenreiten
-🏄‍♀️	woman surfing|beach|ocean|person|sport|surf|surfer|surfing|swell|waves|surferin|frau|strand|surfbrett|wellen|wellenreiten
-🚣	person rowing boat|boat|canoe|cruise|fishing|lake|oar|paddle|person|raft|river|row|rowboat|rowing|person im ruderboot|angeln|boot|kanu|paddel|ruderboot|rudern|sport
-🚣‍♂️	man rowing boat|boat|canoe|cruise|fishing|lake|man|oar|paddle|raft|river|row|rowboat|rowing|mann im ruderboot|boot|mann|rudern
-🚣‍♀️	woman rowing boat|boat|canoe|cruise|fishing|lake|oar|paddle|raft|river|row|rowboat|rowing|woman|frau im ruderboot|boot|bootfahrerin|frau|ruder|ruderin|rudern|see
-🏊	person swimming|freestyle|person|sport|swim|swimmer|swimming|triathlon|schwimmer(in)|kraulen|pool|schwimmbecken|schwimmen|schwimmer|schwimmerin|wasser
-🏊‍♂️	man swimming|freestyle|man|sport|swim|swimmer|swimming|triathlon|schwimmer|kraulen|pool|schwimmbad|schwimmen
-🏊‍♀️	woman swimming|freestyle|man|sport|swim|swimmer|swimming|triathlon|schwimmerin|frau|kraulen|pool|schwimmbad|schwimmen
-⛹️	person bouncing ball|athletic|ball|basketball|bouncing|championship|dribble|net|person|player|throw|person mit ball|basketballer|basketballspieler|basketballspielerin|dribbeln|sport|sportler|sportlerin
-⛹️‍♂️	man bouncing ball|athletic|ball|basketball|bouncing|championship|dribble|man|net|player|throw|mann mit ball|ballsport|handball|mann
-⛹️‍♀️	woman bouncing ball|athletic|ball|basketball|bouncing|championship|dribble|net|player|throw|woman|frau mit ball|ballsport|basketballspieler|frau|handball|sport
-🏋️	person lifting weights|barbell|bodybuilder|deadlift|lifter|lifting|person|powerlifting|weight|weightlifter|weights|workout|gewichtheber(in)|gewicht|gewichtheber|gewichtheberin|hantel|muskeln|schwer|sport|stark|training
-🏋️‍♂️	man lifting weights|barbell|bodybuilder|deadlift|lifter|lifting|man|powerlifting|weight|weightlifter|weights|workout|gewichtheber|gewicht heben|mann
-🏋️‍♀️	woman lifting weights|barbell|bodybuilder|deadlift|lifter|lifting|powerlifting|weight|weightlifter|weights|woman|workout|gewichtheberin|frau|gewicht heben|gewichte heben|gewichteheberin
-🚴	person biking|bicycle|bicyclist|bike|biking|cycle|cyclist|person|riding|sport|radfahrer(in)|fahrrad|rad|radeln|radfahren|radfahrer|radfahrerin|tour de france
-🚴‍♂️	man biking|bicycle|bicyclist|bike|biking|cycle|cyclist|man|riding|sport|radfahrer|fahrrad|mann|rad
-🚴‍♀️	woman biking|bicycle|bicyclist|bike|biking|cycle|cyclist|riding|sport|woman|radfahrerin|fahrrad|fahrradfahrerin|frau|frauen|rad|radeln|radlerin
-🚵	person mountain biking|bicycle|bicyclist|bike|biking|cycle|cyclist|mountain|person|riding|sport|mountainbiker(in)|fahrrad|mountainbiker|mountainbikerin|mountainbiking|rad|radfahren|radfahrer|radfahrerin|tour de france
-🚵‍♂️	man mountain biking|bicycle|bicyclist|bike|biking|cycle|cyclist|man|mountain|riding|sport|mountainbiker|fahrrad|mann|mountainbike|rad
-🚵‍♀️	woman mountain biking|bicycle|bicyclist|bike|biking|cycle|cyclist|mountain|riding|sport|woman|mountainbikerin|fahrrad|fahrradfahrerin|frau|mountain bike|mountain bikerin|mountainbike|rad|radeln|radfahrerin
-🤸	person cartwheeling|active|cartwheel|cartwheeling|excited|flip|gymnastics|happy|person|somersault|rad schlagende person|akrobatik|bodenturnen|gymnastik|rad|rad schlagen|radschlag|sport|turner|turnerin
-🤸‍♂️	man cartwheeling|active|cartwheel|cartwheeling|excited|flip|gymnastics|happy|man|somersault|rad schlagender mann|akrobatik|bodenturnen|gymnastik|mann|person|rad|rad schlagen|radschlag|sport|turner
-🤸‍♀️	woman cartwheeling|active|cartwheel|cartwheeling|excited|flip|gymnastics|happy|somersault|woman|rad schlagende frau|akrobatik|bodenturnen|frau|gymnastik|person|rad|rad schlagen|radschlag|sport|turnerin
-🤼	people wrestling|combat|duel|grapple|people|ring|tournament|wrestle|wrestling|ringer(in)|catchen|catcher|person|ringen|ringer|ringkampf|sport|sportler|wrestler
-🤼‍♂️	men wrestling|combat|duel|grapple|men|ring|tournament|wrestle|wrestling|ringende männer|catchen|catcher|männer|ringen|ringer|ringkampf|sport|wrestler
-🤼‍♀️	women wrestling|combat|duel|grapple|ring|tournament|women|wrestle|wrestling|ringende frauen|catchen|catcherin|person|ringen|ringer|ringerin|ringkampf|sport|wrestlerin
-🤽	person playing water polo|person|playing|polo|sport|swimming|water|waterpolo|wasserballspieler(in)|schwimmsport|sportler|sportlerin|wasser|wasserball|wasserballspieler|wasserballspielerin|wassersport
-🤽‍♂️	man playing water polo|man|playing|polo|sport|swimming|water|waterpolo|wasserballspieler|mann|person|schwimmsport|sportler|wasser|wasserball|wassersport
-🤽‍♀️	woman playing water polo|playing|polo|sport|swimming|water|waterpolo|woman|wasserballspielerin|ballspiele|frau|person|schwimmsport|sportlerin|wasser|wasserball|wassersport
-🤾	person playing handball|athletics|ball|catch|chuck|handball|hurl|lob|person|pitch|playing|sport|throw|toss|handballspieler(in)|handballer|handballerin|handballspieler|handballspielerin|schleudern|sportler|werfen
-🤾‍♂️	man playing handball|athletics|ball|catch|chuck|handball|hurl|lob|man|pitch|playing|sport|throw|toss|handballspieler|mann
-🤾‍♀️	woman playing handball|athletics|ball|catch|chuck|handball|hurl|lob|pitch|playing|sport|throw|toss|woman|handballspielerin|frau|handballerin|person|schleudern|sportlerin|werfen
-🤹	person juggling|act|balance|balancing|handle|juggle|juggling|manage|multitask|person|skill|jongleur(in)|artist|artistin|geschickt|jongleur|jongleurin|jongleuse|jonglieren|multitasking|zirkus
-🤹‍♂️	man juggling|act|balance|balancing|handle|juggle|juggling|man|manage|multitask|skill|jongleur|artist|entertainer|geschickt|jonglieren|mann|multitasking|person|unterhalter|zirkus
-🤹‍♀️	woman juggling|act|balance|balancing|handle|juggle|juggling|manage|multitask|skill|woman|jongleurin|frau|geschickt|jonglieren|multitasking
-🧘	person in lotus position|cross|legged|legs|lotus|meditation|peace|person|position|relax|serenity|yoga|yogi|zen|person im lotossitz|burmesischer sitz|frau|lotussitz|person in lotussitz|schneidersitz
-🧘‍♂️	man in lotus position|cross|legged|legs|lotus|man|meditation|peace|position|relax|serenity|yoga|yogi|zen|mann im lotossitz
-🧘‍♀️	woman in lotus position|cross|legged|legs|lotus|meditation|peace|position|relax|serenity|woman|yoga|yogi|zen|frau im lotossitz
-🛀	person taking bath|bath|bathtub|person|taking|tub|badende person|bad|baden|badewanne|badezimmer|dusche|entspannen
-🛌	person in bed|bed|bedtime|good|goodnight|hotel|nap|night|person|sleep|tired|zzz|im bett liegende person|bett|gute nacht|heia|müde|nachtruhe|schlaf schön|schlafen
-🧑‍🤝‍🧑	people holding hands|bae|bestie|bff|couple|dating|flirt|friends|hand|hold|people|twins|sich an den händen haltende personen|händchen halten|hände|hände halten|menschen|paar|pärchen|personen
-👭	women holding hands|bae|bestie|bff|couple|dating|flirt|friends|girls|hand|hold|sisters|twins|women|händchen haltende frauen|frauen|händchen halten|paar|pärchen aus frau und frau
-👫	woman and man holding hands|bae|bestie|bff|couple|dating|flirt|friends|hand|hold|man|twins|woman|mann und frau halten hände|frau|händchen halten|mann|paar|pärchen aus frau und mann
-👬	men holding hands|bae|bestie|bff|boys|brothers|couple|dating|flirt|friends|hand|hold|men|twins|händchen haltende männer|händchen halten|männer|paar|pärchen aus mann und mann|zwillinge
-💏	kiss|anniversary|babe|bae|couple|date|dating|heart|love|mwah|person|romance|together|xoxo|sich küssendes paar|frau|herz|kuss|küssen|küssendes paar|mann
-👩‍❤️‍💋‍👨	kiss: woman, man|anniversary|babe|bae|couple|date|dating|heart|kiss|love|man|mwah|person|romance|together|woman|xoxo|sich küssendes paar: frau, mann|frau|herz|kuss|küssen|küssendes paar|mann|sich küssendes paar
-👨‍❤️‍💋‍👨	kiss: man, man|anniversary|babe|bae|couple|date|dating|heart|kiss|love|man|mwah|person|romance|together|xoxo|sich küssendes paar: mann, mann|frau|herz|kuss|küssen|küssendes paar|mann|sich küssendes paar
-👩‍❤️‍💋‍👩	kiss: woman, woman|anniversary|babe|bae|couple|date|dating|heart|kiss|love|mwah|person|romance|together|woman|xoxo|sich küssendes paar: frau, frau|frau|herz|kuss|küssen|küssendes paar|mann|sich küssendes paar
-💑	couple with heart|anniversary|babe|bae|couple|dating|heart|kiss|love|person|relationship|romance|together|you|liebespaar|frau|herz|liebe|mann|paar
-👩‍❤️‍👨	couple with heart: woman, man|anniversary|babe|bae|couple|dating|heart|kiss|love|man|person|relationship|romance|together|woman|you|liebespaar: frau, mann|frau|herz|liebe|liebespaar|mann|paar
-👨‍❤️‍👨	couple with heart: man, man|anniversary|babe|bae|couple|dating|heart|kiss|love|man|person|relationship|romance|together|you|liebespaar: mann, mann|frau|herz|liebe|liebespaar|mann|paar
-👩‍❤️‍👩	couple with heart: woman, woman|anniversary|babe|bae|couple|dating|heart|kiss|love|person|relationship|romance|together|woman|you|liebespaar: frau, frau|frau|herz|liebe|liebespaar|mann|paar
+🏂	snowboarder|ski|snow|snowboard|sport|snowboarder(in)|snowboarden|snowboarderin	🏂🏻 🏂🏼 🏂🏽 🏂🏾 🏂🏿
+🏌️	person golfing|ball|birdie|caddy|driving|golf|golfing|green|person|pga|putt|range|tee|golfer(in)|abschlagplatz|golfer|golferin|golfspieler|golfspielerin|sport|sportler|sportlerin	🏌🏻 🏌🏼 🏌🏽 🏌🏾 🏌🏿
+🏌️‍♂️	man golfing|ball|birdie|caddy|driving|golf|golfing|green|man|pga|putt|range|tee|golfer|golfen|golfspieler|mann	🏌🏻‍♂️ 🏌🏼‍♂️ 🏌🏽‍♂️ 🏌🏾‍♂️ 🏌🏿‍♂️
+🏌️‍♀️	woman golfing|ball|birdie|caddy|driving|golf|golfing|green|pga|putt|range|tee|woman|golferin|frau|golfen|golfspielerin	🏌🏻‍♀️ 🏌🏼‍♀️ 🏌🏽‍♀️ 🏌🏾‍♀️ 🏌🏿‍♀️
+🏄	person surfing|beach|ocean|person|sport|surf|surfer|surfing|swell|waves|surfer(in)|surfboard|surfbrett|surfen|surferin|wassersport|wellenreiten|wellenreiter|wellenreiterin	🏄🏻 🏄🏼 🏄🏽 🏄🏾 🏄🏿
+🏄‍♂️	man surfing|beach|man|ocean|sport|surf|surfer|surfing|swell|waves|mann|wellenreiten	🏄🏻‍♂️ 🏄🏼‍♂️ 🏄🏽‍♂️ 🏄🏾‍♂️ 🏄🏿‍♂️
+🏄‍♀️	woman surfing|beach|ocean|person|sport|surf|surfer|surfing|swell|waves|surferin|frau|strand|surfbrett|wellen|wellenreiten	🏄🏻‍♀️ 🏄🏼‍♀️ 🏄🏽‍♀️ 🏄🏾‍♀️ 🏄🏿‍♀️
+🚣	person rowing boat|boat|canoe|cruise|fishing|lake|oar|paddle|person|raft|river|row|rowboat|rowing|person im ruderboot|angeln|boot|kanu|paddel|ruderboot|rudern|sport	🚣🏻 🚣🏼 🚣🏽 🚣🏾 🚣🏿
+🚣‍♂️	man rowing boat|boat|canoe|cruise|fishing|lake|man|oar|paddle|raft|river|row|rowboat|rowing|mann im ruderboot|boot|mann|rudern	🚣🏻‍♂️ 🚣🏼‍♂️ 🚣🏽‍♂️ 🚣🏾‍♂️ 🚣🏿‍♂️
+🚣‍♀️	woman rowing boat|boat|canoe|cruise|fishing|lake|oar|paddle|raft|river|row|rowboat|rowing|woman|frau im ruderboot|boot|bootfahrerin|frau|ruder|ruderin|rudern|see	🚣🏻‍♀️ 🚣🏼‍♀️ 🚣🏽‍♀️ 🚣🏾‍♀️ 🚣🏿‍♀️
+🏊	person swimming|freestyle|person|sport|swim|swimmer|swimming|triathlon|schwimmer(in)|kraulen|pool|schwimmbecken|schwimmen|schwimmer|schwimmerin|wasser	🏊🏻 🏊🏼 🏊🏽 🏊🏾 🏊🏿
+🏊‍♂️	man swimming|freestyle|man|sport|swim|swimmer|swimming|triathlon|schwimmer|kraulen|pool|schwimmbad|schwimmen	🏊🏻‍♂️ 🏊🏼‍♂️ 🏊🏽‍♂️ 🏊🏾‍♂️ 🏊🏿‍♂️
+🏊‍♀️	woman swimming|freestyle|man|sport|swim|swimmer|swimming|triathlon|schwimmerin|frau|kraulen|pool|schwimmbad|schwimmen	🏊🏻‍♀️ 🏊🏼‍♀️ 🏊🏽‍♀️ 🏊🏾‍♀️ 🏊🏿‍♀️
+⛹️	person bouncing ball|athletic|ball|basketball|bouncing|championship|dribble|net|person|player|throw|person mit ball|basketballer|basketballspieler|basketballspielerin|dribbeln|sport|sportler|sportlerin	⛹🏻 ⛹🏼 ⛹🏽 ⛹🏾 ⛹🏿
+⛹️‍♂️	man bouncing ball|athletic|ball|basketball|bouncing|championship|dribble|man|net|player|throw|mann mit ball|ballsport|handball|mann	⛹🏻‍♂️ ⛹🏼‍♂️ ⛹🏽‍♂️ ⛹🏾‍♂️ ⛹🏿‍♂️
+⛹️‍♀️	woman bouncing ball|athletic|ball|basketball|bouncing|championship|dribble|net|player|throw|woman|frau mit ball|ballsport|basketballspieler|frau|handball|sport	⛹🏻‍♀️ ⛹🏼‍♀️ ⛹🏽‍♀️ ⛹🏾‍♀️ ⛹🏿‍♀️
+🏋️	person lifting weights|barbell|bodybuilder|deadlift|lifter|lifting|person|powerlifting|weight|weightlifter|weights|workout|gewichtheber(in)|gewicht|gewichtheber|gewichtheberin|hantel|muskeln|schwer|sport|stark|training	🏋🏻 🏋🏼 🏋🏽 🏋🏾 🏋🏿
+🏋️‍♂️	man lifting weights|barbell|bodybuilder|deadlift|lifter|lifting|man|powerlifting|weight|weightlifter|weights|workout|gewichtheber|gewicht heben|mann	🏋🏻‍♂️ 🏋🏼‍♂️ 🏋🏽‍♂️ 🏋🏾‍♂️ 🏋🏿‍♂️
+🏋️‍♀️	woman lifting weights|barbell|bodybuilder|deadlift|lifter|lifting|powerlifting|weight|weightlifter|weights|woman|workout|gewichtheberin|frau|gewicht heben|gewichte heben|gewichteheberin	🏋🏻‍♀️ 🏋🏼‍♀️ 🏋🏽‍♀️ 🏋🏾‍♀️ 🏋🏿‍♀️
+🚴	person biking|bicycle|bicyclist|bike|biking|cycle|cyclist|person|riding|sport|radfahrer(in)|fahrrad|rad|radeln|radfahren|radfahrer|radfahrerin|tour de france	🚴🏻 🚴🏼 🚴🏽 🚴🏾 🚴🏿
+🚴‍♂️	man biking|bicycle|bicyclist|bike|biking|cycle|cyclist|man|riding|sport|radfahrer|fahrrad|mann|rad	🚴🏻‍♂️ 🚴🏼‍♂️ 🚴🏽‍♂️ 🚴🏾‍♂️ 🚴🏿‍♂️
+🚴‍♀️	woman biking|bicycle|bicyclist|bike|biking|cycle|cyclist|riding|sport|woman|radfahrerin|fahrrad|fahrradfahrerin|frau|frauen|rad|radeln|radlerin	🚴🏻‍♀️ 🚴🏼‍♀️ 🚴🏽‍♀️ 🚴🏾‍♀️ 🚴🏿‍♀️
+🚵	person mountain biking|bicycle|bicyclist|bike|biking|cycle|cyclist|mountain|person|riding|sport|mountainbiker(in)|fahrrad|mountainbiker|mountainbikerin|mountainbiking|rad|radfahren|radfahrer|radfahrerin|tour de france	🚵🏻 🚵🏼 🚵🏽 🚵🏾 🚵🏿
+🚵‍♂️	man mountain biking|bicycle|bicyclist|bike|biking|cycle|cyclist|man|mountain|riding|sport|mountainbiker|fahrrad|mann|mountainbike|rad	🚵🏻‍♂️ 🚵🏼‍♂️ 🚵🏽‍♂️ 🚵🏾‍♂️ 🚵🏿‍♂️
+🚵‍♀️	woman mountain biking|bicycle|bicyclist|bike|biking|cycle|cyclist|mountain|riding|sport|woman|mountainbikerin|fahrrad|fahrradfahrerin|frau|mountain bike|mountain bikerin|mountainbike|rad|radeln|radfahrerin	🚵🏻‍♀️ 🚵🏼‍♀️ 🚵🏽‍♀️ 🚵🏾‍♀️ 🚵🏿‍♀️
+🤸	person cartwheeling|active|cartwheel|cartwheeling|excited|flip|gymnastics|happy|person|somersault|rad schlagende person|akrobatik|bodenturnen|gymnastik|rad|rad schlagen|radschlag|sport|turner|turnerin	🤸🏻 🤸🏼 🤸🏽 🤸🏾 🤸🏿
+🤸‍♂️	man cartwheeling|active|cartwheel|cartwheeling|excited|flip|gymnastics|happy|man|somersault|rad schlagender mann|akrobatik|bodenturnen|gymnastik|mann|person|rad|rad schlagen|radschlag|sport|turner	🤸🏻‍♂️ 🤸🏼‍♂️ 🤸🏽‍♂️ 🤸🏾‍♂️ 🤸🏿‍♂️
+🤸‍♀️	woman cartwheeling|active|cartwheel|cartwheeling|excited|flip|gymnastics|happy|somersault|woman|rad schlagende frau|akrobatik|bodenturnen|frau|gymnastik|person|rad|rad schlagen|radschlag|sport|turnerin	🤸🏻‍♀️ 🤸🏼‍♀️ 🤸🏽‍♀️ 🤸🏾‍♀️ 🤸🏿‍♀️
+🤼	people wrestling|combat|duel|grapple|people|ring|tournament|wrestle|wrestling|ringer(in)|catchen|catcher|person|ringen|ringer|ringkampf|sport|sportler|wrestler	🤼🏻 🤼🏼 🤼🏽 🤼🏾 🤼🏿
+🤼‍♂️	men wrestling|combat|duel|grapple|men|ring|tournament|wrestle|wrestling|ringende männer|catchen|catcher|männer|ringen|ringer|ringkampf|sport|wrestler	🤼🏻‍♂️ 🤼🏼‍♂️ 🤼🏽‍♂️ 🤼🏾‍♂️ 🤼🏿‍♂️
+🤼‍♀️	women wrestling|combat|duel|grapple|ring|tournament|women|wrestle|wrestling|ringende frauen|catchen|catcherin|person|ringen|ringer|ringerin|ringkampf|sport|wrestlerin	🤼🏻‍♀️ 🤼🏼‍♀️ 🤼🏽‍♀️ 🤼🏾‍♀️ 🤼🏿‍♀️
+🤽	person playing water polo|person|playing|polo|sport|swimming|water|waterpolo|wasserballspieler(in)|schwimmsport|sportler|sportlerin|wasser|wasserball|wasserballspieler|wasserballspielerin|wassersport	🤽🏻 🤽🏼 🤽🏽 🤽🏾 🤽🏿
+🤽‍♂️	man playing water polo|man|playing|polo|sport|swimming|water|waterpolo|wasserballspieler|mann|person|schwimmsport|sportler|wasser|wasserball|wassersport	🤽🏻‍♂️ 🤽🏼‍♂️ 🤽🏽‍♂️ 🤽🏾‍♂️ 🤽🏿‍♂️
+🤽‍♀️	woman playing water polo|playing|polo|sport|swimming|water|waterpolo|woman|wasserballspielerin|ballspiele|frau|person|schwimmsport|sportlerin|wasser|wasserball|wassersport	🤽🏻‍♀️ 🤽🏼‍♀️ 🤽🏽‍♀️ 🤽🏾‍♀️ 🤽🏿‍♀️
+🤾	person playing handball|athletics|ball|catch|chuck|handball|hurl|lob|person|pitch|playing|sport|throw|toss|handballspieler(in)|handballer|handballerin|handballspieler|handballspielerin|schleudern|sportler|werfen	🤾🏻 🤾🏼 🤾🏽 🤾🏾 🤾🏿
+🤾‍♂️	man playing handball|athletics|ball|catch|chuck|handball|hurl|lob|man|pitch|playing|sport|throw|toss|handballspieler|mann	🤾🏻‍♂️ 🤾🏼‍♂️ 🤾🏽‍♂️ 🤾🏾‍♂️ 🤾🏿‍♂️
+🤾‍♀️	woman playing handball|athletics|ball|catch|chuck|handball|hurl|lob|pitch|playing|sport|throw|toss|woman|handballspielerin|frau|handballerin|person|schleudern|sportlerin|werfen	🤾🏻‍♀️ 🤾🏼‍♀️ 🤾🏽‍♀️ 🤾🏾‍♀️ 🤾🏿‍♀️
+🤹	person juggling|act|balance|balancing|handle|juggle|juggling|manage|multitask|person|skill|jongleur(in)|artist|artistin|geschickt|jongleur|jongleurin|jongleuse|jonglieren|multitasking|zirkus	🤹🏻 🤹🏼 🤹🏽 🤹🏾 🤹🏿
+🤹‍♂️	man juggling|act|balance|balancing|handle|juggle|juggling|man|manage|multitask|skill|jongleur|artist|entertainer|geschickt|jonglieren|mann|multitasking|person|unterhalter|zirkus	🤹🏻‍♂️ 🤹🏼‍♂️ 🤹🏽‍♂️ 🤹🏾‍♂️ 🤹🏿‍♂️
+🤹‍♀️	woman juggling|act|balance|balancing|handle|juggle|juggling|manage|multitask|skill|woman|jongleurin|frau|geschickt|jonglieren|multitasking	🤹🏻‍♀️ 🤹🏼‍♀️ 🤹🏽‍♀️ 🤹🏾‍♀️ 🤹🏿‍♀️
+🧘	person in lotus position|cross|legged|legs|lotus|meditation|peace|person|position|relax|serenity|yoga|yogi|zen|person im lotossitz|burmesischer sitz|frau|lotussitz|person in lotussitz|schneidersitz	🧘🏻 🧘🏼 🧘🏽 🧘🏾 🧘🏿
+🧘‍♂️	man in lotus position|cross|legged|legs|lotus|man|meditation|peace|position|relax|serenity|yoga|yogi|zen|mann im lotossitz	🧘🏻‍♂️ 🧘🏼‍♂️ 🧘🏽‍♂️ 🧘🏾‍♂️ 🧘🏿‍♂️
+🧘‍♀️	woman in lotus position|cross|legged|legs|lotus|meditation|peace|position|relax|serenity|woman|yoga|yogi|zen|frau im lotossitz	🧘🏻‍♀️ 🧘🏼‍♀️ 🧘🏽‍♀️ 🧘🏾‍♀️ 🧘🏿‍♀️
+🛀	person taking bath|bath|bathtub|person|taking|tub|badende person|bad|baden|badewanne|badezimmer|dusche|entspannen	🛀🏻 🛀🏼 🛀🏽 🛀🏾 🛀🏿
+🛌	person in bed|bed|bedtime|good|goodnight|hotel|nap|night|person|sleep|tired|zzz|im bett liegende person|bett|gute nacht|heia|müde|nachtruhe|schlaf schön|schlafen	🛌🏻 🛌🏼 🛌🏽 🛌🏾 🛌🏿
+🧑‍🤝‍🧑	people holding hands|bae|bestie|bff|couple|dating|flirt|friends|hand|hold|people|twins|sich an den händen haltende personen|händchen halten|hände|hände halten|menschen|paar|pärchen|personen	🧑🏻‍🤝‍🧑🏻 🧑🏼‍🤝‍🧑🏼 🧑🏽‍🤝‍🧑🏽 🧑🏾‍🤝‍🧑🏾 🧑🏿‍🤝‍🧑🏿
+👭	women holding hands|bae|bestie|bff|couple|dating|flirt|friends|girls|hand|hold|sisters|twins|women|händchen haltende frauen|frauen|händchen halten|paar|pärchen aus frau und frau	👭🏻 👭🏼 👭🏽 👭🏾 👭🏿
+👫	woman and man holding hands|bae|bestie|bff|couple|dating|flirt|friends|hand|hold|man|twins|woman|mann und frau halten hände|frau|händchen halten|mann|paar|pärchen aus frau und mann	👫🏻 👫🏼 👫🏽 👫🏾 👫🏿
+👬	men holding hands|bae|bestie|bff|boys|brothers|couple|dating|flirt|friends|hand|hold|men|twins|händchen haltende männer|händchen halten|männer|paar|pärchen aus mann und mann|zwillinge	👬🏻 👬🏼 👬🏽 👬🏾 👬🏿
+💏	kiss|anniversary|babe|bae|couple|date|dating|heart|love|mwah|person|romance|together|xoxo|sich küssendes paar|frau|herz|kuss|küssen|küssendes paar|mann	💏🏻 💏🏼 💏🏽 💏🏾 💏🏿
+👩‍❤️‍💋‍👨	kiss: woman, man|anniversary|babe|bae|couple|date|dating|heart|kiss|love|man|mwah|person|romance|together|woman|xoxo|sich küssendes paar: frau, mann|frau|herz|kuss|küssen|küssendes paar|mann|sich küssendes paar	👩🏻‍❤️‍💋‍👨🏻 👩🏼‍❤️‍💋‍👨🏼 👩🏽‍❤️‍💋‍👨🏽 👩🏾‍❤️‍💋‍👨🏾 👩🏿‍❤️‍💋‍👨🏿
+👨‍❤️‍💋‍👨	kiss: man, man|anniversary|babe|bae|couple|date|dating|heart|kiss|love|man|mwah|person|romance|together|xoxo|sich küssendes paar: mann, mann|frau|herz|kuss|küssen|küssendes paar|mann|sich küssendes paar	👨🏻‍❤️‍💋‍👨🏻 👨🏼‍❤️‍💋‍👨🏼 👨🏽‍❤️‍💋‍👨🏽 👨🏾‍❤️‍💋‍👨🏾 👨🏿‍❤️‍💋‍👨🏿
+👩‍❤️‍💋‍👩	kiss: woman, woman|anniversary|babe|bae|couple|date|dating|heart|kiss|love|mwah|person|romance|together|woman|xoxo|sich küssendes paar: frau, frau|frau|herz|kuss|küssen|küssendes paar|mann|sich küssendes paar	👩🏻‍❤️‍💋‍👩🏻 👩🏼‍❤️‍💋‍👩🏼 👩🏽‍❤️‍💋‍👩🏽 👩🏾‍❤️‍💋‍👩🏾 👩🏿‍❤️‍💋‍👩🏿
+💑	couple with heart|anniversary|babe|bae|couple|dating|heart|kiss|love|person|relationship|romance|together|you|liebespaar|frau|herz|liebe|mann|paar	💑🏻 💑🏼 💑🏽 💑🏾 💑🏿
+👩‍❤️‍👨	couple with heart: woman, man|anniversary|babe|bae|couple|dating|heart|kiss|love|man|person|relationship|romance|together|woman|you|liebespaar: frau, mann|frau|herz|liebe|liebespaar|mann|paar	👩🏻‍❤️‍👨🏻 👩🏼‍❤️‍👨🏼 👩🏽‍❤️‍👨🏽 👩🏾‍❤️‍👨🏾 👩🏿‍❤️‍👨🏿
+👨‍❤️‍👨	couple with heart: man, man|anniversary|babe|bae|couple|dating|heart|kiss|love|man|person|relationship|romance|together|you|liebespaar: mann, mann|frau|herz|liebe|liebespaar|mann|paar	👨🏻‍❤️‍👨🏻 👨🏼‍❤️‍👨🏼 👨🏽‍❤️‍👨🏽 👨🏾‍❤️‍👨🏾 👨🏿‍❤️‍👨🏿
+👩‍❤️‍👩	couple with heart: woman, woman|anniversary|babe|bae|couple|dating|heart|kiss|love|person|relationship|romance|together|woman|you|liebespaar: frau, frau|frau|herz|liebe|liebespaar|mann|paar	👩🏻‍❤️‍👩🏻 👩🏼‍❤️‍👩🏼 👩🏽‍❤️‍👩🏽 👩🏾‍❤️‍👩🏾 👩🏿‍❤️‍👩🏿
 👨‍👩‍👦	family: man, woman, boy|boy|child|family|man|woman|familie: mann, frau und junge|familie|frau|junge|kind|mann|mutter|vater
 👨‍👩‍👧	family: man, woman, girl|child|family|girl|man|woman|familie: mann, frau und mädchen|familie|frau|junge|kind|mädchen|mann|mutter|vater
 👨‍👩‍👧‍👦	family: man, woman, girl, boy|boy|child|family|girl|man|woman|familie: mann, frau, mädchen und junge|familie|frau|junge|kind|mädchen|mann|mutter|vater

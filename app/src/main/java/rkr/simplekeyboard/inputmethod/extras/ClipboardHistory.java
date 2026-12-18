@@ -18,6 +18,7 @@ final class ClipboardHistory implements ClipboardManager.OnPrimaryClipChangedLis
     private final ClipboardManager mClipboard;
     private final List<String> mItems = new ArrayList<>();
     private boolean mListening;
+    private boolean mPaused; // while a private (incognito) or password field is focused
 
     ClipboardHistory(final Context context) {
         mClipboard = (ClipboardManager) context.getSystemService(Context.CLIPBOARD_SERVICE);
@@ -34,8 +35,13 @@ final class ClipboardHistory implements ClipboardManager.OnPrimaryClipChangedLis
         }
     }
 
+    void setPaused(final boolean paused) {
+        mPaused = paused;
+    }
+
     @Override
     public void onPrimaryClipChanged() {
+        if (mPaused) return;
         final ClipData clip = mClipboard.getPrimaryClip();
         if (clip == null || clip.getItemCount() == 0) return;
         // Respect apps (password managers) that mark copied text as sensitive (Android 13+).

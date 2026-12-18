@@ -8,6 +8,25 @@
         android:summary="@string/pref_extras_toolbar_summary"
         android:defaultValue="true" />
     <SwitchPreference
+        android:key="pref_emoji_suggestions"
+        android:dependency="pref_extras_toolbar"
+        android:title="@string/pref_emoji_suggestions"
+        android:summary="@string/pref_emoji_suggestions_summary"
+        android:defaultValue="true" />
+    <SwitchPreference
+        android:key="pref_computer_keys"
+        android:dependency="pref_extras_toolbar"
+        android:title="@string/pref_computer_keys"
+        android:summary="@string/pref_computer_keys_summary"
+        android:defaultValue="false" />
+    <ListPreference
+        android:key="pref_one_handed"
+        android:title="@string/pref_one_handed"
+        android:summary="%s"
+        android:entries="@array/one_handed_names"
+        android:entryValues="@array/one_handed_values"
+        android:defaultValue="off" />
+    <SwitchPreference
         android:key="pref_clipboard_history"
         android:title="@string/pref_clipboard_history"
         android:summary="@string/pref_clipboard_history_summary"

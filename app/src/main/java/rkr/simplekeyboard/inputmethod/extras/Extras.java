@@ -1,5 +1,6 @@
 package rkr.simplekeyboard.inputmethod.extras;
 
+import android.annotation.SuppressLint;
 import android.content.ClipDescription;
 import android.content.Context;
 import android.content.SharedPreferences;
@@ -12,11 +13,16 @@ import android.text.TextUtils;
 import android.util.LruCache;
 import android.util.TypedValue;
 import android.view.Gravity;
+import android.view.KeyEvent;
+import android.view.MotionEvent;
 import android.view.View;
 import android.view.ViewGroup;
 import android.view.inputmethod.EditorInfo;
 import android.view.inputmethod.InputConnection;
 import android.view.inputmethod.InputContentInfo;
+import android.view.inputmethod.InputMethodInfo;
+import android.view.inputmethod.InputMethodManager;
+import android.view.inputmethod.InputMethodSubtype;
 import android.widget.AbsListView;
 import android.widget.BaseAdapter;
 import android.widget.FrameLayout;
@@ -44,31 +50,39 @@ import rkr.simplekeyboard.inputmethod.latin.utils.InputTypeUtils;
 import rkr.simplekeyboard.inputmethod.latin.utils.ResourceUtils;
 
 /**
- * The toolbar above the keyboard and the panels that cover the keys: emoji (with search),
- * clipboard history and stickers. LatinIME calls in at a few points; everything else is here.
+ * The toolbar above the keyboard and the panels that cover the keys: emoji (with search and
+ * skin tones), text editing, clipboard history, stickers and quick settings. LatinIME calls in
+ * at a few points; everything else is here.
  */
 public final class Extras {
     public static final String PREF_TOOLBAR = "pref_extras_toolbar";
+    public static final String PREF_SUGGEST = "pref_emoji_suggestions";
+    public static final String PREF_COMPUTER = "pref_computer_keys";
+    public static final String PREF_ONE_HANDED = "pref_one_handed"; // off, left, right
     public static final String PREF_CLIPBOARD = "pref_clipboard_history";
     public static final String PREF_STICKERS = "pref_stickers";
     private static final String PREF_RECENT = "pref_emoji_recent";
     private static final int MAX_RECENT = 32;
 
-    private enum Mode { KEYBOARD, SEARCH, EMOJI, CLIPBOARD, STICKERS }
+    private enum Mode { KEYBOARD, SEARCH, EMOJI, EDIT, CLIPBOARD, STICKERS, QUICK }
 
     private final LatinIME mIme;
     private final SharedPreferences mPrefs;
     private final ClipboardHistory mClipboard;
-    private final ExecutorService mDecoder = Executors.newSingleThreadExecutor();
+    private final KeySender mSender;
+    private final ExecutorService mWorker = Executors.newSingleThreadExecutor();
     private final Handler mMain = new Handler(Looper.getMainLooper());
     private final LruCache<String, Bitmap> mThumbs = new LruCache<>(40);
     private EmojiData mEmoji; // loaded on first use
 
-    private LinearLayout mBar;
+    private View mFrame, mKeys;
+    private LinearLayout mBar, mSuggest;
+    private View mTools;
     private FrameLayout mPanel;
-    private View mKeys;
+    private TextView mCtrlKey, mAltKey;
     private Mode mMode = Mode.KEYBOARD;
-    private boolean mPassword;
+    private boolean mPassword, mIncognito, mSelecting;
+    private int mMeta; // Ctrl/Alt waiting for the next key
     private final StringBuilder mQuery = new StringBuilder();
     private int mBackground, mForeground;
 
@@ -77,19 +91,42 @@ public final class Extras {
         mPrefs = PreferenceManagerCompat.getDeviceSharedPreferences(ime);
         mClipboard = new ClipboardHistory(ime);
         mClipboard.setEnabled(mPrefs.getBoolean(PREF_CLIPBOARD, false));
+        mSender = new KeySender(ime);
+    }
+
+    /** Width for the keyboard layout: narrower in one-handed mode. */
+    public static int keyboardWidth(final Context context, final int maxWidth) {
+        final String side = PreferenceManagerCompat.getDeviceSharedPreferences(context)
+                .getString(PREF_ONE_HANDED, "off");
+        return "off".equals(side) ? maxWidth : maxWidth * 4 / 5;
     }
 
     /** Called with every new input view (they are recreated on theme changes). */
     public void attach(final View inputView) {
+        mFrame = inputView.findViewById(R.id.keyboard_frame);
         mBar = inputView.findViewById(R.id.extras_bar);
         mPanel = inputView.findViewById(R.id.extras_panel);
         mKeys = inputView.findViewById(R.id.keyboard_view);
+        applyOneHanded();
+        if (mEmoji == null && mPrefs.getBoolean(PREF_SUGGEST, true)) {
+            mWorker.execute(() -> {
+                final EmojiData data = new EmojiData(mIme);
+                mMain.post(() -> { if (mEmoji == null) mEmoji = data; });
+            });
+        }
         show(Mode.KEYBOARD);
     }
 
     public void onStartInputView(final EditorInfo editorInfo) {
         mPassword = editorInfo != null && InputTypeUtils.isPasswordInputType(editorInfo.inputType);
+        // Fields that ask for no learning (private browser tabs): remember nothing from them.
+        mIncognito = editorInfo != null
+                && (editorInfo.imeOptions & EditorInfo.IME_FLAG_NO_PERSONALIZED_LEARNING) != 0;
         mClipboard.setEnabled(mPrefs.getBoolean(PREF_CLIPBOARD, false));
+        mClipboard.setPaused(mIncognito || mPassword);
+        mMeta = 0;
+        mSelecting = false;
+        applyOneHanded(); // may have been changed in the settings screen
         show(Mode.KEYBOARD);
     }
 
@@ -99,11 +136,25 @@ public final class Extras {
 
     public void onDestroy() {
         mClipboard.setEnabled(false);
-        mDecoder.shutdownNow();
+        mWorker.shutdownNow();
     }
 
-    /** While searching emoji, typed keys go into the search query. Returns true if consumed. */
+    /**
+     * Typed keys go into the emoji search while it is open, and become Ctrl/Alt shortcuts while
+     * one of those is pressed on the toolbar. Returns true if consumed.
+     */
     public boolean onCodeInput(final int code) {
+        if (mMode == Mode.KEYBOARD && mMeta != 0) {
+            if (code == Constants.CODE_DELETE) {
+                mSender.key(KeyEvent.KEYCODE_DEL, mMeta);
+            } else if (code == Constants.CODE_ENTER) {
+                mSender.key(KeyEvent.KEYCODE_ENTER, mMeta);
+            } else if (code <= 0 || !mSender.character(code, mMeta)) {
+                return false; // shift, symbols etc. still work; the modifier waits
+            }
+            setMeta(0);
+            return true;
+        }
         if (mMode != Mode.SEARCH) return false;
         if (code == Constants.CODE_DELETE) {
             if (mQuery.length() > 0) mQuery.setLength(mQuery.offsetByCodePoints(mQuery.length(), -1));
@@ -113,7 +164,7 @@ public final class Extras {
         } else if (code > 0) {
             mQuery.appendCodePoint(code);
         } else {
-            return false; // shift, symbols etc. still work on the keyboard
+            return false;
         }
         show(Mode.SEARCH);
         return true;
@@ -124,6 +175,33 @@ public final class Extras {
         mQuery.append(text);
         show(Mode.SEARCH);
         return true;
+    }
+
+    /** After each edit or cursor move: suggest emoji for the word before the cursor. */
+    public void onSelectionUpdate() {
+        if (mMode != Mode.KEYBOARD || mSuggest == null) return;
+        mSuggest.removeAllViews();
+        if (mTools != null) {
+            mSuggest.setVisibility(View.GONE);
+            mTools.setVisibility(View.VISIBLE);
+        }
+        if (mEmoji == null || !mPrefs.getBoolean(PREF_SUGGEST, true)) return;
+        final InputConnection ic = mIme.getCurrentInputConnection();
+        final CharSequence before = ic == null ? null : ic.getTextBeforeCursor(32, 0);
+        if (before == null) return;
+        int start = before.length();
+        while (start > 0 && Character.isLetter(before.charAt(start - 1))) start--;
+        if (before.length() - start < 3) return;
+        for (final String e : mEmoji.exact(before.subSequence(start, before.length()).toString(), 3)) {
+            final TextView b = button(e, v -> commitEmoji(e));
+            if (mTools != null) b.setLayoutParams(new LinearLayout.LayoutParams(0, dp(44), 1));
+            mSuggest.addView(b);
+        }
+        if (mTools != null) {
+            final boolean typing = mSuggest.getChildCount() > 0;
+            mSuggest.setVisibility(typing ? View.VISIBLE : View.GONE);
+            mTools.setVisibility(typing ? View.GONE : View.VISIBLE);
+        }
     }
 
     // ---- views ----
@@ -142,20 +220,40 @@ public final class Extras {
         mPanel.setVisibility(mode == Mode.KEYBOARD || mode == Mode.SEARCH ? View.GONE : View.VISIBLE);
         final boolean barOn = mPrefs.getBoolean(PREF_TOOLBAR, true) && !mPassword;
         mBar.setVisibility(barOn || mode != Mode.KEYBOARD ? View.VISIBLE : View.GONE);
+        mSuggest = null;
+        mTools = null;
+        mCtrlKey = mAltKey = null;
 
         switch (mode) {
             case KEYBOARD:
-                addButton("🙂", v -> show(Mode.EMOJI));
-                addButton("🔍", v -> show(Mode.SEARCH));
+                // Like Gboard: icons spread over the width; emoji suggestions replace them while
+                // typing. With computer keys the row scrolls and suggestions sit in front of it.
+                final boolean computer = mPrefs.getBoolean(PREF_COMPUTER, false);
+                if (mIncognito) {
+                    final ImageView hat = icon(R.drawable.extras_incognito, null);
+                    hat.setAlpha(0.6f);
+                    mBar.addView(hat);
+                }
+                mSuggest = new LinearLayout(c);
+                mBar.addView(mSuggest, new LinearLayout.LayoutParams(
+                        computer ? ViewGroup.LayoutParams.WRAP_CONTENT : 0, dp(44), computer ? 0 : 1));
+                final LinearLayout tools = computer ? scrollRow() : new LinearLayout(c);
+                if (!computer) mBar.addView(tools, new LinearLayout.LayoutParams(0, dp(44), 1));
+                mTools = computer ? null : tools;
+                tool(tools, R.drawable.extras_emoji, v -> show(Mode.EMOJI), computer);
+                tool(tools, R.drawable.extras_search, v -> show(Mode.SEARCH), computer);
+                tool(tools, R.drawable.extras_edit, v -> show(Mode.EDIT), computer);
                 if (mPrefs.getBoolean(PREF_CLIPBOARD, false)) {
-                    addButton("📋", v -> show(Mode.CLIPBOARD));
+                    tool(tools, R.drawable.extras_clipboard, v -> show(Mode.CLIPBOARD), computer);
                 }
-                if (stickersAvailable()) {
-                    addButton("🖼️", v -> show(Mode.STICKERS));
-                }
+                if (stickersAvailable()) tool(tools, R.drawable.extras_sticker, v -> show(Mode.STICKERS), computer);
+                if (voiceInput() != null) tool(tools, R.drawable.extras_mic, v -> switchToVoice(), computer);
+                tool(tools, R.drawable.extras_settings, v -> show(Mode.QUICK), computer);
+                if (computer) addComputerKeys(tools);
+                onSelectionUpdate();
                 break;
             case SEARCH:
-                addButton("✕", v -> show(Mode.KEYBOARD));
+                mBar.addView(icon(R.drawable.extras_keyboard, v -> show(Mode.KEYBOARD)));
                 final TextView query = label(mQuery.length() > 0 ? mQuery + "|"
                         : c.getString(R.string.emoji_search_hint));
                 query.setAlpha(mQuery.length() > 0 ? 1f : 0.6f);
@@ -166,8 +264,8 @@ public final class Extras {
                 for (final String e : found) results.addView(button(e, v -> commitEmoji(e)));
                 break;
             case EMOJI:
-                addButton("ABC", v -> show(Mode.KEYBOARD));
-                addButton("🔍", v -> show(Mode.SEARCH));
+                mBar.addView(icon(R.drawable.extras_keyboard, v -> show(Mode.KEYBOARD)));
+                mBar.addView(icon(R.drawable.extras_search, v -> show(Mode.SEARCH)));
                 final LinearLayout tabs = scrollRow();
                 tabs.addView(button("🕘", v -> showEmoji(recent())));
                 for (final EmojiData.Group g : emoji().mGroups) {
@@ -178,9 +276,15 @@ public final class Extras {
                 final List<String> recent = recent();
                 showEmoji(recent.isEmpty() ? emoji().mGroups.get(0).mEmoji : recent);
                 break;
+            case EDIT:
+                mBar.addView(icon(R.drawable.extras_keyboard, v -> show(Mode.KEYBOARD)));
+                mBar.addView(label(""), new LinearLayout.LayoutParams(0, dp(44), 1));
+                addDelete();
+                showEdit();
+                break;
             case CLIPBOARD:
-                addButton("ABC", v -> show(Mode.KEYBOARD));
-                mBar.addView(label(""), new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.MATCH_PARENT, 1));
+                mBar.addView(icon(R.drawable.extras_keyboard, v -> show(Mode.KEYBOARD)));
+                mBar.addView(label(""), new LinearLayout.LayoutParams(0, dp(44), 1));
                 addButton(c.getString(R.string.clipboard_clear), v -> {
                     mClipboard.clear();
                     show(Mode.CLIPBOARD);
@@ -188,7 +292,7 @@ public final class Extras {
                 showClipboard();
                 break;
             case STICKERS:
-                addButton("ABC", v -> show(Mode.KEYBOARD));
+                mBar.addView(icon(R.drawable.extras_keyboard, v -> show(Mode.KEYBOARD)));
                 final LinearLayout packs = scrollRow();
                 final List<StickerPacks.Pack> all = StickerPacks.list(mIme);
                 for (final StickerPacks.Pack p : all) {
@@ -200,7 +304,55 @@ public final class Extras {
                     showStickers(all.get(0));
                 }
                 break;
+            case QUICK:
+                mBar.addView(icon(R.drawable.extras_keyboard, v -> show(Mode.KEYBOARD)));
+                mBar.addView(label(c.getString(R.string.quick_settings)));
+                showQuickSettings();
+                break;
         }
+    }
+
+    /** Esc, Tab, Ctrl, Alt, arrows, Home/End, PgUp/PgDn, Del, F1-F12 for remote desktop and terminals. */
+    private void addComputerKeys(final LinearLayout row) {
+        row.addView(key("Esc", KeyEvent.KEYCODE_ESCAPE, false));
+        row.addView(key("Tab", KeyEvent.KEYCODE_TAB, false));
+        mCtrlKey = button("Ctrl", v -> setMeta(mMeta ^ KeySender.CTRL));
+        mAltKey = button("Alt", v -> setMeta(mMeta ^ KeySender.ALT));
+        row.addView(mCtrlKey);
+        row.addView(mAltKey);
+        row.addView(key("←", KeyEvent.KEYCODE_DPAD_LEFT, true));
+        row.addView(key("↑", KeyEvent.KEYCODE_DPAD_UP, true));
+        row.addView(key("↓", KeyEvent.KEYCODE_DPAD_DOWN, true));
+        row.addView(key("→", KeyEvent.KEYCODE_DPAD_RIGHT, true));
+        row.addView(key("Home", KeyEvent.KEYCODE_MOVE_HOME, false));
+        row.addView(key("End", KeyEvent.KEYCODE_MOVE_END, false));
+        row.addView(key("PgUp", KeyEvent.KEYCODE_PAGE_UP, true));
+        row.addView(key("PgDn", KeyEvent.KEYCODE_PAGE_DOWN, true));
+        row.addView(key("Del", KeyEvent.KEYCODE_FORWARD_DEL, true));
+        for (int i = 0; i < 12; i++) row.addView(key("F" + (i + 1), KeyEvent.KEYCODE_F1 + i, false));
+        setMeta(mMeta);
+    }
+
+    /** A computer key: sends {@code keyCode} with the waiting Ctrl/Alt, then releases them. */
+    private TextView key(final String label, final int keyCode, final boolean repeat) {
+        final TextView t = button(label, null);
+        t.setTextSize(TypedValue.COMPLEX_UNIT_SP, 15);
+        final Runnable press = () -> {
+            mSender.key(keyCode, mMeta);
+            if (!repeat) setMeta(0);
+        };
+        if (repeat) {
+            repeatWhileHeld(t, press);
+        } else {
+            t.setOnClickListener(v -> press.run());
+        }
+        return t;
+    }
+
+    private void setMeta(final int meta) {
+        mMeta = meta;
+        if (mCtrlKey != null) setActive(mCtrlKey, (meta & KeySender.CTRL) != 0);
+        if (mAltKey != null) setActive(mAltKey, (meta & KeySender.ALT) != 0);
     }
 
     private void showEmoji(final List<String> list) {
@@ -214,7 +366,144 @@ public final class Extras {
             }
         });
         grid.setOnItemClickListener((p, v, i, id) -> commitEmoji(list.get(i)));
+        grid.setOnItemLongClickListener((p, v, i, id) -> {
+            final String[] tones = emoji().mTones.get(list.get(i));
+            if (tones == null) return false;
+            final List<String> choices = new ArrayList<>();
+            choices.add(list.get(i));
+            choices.addAll(Arrays.asList(tones));
+            showEmoji(choices);
+            return true;
+        });
         setPanel(grid);
+    }
+
+    /** Arrows with "Select" in the middle, start/end of text, select all, copy, cut, paste. */
+    private void showEdit() {
+        final Context c = mPanel.getContext();
+        final LinearLayout grid = new LinearLayout(c);
+        grid.setOrientation(LinearLayout.VERTICAL);
+        final TextView select = editKey(c.getString(R.string.edit_select), null);
+        select.setOnClickListener(v -> {
+            mSelecting = !mSelecting;
+            setActive(select, mSelecting);
+        });
+        setActive(select, mSelecting);
+        editRow(grid,
+                editKey("⇱ " + c.getString(R.string.edit_start), () -> move(KeyEvent.KEYCODE_MOVE_HOME, KeySender.CTRL)),
+                repeating(editKey("↑", null), () -> move(KeyEvent.KEYCODE_DPAD_UP, 0)),
+                editKey(c.getString(R.string.edit_end) + " ⇲", () -> move(KeyEvent.KEYCODE_MOVE_END, KeySender.CTRL)),
+                editKey(c.getString(R.string.edit_select_all), () -> {
+                    mSender.editorAction(android.R.id.selectAll);
+                    mSelecting = true;
+                    setActive(select, true);
+                }));
+        editRow(grid,
+                repeating(editKey("←", null), () -> move(KeyEvent.KEYCODE_DPAD_LEFT, 0)),
+                select,
+                repeating(editKey("→", null), () -> move(KeyEvent.KEYCODE_DPAD_RIGHT, 0)),
+                editKey(c.getString(R.string.edit_copy), () -> clipboardAction(android.R.id.copy, select)));
+        editRow(grid,
+                editKey(c.getString(R.string.edit_cut), () -> clipboardAction(android.R.id.cut, select)),
+                repeating(editKey("↓", null), () -> move(KeyEvent.KEYCODE_DPAD_DOWN, 0)),
+                editKey(c.getString(R.string.edit_paste), () -> mSender.editorAction(android.R.id.paste)),
+                editKey("⇥ Tab", () -> mSender.key(KeyEvent.KEYCODE_TAB, 0)));
+        setPanel(grid);
+    }
+
+    private void move(final int keyCode, final int meta) {
+        mSender.key(keyCode, meta | (mSelecting ? KeySender.SHIFT : 0));
+    }
+
+    private void clipboardAction(final int id, final TextView select) {
+        mSender.editorAction(id);
+        mSelecting = false;
+        setActive(select, false);
+    }
+
+    private TextView editKey(final String label, final Runnable click) {
+        final TextView t = button(label, click == null ? null : v -> click.run());
+        t.setTextSize(TypedValue.COMPLEX_UNIT_SP, 16);
+        return t;
+    }
+
+    private TextView repeating(final TextView view, final Runnable action) {
+        repeatWhileHeld(view, action);
+        return view;
+    }
+
+    private void editRow(final LinearLayout grid, final TextView... keys) {
+        final LinearLayout row = new LinearLayout(grid.getContext());
+        for (final TextView k : keys) {
+            row.addView(k, new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.MATCH_PARENT, 1));
+        }
+        grid.addView(row, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, 0, 1));
+    }
+
+    /** Feature switches right in the keyboard; "All settings" opens the app's settings. */
+    private void showQuickSettings() {
+        final Context c = mPanel.getContext();
+        final List<String> labels = new ArrayList<>();
+        final List<Runnable> actions = new ArrayList<>();
+        final List<Boolean> states = new ArrayList<>();
+        toggle(labels, actions, states, c.getString(R.string.pref_emoji_suggestions), PREF_SUGGEST, true, false);
+        toggle(labels, actions, states, c.getString(R.string.pref_computer_keys), PREF_COMPUTER, false, false);
+        toggle(labels, actions, states, c.getString(R.string.pref_clipboard_history), PREF_CLIPBOARD, false, false);
+        if (Build.VERSION.SDK_INT >= 25) {
+            toggle(labels, actions, states, c.getString(R.string.pref_stickers), PREF_STICKERS, false, false);
+        }
+        toggle(labels, actions, states, c.getString(R.string.quick_number_row), Settings.PREF_SHOW_NUMBER_ROW,
+                Settings.readShowNumberRow(mPrefs), true);
+        toggle(labels, actions, states, c.getString(R.string.quick_vibration), Settings.PREF_VIBRATE_ON,
+                Settings.readVibrationEnabled(mPrefs, c.getResources()), true);
+        toggle(labels, actions, states, c.getString(R.string.quick_sound), Settings.PREF_SOUND_ON,
+                Settings.readKeypressSoundEnabled(mPrefs, c.getResources()), true);
+        final String side = mPrefs.getString(PREF_ONE_HANDED, "off");
+        final String[] sides = c.getResources().getStringArray(R.array.one_handed_names);
+        final int sideIndex = Math.max(0, Arrays.asList("off", "left", "right").indexOf(side));
+        labels.add(c.getString(R.string.pref_one_handed) + ": " + sides[sideIndex]);
+        states.add(!"off".equals(side));
+        actions.add(() -> {
+            mPrefs.edit().putString(PREF_ONE_HANDED, new String[] {"left", "right", "off"}[sideIndex]).apply();
+            applyOneHanded();
+            mIme.reloadKeyboard();
+        });
+        labels.add(c.getString(R.string.quick_all_settings));
+        states.add(false);
+        actions.add(mIme::launchSettings);
+
+        final GridView grid = grid(dp(150));
+        grid.setStretchMode(GridView.STRETCH_COLUMN_WIDTH);
+        grid.setAdapter(new Adapter<String>(labels) {
+            @Override
+            View bind(final String text, final View old) {
+                final TextView t = label(text);
+                t.setGravity(Gravity.CENTER);
+                t.setSingleLine(false);
+                t.setMaxLines(2);
+                t.setLayoutParams(new AbsListView.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, dp(56)));
+                setActive(t, states.get(labels.indexOf(text)));
+                return t;
+            }
+        });
+        grid.setOnItemClickListener((p, v, i, id) -> {
+            actions.get(i).run();
+            if (mMode == Mode.QUICK) showQuickSettings();
+        });
+        setPanel(grid);
+    }
+
+    private void toggle(final List<String> labels, final List<Runnable> actions, final List<Boolean> states,
+            final String label, final String key, final boolean current, final boolean reload) {
+        final boolean on = mPrefs.contains(key) ? mPrefs.getBoolean(key, current) : current;
+        labels.add(label);
+        states.add(on);
+        actions.add(() -> {
+            mPrefs.edit().putBoolean(key, !on).apply();
+            if (PREF_CLIPBOARD.equals(key)) mClipboard.setEnabled(!on);
+            if (PREF_STICKERS.equals(key)) ExtrasSettingsFragment.setImportEnabled(mIme, !on);
+            if (reload) mIme.reloadKeyboard();
+        });
     }
 
     private void showClipboard() {
@@ -263,6 +552,7 @@ public final class Extras {
     private void showMessage(final String message) {
         final TextView t = label(message);
         t.setGravity(Gravity.CENTER);
+        t.setSingleLine(false);
         t.setPadding(dp(24), 0, dp(24), 0);
         setPanel(t);
     }
@@ -275,10 +565,22 @@ public final class Extras {
                 ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT));
     }
 
+    /** One-handed mode: the keyboard (with its toolbar) takes 4/5 of the width at one side. */
+    private void applyOneHanded() {
+        if (mFrame == null) return;
+        final String side = mPrefs.getString(PREF_ONE_HANDED, "off");
+        final FrameLayout.LayoutParams lp = (FrameLayout.LayoutParams) mFrame.getLayoutParams();
+        lp.width = "off".equals(side) ? ViewGroup.LayoutParams.MATCH_PARENT
+                : keyboardWidth(mIme, mIme.getMaxWidth());
+        lp.gravity = Gravity.BOTTOM | ("left".equals(side) ? Gravity.LEFT : Gravity.RIGHT);
+        mFrame.setLayoutParams(lp);
+    }
+
     // ---- actions ----
 
     private void commitEmoji(final String emoji) {
         mIme.commitExtraText(emoji);
+        if (mIncognito) return;
         final List<String> recent = new ArrayList<>(recent());
         recent.remove(emoji);
         recent.add(0, emoji);
@@ -307,8 +609,28 @@ public final class Extras {
         ic.commitContent(content, InputConnection.INPUT_CONTENT_GRANT_READ_URI_PERMISSION, null);
     }
 
+    /** A voice keyboard the user installed and enabled (Android 9+), or null. */
+    private Object[] voiceInput() {
+        if (Build.VERSION.SDK_INT < 28) return null;
+        final InputMethodManager imm = (InputMethodManager) mIme.getSystemService(Context.INPUT_METHOD_SERVICE);
+        for (final InputMethodInfo info : imm.getEnabledInputMethodList()) {
+            if (info.getPackageName().equals(mIme.getPackageName())) continue;
+            for (final InputMethodSubtype subtype : imm.getEnabledInputMethodSubtypeList(info, true)) {
+                if ("voice".equals(subtype.getMode())) return new Object[] {info.getId(), subtype};
+            }
+        }
+        return null;
+    }
+
+    private void switchToVoice() {
+        final Object[] voice = voiceInput();
+        if (voice != null && Build.VERSION.SDK_INT >= 28) {
+            mIme.switchInputMethod((String) voice[0], (InputMethodSubtype) voice[1]);
+        }
+    }
+
     private void loadThumb(final File file, final ImageView view) {
-        mDecoder.execute(() -> {
+        mWorker.execute(() -> {
             final BitmapFactory.Options o = new BitmapFactory.Options();
             o.inJustDecodeBounds = true;
             BitmapFactory.decodeFile(file.getPath(), o);
@@ -344,9 +666,61 @@ public final class Extras {
     }
 
     private void addDelete() {
-        final TextView del = button("⌫", v -> mIme.onCodeInput(Constants.CODE_DELETE,
+        final ImageView del = icon(R.drawable.extras_backspace, null);
+        repeatWhileHeld(del, () -> mIme.onCodeInput(Constants.CODE_DELETE,
                 Constants.NOT_A_COORDINATE, Constants.NOT_A_COORDINATE, false));
         mBar.addView(del);
+    }
+
+    /** A toolbar icon: spread evenly, or fixed width when the row scrolls. */
+    private void tool(final LinearLayout row, final int drawable, final View.OnClickListener click,
+            final boolean scrolling) {
+        final ImageView v = icon(drawable, click);
+        if (!scrolling) v.setLayoutParams(new LinearLayout.LayoutParams(0, dp(44), 1));
+        row.addView(v);
+    }
+
+    private ImageView icon(final int drawable, final View.OnClickListener click) {
+        final ImageView v = new ImageView(mBar.getContext());
+        v.setImageResource(drawable);
+        v.setColorFilter(mForeground);
+        v.setScaleType(ImageView.ScaleType.CENTER);
+        v.setLayoutParams(new LinearLayout.LayoutParams(dp(52), dp(44)));
+        final TypedValue ripple = new TypedValue();
+        if (v.getContext().getTheme().resolveAttribute(
+                android.R.attr.selectableItemBackgroundBorderless, ripple, true)) {
+            v.setBackgroundResource(ripple.resourceId);
+        }
+        if (click != null) v.setOnClickListener(click);
+        return v;
+    }
+
+    /** Runs {@code action} on touch, then repeatedly while the finger stays down. */
+    @SuppressLint("ClickableViewAccessibility")
+    private void repeatWhileHeld(final View view, final Runnable action) {
+        final Runnable repeat = new Runnable() {
+            @Override
+            public void run() {
+                action.run();
+                mMain.postDelayed(this, 60);
+            }
+        };
+        view.setOnTouchListener((v, e) -> {
+            if (e.getActionMasked() == MotionEvent.ACTION_DOWN) {
+                v.setPressed(true);
+                action.run();
+                mMain.postDelayed(repeat, 400);
+            } else if (e.getActionMasked() == MotionEvent.ACTION_UP
+                    || e.getActionMasked() == MotionEvent.ACTION_CANCEL) {
+                v.setPressed(false);
+                mMain.removeCallbacks(repeat);
+            }
+            return true;
+        });
+    }
+
+    private void setActive(final TextView view, final boolean active) {
+        view.setBackgroundColor(active ? (mForeground & 0x00FFFFFF) | 0x33000000 : 0);
     }
 
     private TextView button(final String text, final View.OnClickListener click) {
@@ -355,7 +729,7 @@ public final class Extras {
         t.setGravity(Gravity.CENTER);
         t.setMinWidth(dp(44));
         t.setPadding(dp(8), 0, dp(8), 0);
-        t.setOnClickListener(click);
+        if (click != null) t.setOnClickListener(click);
         return t;
     }
 

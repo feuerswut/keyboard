@@ -25,4 +25,26 @@
     <string name="emoji_search_hint">Emoji suchen</string>
     <string name="clipboard_clear">Leeren</string>
     <string name="clipboard_empty">Kopierter Text erscheint hier, solange der Zwischenablage-Verlauf an ist.</string>
+    <string name="pref_emoji_suggestions">Emoji-Vorschläge beim Tippen</string>
+    <string name="pref_emoji_suggestions_summary">Tippe „Pizza“ und 🍕 erscheint in der Leiste. Emoji lange drücken für Hautfarben.</string>
+    <string name="pref_computer_keys">Computertasten</string>
+    <string name="pref_computer_keys_summary">Esc, Tab, Strg, Alt, Pfeile, Pos1/Ende, Bild auf/ab, Entf und F1–F12 in der Leiste, für Remotedesktop und Terminals. Strg und Alt gelten für die nächste Taste.</string>
+    <string name="pref_one_handed">Einhandmodus</string>
+    <string-array name="one_handed_names">
+        <item>Aus</item>
+        <item>Links</item>
+        <item>Rechts</item>
+    </string-array>
+    <string name="quick_settings">Schnelleinstellungen</string>
+    <string name="quick_number_row">Zahlenreihe</string>
+    <string name="quick_vibration">Vibration</string>
+    <string name="quick_sound">Tastenton</string>
+    <string name="quick_all_settings">Alle Einstellungen</string>
+    <string name="edit_select">Auswählen</string>
+    <string name="edit_select_all">Alles auswählen</string>
+    <string name="edit_copy">Kopieren</string>
+    <string name="edit_cut">Ausschneiden</string>
+    <string name="edit_paste">Einfügen</string>
+    <string name="edit_start">Anfang</string>
+    <string name="edit_end">Ende</string>
 </resources>

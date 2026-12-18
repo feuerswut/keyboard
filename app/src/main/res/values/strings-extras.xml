@@ -26,4 +26,26 @@
     <string name="emoji_search_hint">Search emoji</string>
     <string name="clipboard_clear">Clear</string>
     <string name="clipboard_empty">Copied text appears here while clipboard history is on.</string>
+    <string name="pref_emoji_suggestions">Emoji suggestions while typing</string>
+    <string name="pref_emoji_suggestions_summary">Type "pizza" and 🍕 appears in the toolbar. Long-press an emoji for skin tones.</string>
+    <string name="pref_computer_keys">Computer keys</string>
+    <string name="pref_computer_keys_summary">Esc, Tab, Ctrl, Alt, arrows, Home/End, PgUp/PgDn, Del and F1–F12 in the toolbar, for remote desktop and terminals. Ctrl and Alt apply to the next key.</string>
+    <string name="pref_one_handed">One-handed mode</string>
+    <string-array name="one_handed_names">
+        <item>Off</item>
+        <item>Left</item>
+        <item>Right</item>
+    </string-array>
+    <string name="quick_settings">Quick settings</string>
+    <string name="quick_number_row">Number row</string>
+    <string name="quick_vibration">Vibration</string>
+    <string name="quick_sound">Key sound</string>
+    <string name="quick_all_settings">All settings</string>
+    <string name="edit_select">Select</string>
+    <string name="edit_select_all">Select all</string>
+    <string name="edit_copy">Copy</string>
+    <string name="edit_cut">Cut</string>
+    <string name="edit_paste">Paste</string>
+    <string name="edit_start">Start</string>
+    <string name="edit_end">End</string>
 </resources>

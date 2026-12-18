@@ -9,7 +9,9 @@ import java.io.InputStreamReader;
 import java.nio.charset.StandardCharsets;
 import java.text.Normalizer;
 import java.util.ArrayList;
+import java.util.HashMap;
 import java.util.List;
+import java.util.Map;
 import java.util.Locale;
 
 /** Emoji list and offline search over English and German keywords from assets/emoji.txt. */
@@ -22,7 +24,10 @@ final class EmojiData {
 
     final List<Group> mGroups = new ArrayList<>();
     private final List<String> mAll = new ArrayList<>();
-    private final List<String[]> mKeywords = new ArrayList<>();
+    private final List<String[]> mKeywords = new ArrayList<>(); // single words, for search
+    private final List<String[]> mWhole = new ArrayList<>();    // whole keywords, for suggestions
+    /** Emoji -> its five skin tone variants, for those that have them. */
+    final Map<String, String[]> mTones = new HashMap<>();
 
     EmojiData(final Context context) {
         final Paint paint = new Paint();
@@ -36,14 +41,19 @@ final class EmojiData {
                     mGroups.add(group);
                     continue;
                 }
-                final int tab = line.indexOf('\t');
-                if (group == null || tab <= 0) continue;
-                final String emoji = line.substring(0, tab);
+                final String[] fields = line.split("\t", -1);
+                if (group == null || fields.length < 2) continue;
+                final String emoji = fields[0];
                 // Skip emoji newer than the device's font (they would show as empty boxes).
                 if (!paint.hasGlyph(emoji)) continue;
                 group.mEmoji.add(emoji);
                 mAll.add(emoji);
-                mKeywords.add(normalize(line.substring(tab + 1)).split("[|\\s:,-]+"));
+                final String keywords = normalize(fields[1]);
+                mKeywords.add(keywords.split("[|\\s:,-]+"));
+                mWhole.add(keywords.split("\\|"));
+                if (fields.length > 2 && paint.hasGlyph(fields[2].split(" ")[0])) {
+                    mTones.put(emoji, fields[2].split(" "));
+                }
             }
         } catch (IOException e) {
             throw new IllegalStateException("emoji.txt missing", e);
@@ -72,6 +82,21 @@ final class EmojiData {
         }
         exact.addAll(prefix);
         return exact.size() > max ? exact.subList(0, max) : exact;
+    }
+
+    /** Emoji that have {@code word} as one of their keywords, for suggestions while typing. */
+    List<String> exact(final String word, final int max) {
+        final String w = normalize(word);
+        final List<String> found = new ArrayList<>();
+        for (int i = 0; i < mAll.size() && found.size() < max; i++) {
+            for (final String k : mWhole.get(i)) {
+                if (k.equals(w)) {
+                    found.add(mAll.get(i));
+                    break;
+                }
+            }
+        }
+        return found;
     }
 
     /** 2: one of the words equals {@code word}, 1: one starts with it, 0: none. */

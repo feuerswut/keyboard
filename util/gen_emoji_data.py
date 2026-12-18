@@ -10,8 +10,9 @@ Inputs (download into one folder, then pass that folder):
 
 Output format, UTF-8:
   "=<group name>"            starts a category
-  "<emoji>\t<kw>|<kw>|..."   one emoji with its lowercase English and German search words
-Skin tone variants are left out (base emoji only).
+  "<emoji>\t<kw>|<kw>|...[\t<tone1> <tone2> ...]"
+                             one emoji, its lowercase English and German search words and,
+                             if it has them, its five skin tone variants (light to dark)
 
 Usage: python -I util/gen_emoji_data.py <input folder> app/src/main/assets/emoji.txt
 """
@@ -40,25 +41,44 @@ def load_keywords(folder):
     return words
 
 
+def tone_variants(test_lines):
+    """base emoji (without FE0F) -> its variants that use one skin tone throughout."""
+    variants = {}
+    for line in test_lines:
+        if "; fully-qualified" not in line:
+            continue
+        codes = [int(c, 16) for c in line.split(";")[0].split()]
+        tones = {c for c in codes if c in SKIN_TONES}
+        if len(tones) != 1:
+            continue
+        base = "".join(chr(c) for c in codes if c not in SKIN_TONES and c != 0xFE0F)
+        variants.setdefault(base, []).append("".join(chr(c) for c in codes))
+    return {k: v for k, v in variants.items() if len(v) == 5}
+
+
 def main(folder, out_path):
     words = load_keywords(folder)
     lines, group, count = [], None, 0
     with open(os.path.join(folder, "emoji-test.txt"), encoding="utf-8") as f:
-        for line in f:
-            if line.startswith("# group:"):
-                group = line.split(":", 1)[1].strip()
-                if group != "Component":
-                    lines.append("=" + group)
-                continue
-            if group == "Component" or "; fully-qualified" not in line:
-                continue
-            codes = [int(c, 16) for c in line.split(";")[0].split()]
-            if any(c in SKIN_TONES for c in codes):
-                continue
-            emoji = "".join(chr(c) for c in codes)
-            kws = words.get(emoji.replace("\ufe0f", ""), [])
-            lines.append(emoji + "\t" + "|".join(k.replace("|", " ").replace("\t", " ") for k in kws))
-            count += 1
+        test_lines = f.read().splitlines()
+    tones = tone_variants(test_lines)
+    for line in test_lines:
+        if line.startswith("# group:"):
+            group = line.split(":", 1)[1].strip()
+            if group != "Component":
+                lines.append("=" + group)
+            continue
+        if group == "Component" or "; fully-qualified" not in line:
+            continue
+        codes = [int(c, 16) for c in line.split(";")[0].split()]
+        if any(c in SKIN_TONES for c in codes):
+            continue
+        emoji = "".join(chr(c) for c in codes)
+        kws = words.get(emoji.replace("\ufe0f", ""), [])
+        line = emoji + "\t" + "|".join(k.replace("|", " ").replace("\t", " ") for k in kws)
+        variants = tones.get(emoji.replace("\ufe0f", ""))
+        lines.append(line + ("\t" + " ".join(variants) if variants else ""))
+        count += 1
     with open(out_path, "w", encoding="utf-8", newline="\n") as f:
         f.write("\n".join(lines) + "\n")
     print(f"{count} emoji written to {out_path}")

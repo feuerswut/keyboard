@@ -29,6 +29,7 @@ import android.view.inputmethod.EditorInfo;
 
 import rkr.simplekeyboard.inputmethod.R;
 import rkr.simplekeyboard.inputmethod.event.Event;
+import rkr.simplekeyboard.inputmethod.extras.Extras;
 import rkr.simplekeyboard.inputmethod.keyboard.KeyboardLayoutSet.KeyboardLayoutSetException;
 import rkr.simplekeyboard.inputmethod.keyboard.internal.KeyboardState;
 import rkr.simplekeyboard.inputmethod.keyboard.internal.KeyboardTextsSet;
@@ -113,7 +114,7 @@ public final class KeyboardSwitcher implements KeyboardState.SwitchActions {
         final KeyboardLayoutSet.Builder builder = new KeyboardLayoutSet.Builder(
                 mThemeContext, editorInfo);
         final Resources res = mThemeContext.getResources();
-        final int keyboardWidth = mLatinIME.getMaxWidth();
+        final int keyboardWidth = Extras.keyboardWidth(mLatinIME, mLatinIME.getMaxWidth());
         final int keyboardHeight = ResourceUtils.getKeyboardHeight(mLatinIME, res, settingsValues);
         final int keyboardBottomOffset = ResourceUtils.getKeyboardBottomOffset(res, settingsValues);
         builder.setKeyboardTheme(mKeyboardTheme.mThemeId);

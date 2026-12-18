@@ -6,14 +6,18 @@ Upstream Simple Keyboard (AOSP LatinIME based) plus one package, `extras/`.
 | File | Change |
 |---|---|
 | `res/layout*/input_view.xml` | keyboard wrapped in `keyboard_frame`: `extras_bar` above, `extras_panel` over the keys |
-| `KeyboardSwitcher` | visible view / visibility use `keyboard_frame` (so the toolbar is touchable) |
-| `LatinIME` | creates `Extras`; forwards attach / start / finish input; key input goes to emoji search while it is open; `commitExtraText()` |
+| `KeyboardSwitcher` | visible view / visibility use `keyboard_frame` (so the toolbar is touchable); layout width from `Extras.keyboardWidth()` (one-handed) |
+| `LatinIME` | creates `Extras`; forwards attach / start / finish input and selection updates; key input goes to emoji search or Ctrl/Alt shortcuts first; `commitExtraText()`, `reloadKeyboard()`; touch area follows the docked keyboard |
 | `AndroidManifest.xml` | sticker import activity (disabled until stickers are on) and read-only provider |
 | `prefs.xml`, `FragmentUtils` | settings screen entry |
 
 ## extras/
-- `Extras`: toolbar and panels (emoji, search, clipboard, stickers). Views built in code.
-- `EmojiData`: reads `assets/emoji.txt`, hides emoji the device font lacks, searches keywords.
+- `Extras`: toolbar and panels (emoji, search, edit, clipboard, stickers, quick settings),
+  computer keys, emoji suggestions, one-handed mode, voice hand-over. Views built in code.
+- `KeySender`: real key presses with Ctrl/Alt/Shift, and select all/copy/cut/paste.
+- `EmojiData`: reads `assets/emoji.txt`, hides emoji the device font lacks, searches keywords,
+  skin tone variants.
+- Toolbar icons: `res/drawable/extras_*.xml`, Material icons (Apache 2.0).
 - `ClipboardHistory`: in-memory list of the last 20 copied texts.
 - `StickerPacks`: zip import with limits, signature and hash checks, storage, listing.
 - `StickerProvider`: serves sticker files read-only for `InputConnection.commitContent`.

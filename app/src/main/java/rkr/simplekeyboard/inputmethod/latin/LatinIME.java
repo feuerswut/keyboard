@@ -518,6 +518,7 @@ public class LatinIME extends InputMethodService implements KeyboardActionListen
         mInputLogic.onUpdateSelection(newSelStart, newSelEnd);
         if (isInputViewShown()) {
             mInputLogic.reloadTextCache();
+            mExtras.onSelectionUpdate();
 
             mKeyboardSwitcher.requestUpdatingShiftState(getCurrentAutoCapsState(),
                     getCurrentRecapitalizeState());
@@ -558,9 +559,10 @@ public class LatinIME extends InputMethodService implements KeyboardActionListen
         final int visibleTopY = inputHeight - visibleKeyboardView.getHeight();
         // Need to set expanded touchable region only if a keyboard view is being shown.
         if (visibleKeyboardView.isShown()) {
-            final int touchLeft = 0;
+            // getLeft/getRight: the keyboard sits at one side in one-handed mode.
+            final int touchLeft = visibleKeyboardView.getLeft();
             final int touchTop = mKeyboardSwitcher.isShowingMoreKeysPanel() ? 0 : visibleTopY;
-            final int touchRight = visibleKeyboardView.getWidth();
+            final int touchRight = visibleKeyboardView.getRight();
             final int touchBottom = inputHeight
                     // Extend touchable region below the keyboard.
                     + EXTENDED_TOUCHABLE_REGION_HEIGHT;
@@ -792,6 +794,11 @@ public class LatinIME extends InputMethodService implements KeyboardActionListen
         // User finished sliding input.
         mKeyboardSwitcher.onFinishSlidingInput(getCurrentAutoCapsState(),
                 getCurrentRecapitalizeState());
+    }
+
+    /** Re-reads settings and rebuilds the keys, after a quick setting changed. */
+    public void reloadKeyboard() {
+        loadKeyboard();
     }
 
     private void loadKeyboard() {
